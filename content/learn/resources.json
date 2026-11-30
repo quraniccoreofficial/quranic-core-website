@@ -1,0 +1,104 @@
+{
+ "cats": {
+  "arabic": {
+   "en": "Arabic Learning",
+   "ur": "عربی سیکھنا",
+   "ar": "تعلّم العربية"
+  },
+  "duas": {
+   "en": "Duas",
+   "ur": "دعائیں",
+   "ar": "الأدعية"
+  },
+  "hifz": {
+   "en": "Hifz Revision",
+   "ur": "حفظ کی دہرائی",
+   "ar": "مراجعة الحفظ"
+  }
+ },
+ "items": [
+  {
+   "id": "alphabet-pdf",
+   "cat": "arabic",
+   "file": "/assets/resources/arabic-alphabet-poster-set.pdf",
+   "pages": 28,
+   "mb": 3.5,
+   "lang": [
+    "AR",
+    "EN"
+   ],
+   "title": {
+    "en": "Arabic Alphabet Poster Set",
+    "ur": "عربی حروفِ تہجی پوسٹر سیٹ",
+    "ar": "مجموعة لوحات الحروف العربية"
+   },
+   "desc": {
+    "en": "All 28 Arabic letters with picture words, one printable A4 page per letter.",
+    "ur": "تمام 28 عربی حروف تصویری الفاظ کے ساتھ، ہر حرف کے لیے ایک پرنٹ ایبل A4 صفحہ۔",
+    "ar": "جميع الحروف العربية الثمانية والعشرين مع كلمات مصوّرة، صفحة A4 قابلة للطباعة لكل حرف."
+   }
+  },
+  {
+   "id": "numbers-pdf",
+   "cat": "arabic",
+   "file": "/assets/resources/arabic-numbers-poster-set.pdf",
+   "pages": 22,
+   "mb": 3.7,
+   "lang": [
+    "AR",
+    "EN"
+   ],
+   "title": {
+    "en": "Arabic Numbers Poster Set",
+    "ur": "عربی اعداد پوسٹر سیٹ",
+    "ar": "مجموعة لوحات الأرقام العربية"
+   },
+   "desc": {
+    "en": "Arabic numerals and number words from 0 to one billion, with transliteration.",
+    "ur": "0 سے ایک ارب تک عربی ہندسے اور اعداد کے الفاظ، رومن تلفظ کے ساتھ۔",
+    "ar": "الأرقام وألفاظ الأعداد العربية من 0 إلى مليار مع النطق بالحروف اللاتينية."
+   }
+  },
+  {
+   "id": "duas-pdf",
+   "cat": "duas",
+   "file": "/assets/resources/daily-dua-poster-set.pdf",
+   "pages": 30,
+   "mb": 6.0,
+   "lang": [
+    "AR",
+    "EN"
+   ],
+   "title": {
+    "en": "Daily Dua Poster Set",
+    "ur": "روزمرہ دعا پوسٹر سیٹ",
+    "ar": "مجموعة لوحات الأدعية اليومية"
+   },
+   "desc": {
+    "en": "30 dua posters with the Arabic text, translation and reference printed on each page.",
+    "ur": "30 دعا پوسٹرز، ہر صفحے پر عربی متن، ترجمہ اور حوالہ درج ہے۔",
+    "ar": "30 لوحة دعاء، وعلى كل صفحة النص العربي والترجمة والمرجع."
+   }
+  },
+  {
+   "id": "hifz-planner",
+   "cat": "hifz",
+   "file": "/assets/resources/hifz-revision-planner.pdf",
+   "pages": 2,
+   "mb": 0.2,
+   "lang": [
+    "EN"
+   ],
+   "title": {
+    "en": "Hifz Revision Planner",
+    "ur": "حفظ کی دہرائی کا پلانر",
+    "ar": "خطة مراجعة الحفظ"
+   },
+   "desc": {
+    "en": "A weekly Manzil planner and a weak-portions log to print and fill in by hand.",
+    "ur": "ہفتہ وار منزل کا پلانر اور کمزور حصوں کا ریکارڈ، پرنٹ کر کے ہاتھ سے بھریں۔",
+    "ar": "خطة أسبوعية للمنزل وسجل للمواضع الضعيفة للطباعة والتعبئة باليد."
+   }
+  }
+ ]
+}

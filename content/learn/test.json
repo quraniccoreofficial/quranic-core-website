@@ -1,0 +1,462 @@
+[
+ {
+  "cat": "qaida",
+  "show": "ث",
+  "q": {
+   "en": "Which letter is this?",
+   "ur": "یہ کون سا حرف ہے؟",
+   "ar": "أي حرف هذا؟"
+  },
+  "o": {
+   "en": [
+    "Thaa",
+    "Taa",
+    "Baa",
+    "Noon"
+   ],
+   "ur": [
+    "ثا",
+    "تا",
+    "با",
+    "نون"
+   ],
+   "ar": [
+    "ثاء",
+    "تاء",
+    "باء",
+    "نون"
+   ]
+  },
+  "a": 0
+ },
+ {
+  "cat": "qaida",
+  "show": "ق",
+  "q": {
+   "en": "Which letter is this?",
+   "ur": "یہ کون سا حرف ہے؟",
+   "ar": "أي حرف هذا؟"
+  },
+  "o": {
+   "en": [
+    "Qaaf",
+    "Kaaf",
+    "Faa",
+    "Ghain"
+   ],
+   "ur": [
+    "قاف",
+    "کاف",
+    "فا",
+    "غین"
+   ],
+   "ar": [
+    "قاف",
+    "كاف",
+    "فاء",
+    "غين"
+   ]
+  },
+  "a": 0
+ },
+ {
+  "cat": "qaida",
+  "show": null,
+  "q": {
+   "en": "Which letter has ONE dot BELOW it?",
+   "ur": "کس حرف کے نیچے ایک نقطہ ہے؟",
+   "ar": "أي حرف له نقطة واحدة من الأسفل؟"
+  },
+  "o": [
+   "ب",
+   "ت",
+   "ث",
+   "ن"
+  ],
+  "a": 0
+ },
+ {
+  "cat": "qaida",
+  "show": null,
+  "q": {
+   "en": "Which one carries a Fatha?",
+   "ur": "کس حرف پر زبر (فتحہ) ہے؟",
+   "ar": "أي حرف عليه فتحة؟"
+  },
+  "o": [
+   "بِ",
+   "بُ",
+   "بْ",
+   "بَ"
+  ],
+  "a": 3
+ },
+ {
+  "cat": "qaida",
+  "show": "بْ",
+  "q": {
+   "en": "What does the mark on this letter (sukoon) show?",
+   "ur": "اس حرف پر سکون کی علامت کیا بتاتی ہے؟",
+   "ar": "ماذا تدل علامة السكون على هذا الحرف؟"
+  },
+  "o": {
+   "en": [
+    "The letter has no vowel",
+    "The letter is doubled",
+    "The vowel is long",
+    "An 'n' sound is added"
+   ],
+   "ur": [
+    "حرف پر کوئی حرکت نہیں",
+    "حرف دوہرا پڑھا جاتا ہے",
+    "آواز لمبی ہے",
+    "آخر میں 'ن' کی آواز آتی ہے"
+   ],
+   "ar": [
+    "الحرف ساكن بلا حركة",
+    "الحرف مضاعف",
+    "الصوت ممدود",
+    "يُضاف صوت النون"
+   ]
+  },
+  "a": 0
+ },
+ {
+  "cat": "reading",
+  "show": null,
+  "q": {
+   "en": "Which one is read “bi” (like “bee”)?",
+   "ur": "کس کو \"بِ\" (زیر کی آواز، بی) پڑھا جائے گا؟",
+   "ar": "أي شكل يُقرأ «بِ»؟"
+  },
+  "o": [
+   "بَ",
+   "بِ",
+   "بُ",
+   "بْ"
+  ],
+  "a": 1
+ },
+ {
+  "cat": "reading",
+  "show": null,
+  "q": {
+   "en": "Which one is read “bu” (like “boo”)?",
+   "ur": "کس کو \"بُ\" (پیش کی آواز، بُو) پڑھا جائے گا؟",
+   "ar": "أي شكل يُقرأ «بُ»؟"
+  },
+  "o": [
+   "بَ",
+   "بِ",
+   "بُ",
+   "بْ"
+  ],
+  "a": 2
+ },
+ {
+  "cat": "reading",
+  "show": "بّ",
+  "q": {
+   "en": "What does the mark on this letter (shaddah) show?",
+   "ur": "اس حرف پر شد (تشدید) کی علامت کیا بتاتی ہے؟",
+   "ar": "ماذا تدل علامة الشدّة على هذا الحرف؟"
+  },
+  "o": {
+   "en": [
+    "The letter has no vowel",
+    "The letter is doubled",
+    "The vowel is long",
+    "An 'n' sound is added"
+   ],
+   "ur": [
+    "حرف پر کوئی حرکت نہیں",
+    "حرف دوہرا پڑھا جاتا ہے",
+    "آواز لمبی ہے",
+    "آخر میں 'ن' کی آواز آتی ہے"
+   ],
+   "ar": [
+    "الحرف ساكن بلا حركة",
+    "الحرف مضاعف",
+    "الصوت ممدود",
+    "يُضاف صوت النون"
+   ]
+  },
+  "a": 1
+ },
+ {
+  "cat": "reading",
+  "show": "بٌ",
+  "q": {
+   "en": "What do the double marks (tanween) add at the end of a word?",
+   "ur": "تنوین (دوہری حرکت) لفظ کے آخر میں کیا اضافہ کرتی ہے؟",
+   "ar": "ماذا يضيف التنوين في آخر الكلمة؟"
+  },
+  "o": {
+   "en": [
+    "The letter has no vowel",
+    "The letter is doubled",
+    "The vowel is long",
+    "An 'n' sound is added"
+   ],
+   "ur": [
+    "حرف پر کوئی حرکت نہیں",
+    "حرف دوہرا پڑھا جاتا ہے",
+    "آواز لمبی ہے",
+    "آخر میں 'ن' کی آواز آتی ہے"
+   ],
+   "ar": [
+    "الحرف ساكن بلا حركة",
+    "الحرف مضاعف",
+    "الصوت ممدود",
+    "يُضاف صوت النون"
+   ]
+  },
+  "a": 3
+ },
+ {
+  "cat": "reading",
+  "show": null,
+  "q": {
+   "en": "Which group contains the long-vowel (madd) letters?",
+   "ur": "مدّ (لمبی آواز) کے حروف کون سے ہیں؟",
+   "ar": "أي مجموعة فيها حروف المدّ؟"
+  },
+  "o": [
+   "ب ت ث",
+   "ا و ي",
+   "ج ح خ",
+   "س ش ص"
+  ],
+  "a": 1
+ },
+ {
+  "cat": "tajweed",
+  "show": null,
+  "q": {
+   "en": "What does Tajweed aim to do?",
+   "ur": "تجوید کا مقصد کیا ہے؟",
+   "ar": "ما الهدف من التجويد؟"
+  },
+  "o": {
+   "en": [
+    "Pronounce each letter correctly with its rules",
+    "Read as fast as possible",
+    "Translate the verses",
+    "Memorise quickly"
+   ],
+   "ur": [
+    "ہر حرف کو اس کے اصولوں کے ساتھ درست ادا کرنا",
+    "زیادہ سے زیادہ تیز پڑھنا",
+    "آیات کا ترجمہ کرنا",
+    "جلدی یاد کرنا"
+   ],
+   "ar": [
+    "نطق كل حرف نطقاً صحيحاً بأحكامه",
+    "القراءة بأسرع ما يمكن",
+    "ترجمة الآيات",
+    "الحفظ بسرعة"
+   ]
+  },
+  "a": 0
+ },
+ {
+  "cat": "tajweed",
+  "show": null,
+  "q": {
+   "en": "What are Makharij?",
+   "ur": "مخارج کیا ہیں؟",
+   "ar": "ما هي المخارج؟"
+  },
+  "o": {
+   "en": [
+    "The points where letters are produced",
+    "The vowel marks",
+    "The names of the Surahs",
+    "The rules of pausing"
+   ],
+   "ur": [
+    "وہ مقامات جہاں سے حروف ادا ہوتے ہیں",
+    "حرکات کی علامات",
+    "سورتوں کے نام",
+    "وقف کے اصول"
+   ],
+   "ar": [
+    "المواضع التي تخرج منها الحروف",
+    "علامات الحركات",
+    "أسماء السور",
+    "أحكام الوقف"
+   ]
+  },
+  "a": 0
+ },
+ {
+  "cat": "tajweed",
+  "show": null,
+  "q": {
+   "en": "Which letters are produced from the throat?",
+   "ur": "کون سے حروف حلق سے ادا ہوتے ہیں؟",
+   "ar": "أي الحروف تخرج من الحلق؟"
+  },
+  "o": [
+   "ب م و",
+   "ع ح غ",
+   "ت د ط",
+   "ل ن ر"
+  ],
+  "a": 1
+ },
+ {
+  "cat": "tajweed",
+  "show": null,
+  "q": {
+   "en": "Which letters are produced from the lips?",
+   "ur": "کون سے حروف ہونٹوں سے ادا ہوتے ہیں؟",
+   "ar": "أي الحروف تخرج من الشفتين؟"
+  },
+  "o": [
+   "ع ح غ",
+   "ك ق",
+   "ب م و",
+   "ث ذ ظ"
+  ],
+  "a": 2
+ },
+ {
+  "cat": "tajweed",
+  "show": null,
+  "q": {
+   "en": "What does Madd mean?",
+   "ur": "مدّ کا کیا مطلب ہے؟",
+   "ar": "ما معنى المدّ؟"
+  },
+  "o": {
+   "en": [
+    "Lengthening a vowel sound",
+    "Shortening a vowel",
+    "Stopping the recitation",
+    "Doubling a letter"
+   ],
+   "ur": [
+    "آواز کو لمبا کرنا",
+    "آواز کو مختصر کرنا",
+    "تلاوت روک دینا",
+    "حرف کو دوہرا کرنا"
+   ],
+   "ar": [
+    "إطالة الصوت",
+    "تقصير الصوت",
+    "التوقف عن القراءة",
+    "تضعيف الحرف"
+   ]
+  },
+  "a": 0
+ },
+ {
+  "cat": "arabic",
+  "show": "كتاب",
+  "q": {
+   "en": "What does this word mean?",
+   "ur": "اس لفظ کا مطلب کیا ہے؟",
+   "ar": "ما معنى هذه الكلمة؟"
+  },
+  "o": {
+   "en": [
+    "Book",
+    "Pen",
+    "Door",
+    "House"
+   ],
+   "ur": [
+    "کتاب",
+    "قلم",
+    "دروازہ",
+    "گھر"
+   ],
+   "ar": [
+    "Book",
+    "Pen",
+    "Door",
+    "House"
+   ]
+  },
+  "a": 0
+ },
+ {
+  "cat": "arabic",
+  "show": "ماء",
+  "q": {
+   "en": "What does this word mean?",
+   "ur": "اس لفظ کا مطلب کیا ہے؟",
+   "ar": "ما معنى هذه الكلمة؟"
+  },
+  "o": {
+   "en": [
+    "House",
+    "Water",
+    "Door",
+    "Moon"
+   ],
+   "ur": [
+    "گھر",
+    "پانی",
+    "دروازہ",
+    "چاند"
+   ],
+   "ar": [
+    "House",
+    "Water",
+    "Door",
+    "Moon"
+   ]
+  },
+  "a": 1
+ },
+ {
+  "cat": "arabic",
+  "show": null,
+  "q": {
+   "en": "Which Arabic word means “house”?",
+   "ur": "کون سا عربی لفظ \"گھر\" کے معنی میں ہے؟",
+   "ar": "أي كلمة تعني “house”؟"
+  },
+  "o": [
+   "باب",
+   "بيت",
+   "قلم",
+   "ماء"
+  ],
+  "a": 1
+ },
+ {
+  "cat": "arabic",
+  "show": "٣",
+  "q": {
+   "en": "This is the Arabic-Indic numeral for…",
+   "ur": "یہ عربی ہندسہ کس عدد کا ہے؟",
+   "ar": "هذا الرقم العربي يمثّل…"
+  },
+  "o": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "a": 2
+ },
+ {
+  "cat": "arabic",
+  "show": null,
+  "q": {
+   "en": "Which Arabic word means “one”?",
+   "ur": "کون سا عربی لفظ \"ایک\" کے معنی میں ہے؟",
+   "ar": "أي كلمة تعني “one”؟"
+  },
+  "o": [
+   "واحد",
+   "اثنان",
+   "ثلاثة",
+   "خمسة"
+  ],
+  "a": 0
+ }
+]

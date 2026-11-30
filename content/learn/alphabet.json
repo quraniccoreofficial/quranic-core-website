@@ -1,0 +1,506 @@
+[
+ {
+  "n": 1,
+  "letter": "أ",
+  "name": {
+   "en": "Alif",
+   "ur": "الف",
+   "ar": "ألف"
+  },
+  "word": "أسد",
+  "tr": "asad",
+  "gloss": {
+   "en": "Lion",
+   "ur": "شیر"
+  },
+  "img": "/assets/learn/alphabet/01-alif-asad.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 2,
+  "letter": "ب",
+  "name": {
+   "en": "Baa",
+   "ur": "با",
+   "ar": "باء"
+  },
+  "word": "بطة",
+  "tr": "batta",
+  "gloss": {
+   "en": "Duck",
+   "ur": "بطخ"
+  },
+  "img": "/assets/learn/alphabet/02-baa-batta.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 3,
+  "letter": "ت",
+  "name": {
+   "en": "Taa",
+   "ur": "تا",
+   "ar": "تاء"
+  },
+  "word": "تفاحة",
+  "tr": "tuffaha",
+  "gloss": {
+   "en": "Apple",
+   "ur": "سیب"
+  },
+  "img": "/assets/learn/alphabet/03-taa-tuffaha.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 4,
+  "letter": "ث",
+  "name": {
+   "en": "Thaa",
+   "ur": "ثا",
+   "ar": "ثاء"
+  },
+  "word": "ثعلب",
+  "tr": "tha'lab",
+  "gloss": {
+   "en": "Fox",
+   "ur": "لومڑی"
+  },
+  "img": "/assets/learn/alphabet/04-thaa-thalab.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 5,
+  "letter": "ج",
+  "name": {
+   "en": "Jeem",
+   "ur": "جیم",
+   "ar": "جيم"
+  },
+  "word": "جمل",
+  "tr": "jamal",
+  "gloss": {
+   "en": "Camel",
+   "ur": "اونٹ"
+  },
+  "img": "/assets/learn/alphabet/05-jeem-jamal.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 6,
+  "letter": "ح",
+  "name": {
+   "en": "Hhaa",
+   "ur": "حا",
+   "ar": "حاء"
+  },
+  "word": "حصان",
+  "tr": "hisan",
+  "gloss": {
+   "en": "Horse",
+   "ur": "گھوڑا"
+  },
+  "img": "/assets/learn/alphabet/06-hhaa-hisan.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 7,
+  "letter": "خ",
+  "name": {
+   "en": "Khaa",
+   "ur": "خا",
+   "ar": "خاء"
+  },
+  "word": "خروف",
+  "tr": "kharouf",
+  "gloss": {
+   "en": "Sheep",
+   "ur": "بھیڑ"
+  },
+  "img": "/assets/learn/alphabet/07-khaa-kharouf.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 8,
+  "letter": "د",
+  "name": {
+   "en": "Daal",
+   "ur": "دال",
+   "ar": "دال"
+  },
+  "word": "دجاجة",
+  "tr": "dajaja",
+  "gloss": {
+   "en": "Chicken",
+   "ur": "مرغی"
+  },
+  "img": "/assets/learn/alphabet/08-daal-dajaja.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 9,
+  "letter": "ذ",
+  "name": {
+   "en": "Dhaal",
+   "ur": "ذال",
+   "ar": "ذال"
+  },
+  "word": "ذرة",
+  "tr": "dhura",
+  "gloss": {
+   "en": "Corn",
+   "ur": "مکئی"
+  },
+  "img": "/assets/learn/alphabet/09-thaal-dhura.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 10,
+  "letter": "ر",
+  "name": {
+   "en": "Raa",
+   "ur": "را",
+   "ar": "راء"
+  },
+  "word": "ريشة",
+  "tr": "reesha",
+  "gloss": {
+   "en": "Feather",
+   "ur": "پر"
+  },
+  "img": "/assets/learn/alphabet/10-raa-reesha.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 11,
+  "letter": "ز",
+  "name": {
+   "en": "Zay",
+   "ur": "زے",
+   "ar": "زاي"
+  },
+  "word": "زرافة",
+  "tr": "zarafa",
+  "gloss": {
+   "en": "Giraffe",
+   "ur": "زرافہ"
+  },
+  "img": "/assets/learn/alphabet/11-zay-zarafa.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 12,
+  "letter": "س",
+  "name": {
+   "en": "Seen",
+   "ur": "سین",
+   "ar": "سين"
+  },
+  "word": "سمكة",
+  "tr": "samaka",
+  "gloss": {
+   "en": "Fish",
+   "ur": "مچھلی"
+  },
+  "img": "/assets/learn/alphabet/12-seen-samaka.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 13,
+  "letter": "ش",
+  "name": {
+   "en": "Sheen",
+   "ur": "شین",
+   "ar": "شين"
+  },
+  "word": "شمس",
+  "tr": "shams",
+  "gloss": {
+   "en": "Sun",
+   "ur": "سورج"
+  },
+  "img": "/assets/learn/alphabet/13-sheen-shams.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 14,
+  "letter": "ص",
+  "name": {
+   "en": "Saad",
+   "ur": "صاد",
+   "ar": "صاد"
+  },
+  "word": "صقر",
+  "tr": "saqr",
+  "gloss": {
+   "en": "Falcon",
+   "ur": "شاہین"
+  },
+  "img": "/assets/learn/alphabet/14-saad-saqr.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 15,
+  "letter": "ض",
+  "name": {
+   "en": "Daad",
+   "ur": "ضاد",
+   "ar": "ضاد"
+  },
+  "word": "ضفدع",
+  "tr": "difda'",
+  "gloss": {
+   "en": "Frog",
+   "ur": "مینڈک"
+  },
+  "img": "/assets/learn/alphabet/15-daad-difda.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 16,
+  "letter": "ط",
+  "name": {
+   "en": "Ttaa",
+   "ur": "طا",
+   "ar": "طاء"
+  },
+  "word": "طائرة",
+  "tr": "ta'ira",
+  "gloss": {
+   "en": "Airplane",
+   "ur": "ہوائی جہاز"
+  },
+  "img": "/assets/learn/alphabet/16-ttaa-taira.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 17,
+  "letter": "ظ",
+  "name": {
+   "en": "Zaa",
+   "ur": "ظا",
+   "ar": "ظاء"
+  },
+  "word": "ظرف",
+  "tr": "zarf",
+  "gloss": {
+   "en": "Envelope",
+   "ur": "لفافہ"
+  },
+  "img": "/assets/learn/alphabet/17-zaa-zarf.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 18,
+  "letter": "ع",
+  "name": {
+   "en": "Ain",
+   "ur": "عین",
+   "ar": "عين"
+  },
+  "word": "عنب",
+  "tr": "'inab",
+  "gloss": {
+   "en": "Grapes",
+   "ur": "انگور"
+  },
+  "img": "/assets/learn/alphabet/18-ain-inab.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 19,
+  "letter": "غ",
+  "name": {
+   "en": "Ghain",
+   "ur": "غین",
+   "ar": "غين"
+  },
+  "word": "غيمة",
+  "tr": "ghayma",
+  "gloss": {
+   "en": "Cloud",
+   "ur": "بادل"
+  },
+  "img": "/assets/learn/alphabet/19-ghain-ghayma.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 20,
+  "letter": "ف",
+  "name": {
+   "en": "Faa",
+   "ur": "فا",
+   "ar": "فاء"
+  },
+  "word": "فيل",
+  "tr": "feel",
+  "gloss": {
+   "en": "Elephant",
+   "ur": "ہاتھی"
+  },
+  "img": "/assets/learn/alphabet/20-faa-feel.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 21,
+  "letter": "ق",
+  "name": {
+   "en": "Qaaf",
+   "ur": "قاف",
+   "ar": "قاف"
+  },
+  "word": "قمر",
+  "tr": "qamar",
+  "gloss": {
+   "en": "Moon",
+   "ur": "چاند"
+  },
+  "img": "/assets/learn/alphabet/21-qaaf-qamar.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 22,
+  "letter": "ك",
+  "name": {
+   "en": "Kaaf",
+   "ur": "کاف",
+   "ar": "كاف"
+  },
+  "word": "كتاب",
+  "tr": "kitab",
+  "gloss": {
+   "en": "Book",
+   "ur": "کتاب"
+  },
+  "img": "/assets/learn/alphabet/22-kaaf-kitab.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 23,
+  "letter": "ل",
+  "name": {
+   "en": "Laam",
+   "ur": "لام",
+   "ar": "لام"
+  },
+  "word": "ليمون",
+  "tr": "laymoon",
+  "gloss": {
+   "en": "Lemon",
+   "ur": "لیموں"
+  },
+  "img": "/assets/learn/alphabet/23-laam-laymoon.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 24,
+  "letter": "م",
+  "name": {
+   "en": "Meem",
+   "ur": "میم",
+   "ar": "ميم"
+  },
+  "word": "موز",
+  "tr": "mawz",
+  "gloss": {
+   "en": "Banana",
+   "ur": "کیلا"
+  },
+  "img": "/assets/learn/alphabet/24-meem-mawz.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 25,
+  "letter": "ن",
+  "name": {
+   "en": "Noon",
+   "ur": "نون",
+   "ar": "نون"
+  },
+  "word": "نحلة",
+  "tr": "nahla",
+  "gloss": {
+   "en": "Bee",
+   "ur": "شہد کی مکھی"
+  },
+  "img": "/assets/learn/alphabet/25-noon-nahla.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 26,
+  "letter": "ه",
+  "name": {
+   "en": "Haa",
+   "ur": "ہا",
+   "ar": "هاء"
+  },
+  "word": "هدية",
+  "tr": "hadiya",
+  "gloss": {
+   "en": "Gift",
+   "ur": "تحفہ"
+  },
+  "img": "/assets/learn/alphabet/26-haa-hadiya.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 27,
+  "letter": "و",
+  "name": {
+   "en": "Waaw",
+   "ur": "واؤ",
+   "ar": "واو"
+  },
+  "word": "وردة",
+  "tr": "warda",
+  "gloss": {
+   "en": "Rose",
+   "ur": "گلاب"
+  },
+  "img": "/assets/learn/alphabet/27-waaw-warda.webp",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "n": 28,
+  "letter": "ي",
+  "name": {
+   "en": "Yaa",
+   "ur": "یا",
+   "ar": "ياء"
+  },
+  "word": "يد",
+  "tr": "yad",
+  "gloss": {
+   "en": "Hand",
+   "ur": "ہاتھ"
+  },
+  "img": "/assets/learn/alphabet/28-yaa-yad.webp",
+  "w": 720,
+  "h": 900
+ }
+]

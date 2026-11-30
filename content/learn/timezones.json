@@ -1,0 +1,98 @@
+[
+ {
+  "id": "Asia/Karachi",
+  "en": "Pakistan — Karachi",
+  "ur": "پاکستان — کراچی",
+  "ar": "باكستان — كراتشي"
+ },
+ {
+  "id": "Europe/London",
+  "en": "UK — London",
+  "ur": "برطانیہ — لندن",
+  "ar": "بريطانيا — لندن"
+ },
+ {
+  "id": "America/New_York",
+  "en": "USA — New York (Eastern)",
+  "ur": "امریکہ — نیویارک (مشرقی)",
+  "ar": "أمريكا — نيويورك (الشرقي)"
+ },
+ {
+  "id": "America/Chicago",
+  "en": "USA — Chicago (Central)",
+  "ur": "امریکہ — شکاگو (وسطی)",
+  "ar": "أمريكا — شيكاغو (الأوسط)"
+ },
+ {
+  "id": "America/Denver",
+  "en": "USA — Denver (Mountain)",
+  "ur": "امریکہ — ڈینور (ماؤنٹین)",
+  "ar": "أمريكا — دنفر (الجبلي)"
+ },
+ {
+  "id": "America/Los_Angeles",
+  "en": "USA — Los Angeles (Pacific)",
+  "ur": "امریکہ — لاس اینجلس (پیسفک)",
+  "ar": "أمريكا — لوس أنجلوس (الهادئ)"
+ },
+ {
+  "id": "America/Toronto",
+  "en": "Canada — Toronto",
+  "ur": "کینیڈا — ٹورنٹو",
+  "ar": "كندا — تورنتو"
+ },
+ {
+  "id": "America/Vancouver",
+  "en": "Canada — Vancouver",
+  "ur": "کینیڈا — وینکوور",
+  "ar": "كندا — فانكوفر"
+ },
+ {
+  "id": "Australia/Sydney",
+  "en": "Australia — Sydney",
+  "ur": "آسٹریلیا — سڈنی",
+  "ar": "أستراليا — سيدني"
+ },
+ {
+  "id": "Australia/Perth",
+  "en": "Australia — Perth",
+  "ur": "آسٹریلیا — پرتھ",
+  "ar": "أستراليا — بيرث"
+ },
+ {
+  "id": "Asia/Riyadh",
+  "en": "Saudi Arabia — Riyadh",
+  "ur": "سعودی عرب — ریاض",
+  "ar": "السعودية — الرياض"
+ },
+ {
+  "id": "Asia/Dubai",
+  "en": "UAE — Dubai",
+  "ur": "متحدہ عرب امارات — دبئی",
+  "ar": "الإمارات — دبي"
+ },
+ {
+  "id": "Asia/Qatar",
+  "en": "Qatar — Doha",
+  "ur": "قطر — دوحہ",
+  "ar": "قطر — الدوحة"
+ },
+ {
+  "id": "Europe/Istanbul",
+  "en": "Turkey — Istanbul",
+  "ur": "ترکی — استنبول",
+  "ar": "تركيا — إسطنبول"
+ },
+ {
+  "id": "Asia/Kuala_Lumpur",
+  "en": "Malaysia — Kuala Lumpur",
+  "ur": "ملائیشیا — کوالالمپور",
+  "ar": "ماليزيا — كوالالمبور"
+ },
+ {
+  "id": "Africa/Johannesburg",
+  "en": "South Africa — Johannesburg",
+  "ur": "جنوبی افریقہ — جوہانسبرگ",
+  "ar": "جنوب أفريقيا — جوهانسبرغ"
+ }
+]

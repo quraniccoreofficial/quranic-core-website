@@ -1,0 +1,426 @@
+{
+ "cats": {
+  "prayer": {
+   "en": "Prayer & Mosque",
+   "ur": "نماز اور مسجد",
+   "ar": "الصلاة والمسجد"
+  },
+  "daily": {
+   "en": "Daily Life",
+   "ur": "روزمرہ زندگی",
+   "ar": "الحياة اليومية"
+  },
+  "travel": {
+   "en": "Travel",
+   "ur": "سفر",
+   "ar": "السفر"
+  },
+  "nature": {
+   "en": "Health & Weather",
+   "ur": "صحت اور موسم",
+   "ar": "الصحة والطقس"
+  },
+  "family": {
+   "en": "Family",
+   "ur": "گھرانہ",
+   "ar": "الأسرة"
+  },
+  "faith": {
+   "en": "Knowledge, Protection & Guidance",
+   "ur": "علم، حفاظت اور ہدایت",
+   "ar": "العلم والحماية والهداية"
+  }
+ },
+ "items": [
+  {
+   "id": "mosque",
+   "n": 1,
+   "cat": "prayer",
+   "title": {
+    "en": "Mosque",
+    "ur": "مسجد",
+    "ar": "المسجد"
+   },
+   "img": "/assets/learn/duas/01-mosque.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "wudu",
+   "n": 2,
+   "cat": "prayer",
+   "title": {
+    "en": "Wudu (Ablution)",
+    "ur": "وضو",
+    "ar": "الوضوء"
+   },
+   "img": "/assets/learn/duas/02-wudu.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "after-prayer",
+   "n": 3,
+   "cat": "prayer",
+   "title": {
+    "en": "After Prayer",
+    "ur": "نماز کے بعد",
+    "ar": "بعد الصلاة"
+   },
+   "img": "/assets/learn/duas/03-after-prayer.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "during-prayer",
+   "n": 4,
+   "cat": "prayer",
+   "title": {
+    "en": "During Prayer",
+    "ur": "نماز کے دوران",
+    "ar": "في الصلاة"
+   },
+   "img": "/assets/learn/duas/04-during-prayer.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "sleeping",
+   "n": 5,
+   "cat": "daily",
+   "title": {
+    "en": "Before Sleeping",
+    "ur": "سونے سے پہلے",
+    "ar": "قبل النوم"
+   },
+   "img": "/assets/learn/duas/05-sleeping.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "waking-up",
+   "n": 6,
+   "cat": "daily",
+   "title": {
+    "en": "Upon Waking Up",
+    "ur": "جاگنے پر",
+    "ar": "عند الاستيقاظ"
+   },
+   "img": "/assets/learn/duas/06-waking-up.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "eating",
+   "n": 7,
+   "cat": "daily",
+   "title": {
+    "en": "Eating",
+    "ur": "کھانا",
+    "ar": "الطعام"
+   },
+   "img": "/assets/learn/duas/07-eating.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "drinking",
+   "n": 8,
+   "cat": "daily",
+   "title": {
+    "en": "Drinking",
+    "ur": "پینا",
+    "ar": "الشراب"
+   },
+   "img": "/assets/learn/duas/08-drinking.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "home",
+   "n": 9,
+   "cat": "daily",
+   "title": {
+    "en": "Home",
+    "ur": "گھر",
+    "ar": "المنزل"
+   },
+   "img": "/assets/learn/duas/09-home.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "toilet",
+   "n": 10,
+   "cat": "daily",
+   "title": {
+    "en": "Toilet",
+    "ur": "بیت الخلا",
+    "ar": "دخول الخلاء"
+   },
+   "img": "/assets/learn/duas/10-toilet.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "clothes",
+   "n": 11,
+   "cat": "daily",
+   "title": {
+    "en": "Clothes",
+    "ur": "لباس",
+    "ar": "اللباس"
+   },
+   "img": "/assets/learn/duas/11-clothes.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "travel",
+   "n": 12,
+   "cat": "travel",
+   "title": {
+    "en": "Travel",
+    "ur": "سفر",
+    "ar": "السفر"
+   },
+   "img": "/assets/learn/duas/12-travel.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "greetings",
+   "n": 13,
+   "cat": "daily",
+   "title": {
+    "en": "Greetings",
+    "ur": "سلام و آداب",
+    "ar": "التحية والسلام"
+   },
+   "img": "/assets/learn/duas/13-greetings.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "sick",
+   "n": 14,
+   "cat": "nature",
+   "title": {
+    "en": "Illness",
+    "ur": "بیماری",
+    "ar": "المرض"
+   },
+   "img": "/assets/learn/duas/14-sick.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "sneezing",
+   "n": 15,
+   "cat": "daily",
+   "title": {
+    "en": "Sneezing",
+    "ur": "چھینک",
+    "ar": "العطاس"
+   },
+   "img": "/assets/learn/duas/15-sneezing.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "rain",
+   "n": 16,
+   "cat": "nature",
+   "title": {
+    "en": "Rain",
+    "ur": "بارش",
+    "ar": "المطر"
+   },
+   "img": "/assets/learn/duas/16-rain.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "wind-thunder",
+   "n": 17,
+   "cat": "nature",
+   "title": {
+    "en": "Wind & Thunder",
+    "ur": "ہوا اور گرج",
+    "ar": "الريح والرعد"
+   },
+   "img": "/assets/learn/duas/17-wind-thunder.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "marketplace",
+   "n": 18,
+   "cat": "daily",
+   "title": {
+    "en": "Marketplace",
+    "ur": "بازار",
+    "ar": "السوق"
+   },
+   "img": "/assets/learn/duas/18-marketplace.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "farewell-traveller",
+   "n": 19,
+   "cat": "travel",
+   "title": {
+    "en": "Farewell to a Traveller",
+    "ur": "مسافر کو رخصت کرنا",
+    "ar": "وداع المسافر"
+   },
+   "img": "/assets/learn/duas/19-farewell-traveller.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "newborn",
+   "n": 20,
+   "cat": "family",
+   "title": {
+    "en": "Newborn",
+    "ur": "نومولود",
+    "ar": "المولود"
+   },
+   "img": "/assets/learn/duas/20-newborn.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "protection",
+   "n": 21,
+   "cat": "faith",
+   "title": {
+    "en": "Protection",
+    "ur": "حفاظت",
+    "ar": "الحماية"
+   },
+   "img": "/assets/learn/duas/21-protection.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "repentance",
+   "n": 22,
+   "cat": "faith",
+   "title": {
+    "en": "Repentance",
+    "ur": "توبہ",
+    "ar": "التوبة"
+   },
+   "img": "/assets/learn/duas/22-repentance.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "knowledge",
+   "n": 23,
+   "cat": "faith",
+   "title": {
+    "en": "Seeking Knowledge",
+    "ur": "علم کی طلب",
+    "ar": "طلب العلم"
+   },
+   "img": "/assets/learn/duas/23-knowledge.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "parents",
+   "n": 24,
+   "cat": "family",
+   "title": {
+    "en": "Parents",
+    "ur": "والدین",
+    "ar": "الوالدان"
+   },
+   "img": "/assets/learn/duas/24-parents.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "paradise-fire",
+   "n": 25,
+   "cat": "faith",
+   "title": {
+    "en": "Paradise & Protection from Fire",
+    "ur": "جنت اور آگ سے پناہ",
+    "ar": "الجنة والنجاة من النار"
+   },
+   "img": "/assets/learn/duas/25-paradise-fire.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "worry-grief",
+   "n": 26,
+   "cat": "faith",
+   "title": {
+    "en": "Worry & Grief",
+    "ur": "پریشانی اور غم",
+    "ar": "الهم والحزن"
+   },
+   "img": "/assets/learn/duas/26-worry-grief.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "guidance-piety",
+   "n": 27,
+   "cat": "faith",
+   "title": {
+    "en": "Guidance & Piety",
+    "ur": "ہدایت اور تقویٰ",
+    "ar": "الهداية والتقوى"
+   },
+   "img": "/assets/learn/duas/27-guidance-piety.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "mercy-wellbeing",
+   "n": 28,
+   "cat": "faith",
+   "title": {
+    "en": "Mercy & Well-being",
+    "ur": "رحمت اور عافیت",
+    "ar": "الرحمة والعافية"
+   },
+   "img": "/assets/learn/duas/28-mercy-wellbeing.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "steadfast-heart",
+   "n": 29,
+   "cat": "faith",
+   "title": {
+    "en": "A Steadfast Heart",
+    "ur": "ثابت قدم دل",
+    "ar": "ثبات القلب"
+   },
+   "img": "/assets/learn/duas/29-steadfast-heart.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "id": "comprehensive",
+   "n": 30,
+   "cat": "faith",
+   "title": {
+    "en": "Comprehensive Duas",
+    "ur": "جامع دعائیں",
+    "ar": "أدعية جامعة"
+   },
+   "img": "/assets/learn/duas/30-comprehensive.webp",
+   "w": 720,
+   "h": 900
+  }
+ ]
+}

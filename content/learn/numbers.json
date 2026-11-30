@@ -1,0 +1,439 @@
+{
+ "base": [
+  {
+   "v": 0,
+   "ai": "٠",
+   "ur": "۰",
+   "w": "صفر",
+   "tr": "sifr",
+   "en": "Zero",
+   "uru": "صفر"
+  },
+  {
+   "v": 1,
+   "ai": "١",
+   "ur": "۱",
+   "w": "واحد",
+   "tr": "wahid",
+   "en": "One",
+   "uru": "ایک"
+  },
+  {
+   "v": 2,
+   "ai": "٢",
+   "ur": "۲",
+   "w": "اثنان",
+   "tr": "ithnan",
+   "en": "Two",
+   "uru": "دو"
+  },
+  {
+   "v": 3,
+   "ai": "٣",
+   "ur": "۳",
+   "w": "ثلاثة",
+   "tr": "thalatha",
+   "en": "Three",
+   "uru": "تین"
+  },
+  {
+   "v": 4,
+   "ai": "٤",
+   "ur": "۴",
+   "w": "أربعة",
+   "tr": "arba'a",
+   "en": "Four",
+   "uru": "چار"
+  },
+  {
+   "v": 5,
+   "ai": "٥",
+   "ur": "۵",
+   "w": "خمسة",
+   "tr": "khamsa",
+   "en": "Five",
+   "uru": "پانچ"
+  },
+  {
+   "v": 6,
+   "ai": "٦",
+   "ur": "۶",
+   "w": "ستة",
+   "tr": "sitta",
+   "en": "Six",
+   "uru": "چھ"
+  },
+  {
+   "v": 7,
+   "ai": "٧",
+   "ur": "۷",
+   "w": "سبعة",
+   "tr": "sab'a",
+   "en": "Seven",
+   "uru": "سات"
+  },
+  {
+   "v": 8,
+   "ai": "٨",
+   "ur": "۸",
+   "w": "ثمانية",
+   "tr": "thamaniya",
+   "en": "Eight",
+   "uru": "آٹھ"
+  },
+  {
+   "v": 9,
+   "ai": "٩",
+   "ur": "۹",
+   "w": "تسعة",
+   "tr": "tis'a",
+   "en": "Nine",
+   "uru": "نو"
+  },
+  {
+   "v": 10,
+   "ai": "١٠",
+   "ur": "۱۰",
+   "w": "عشرة",
+   "tr": "'ashara",
+   "en": "Ten",
+   "uru": "دس"
+  }
+ ],
+ "big": [
+  {
+   "v": 20,
+   "ai": "٢٠",
+   "ur": "۲۰",
+   "w": "عشرون",
+   "tr": "'ishrun",
+   "en": "Twenty",
+   "uru": "بیس"
+  },
+  {
+   "v": 30,
+   "ai": "٣٠",
+   "ur": "۳۰",
+   "w": "ثلاثون",
+   "tr": "thalathun",
+   "en": "Thirty",
+   "uru": "تیس"
+  },
+  {
+   "v": 40,
+   "ai": "٤٠",
+   "ur": "۴۰",
+   "w": "أربعون",
+   "tr": "arba'un",
+   "en": "Forty",
+   "uru": "چالیس"
+  },
+  {
+   "v": 50,
+   "ai": "٥٠",
+   "ur": "۵۰",
+   "w": "خمسون",
+   "tr": "khamsun",
+   "en": "Fifty",
+   "uru": "پچاس"
+  },
+  {
+   "v": 60,
+   "ai": "٦٠",
+   "ur": "۶۰",
+   "w": "ستون",
+   "tr": "sittun",
+   "en": "Sixty",
+   "uru": "ساٹھ"
+  },
+  {
+   "v": 70,
+   "ai": "٧٠",
+   "ur": "۷۰",
+   "w": "سبعون",
+   "tr": "sab'un",
+   "en": "Seventy",
+   "uru": "ستر"
+  },
+  {
+   "v": 80,
+   "ai": "٨٠",
+   "ur": "۸۰",
+   "w": "ثمانون",
+   "tr": "thamanun",
+   "en": "Eighty",
+   "uru": "اسی"
+  },
+  {
+   "v": 90,
+   "ai": "٩٠",
+   "ur": "۹۰",
+   "w": "تسعون",
+   "tr": "tis'un",
+   "en": "Ninety",
+   "uru": "نوے"
+  },
+  {
+   "v": 100,
+   "ai": "١٠٠",
+   "ur": "۱۰۰",
+   "w": "مئة",
+   "tr": "mi'a",
+   "en": "One hundred",
+   "uru": "سو"
+  },
+  {
+   "v": 1000,
+   "ai": "١٠٠٠",
+   "ur": "۱۰۰۰",
+   "w": "ألف",
+   "tr": "alf",
+   "en": "One thousand",
+   "uru": "ہزار"
+  }
+ ],
+ "posters": [
+  {
+   "n": 1,
+   "title": {
+    "en": "Number 0",
+    "ur": "عدد 0",
+    "ar": "العدد 0"
+   },
+   "img": "/assets/learn/numbers/01-number-0.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "n": 2,
+   "title": {
+    "en": "Number 1",
+    "ur": "عدد 1",
+    "ar": "العدد 1"
+   },
+   "img": "/assets/learn/numbers/02-number-1.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "n": 3,
+   "title": {
+    "en": "Number 2",
+    "ur": "عدد 2",
+    "ar": "العدد 2"
+   },
+   "img": "/assets/learn/numbers/03-number-2.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "n": 4,
+   "title": {
+    "en": "Number 3",
+    "ur": "عدد 3",
+    "ar": "العدد 3"
+   },
+   "img": "/assets/learn/numbers/04-number-3.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "n": 5,
+   "title": {
+    "en": "Number 4",
+    "ur": "عدد 4",
+    "ar": "العدد 4"
+   },
+   "img": "/assets/learn/numbers/05-number-4.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "n": 6,
+   "title": {
+    "en": "Number 5",
+    "ur": "عدد 5",
+    "ar": "العدد 5"
+   },
+   "img": "/assets/learn/numbers/06-number-5.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "n": 7,
+   "title": {
+    "en": "Number 6",
+    "ur": "عدد 6",
+    "ar": "العدد 6"
+   },
+   "img": "/assets/learn/numbers/07-number-6.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "n": 8,
+   "title": {
+    "en": "Number 7",
+    "ur": "عدد 7",
+    "ar": "العدد 7"
+   },
+   "img": "/assets/learn/numbers/08-number-7.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "n": 9,
+   "title": {
+    "en": "Number 8",
+    "ur": "عدد 8",
+    "ar": "العدد 8"
+   },
+   "img": "/assets/learn/numbers/09-number-8.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "n": 10,
+   "title": {
+    "en": "Number 9",
+    "ur": "عدد 9",
+    "ar": "العدد 9"
+   },
+   "img": "/assets/learn/numbers/10-number-9.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "n": 11,
+   "title": {
+    "en": "Number 10",
+    "ur": "عدد 10",
+    "ar": "العدد 10"
+   },
+   "img": "/assets/learn/numbers/11-number-10.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "n": 12,
+   "title": {
+    "en": "Numbers 11–20",
+    "ur": "اعداد 11–20",
+    "ar": "الأعداد 11–20"
+   },
+   "img": "/assets/learn/numbers/12-numbers-11-20.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "n": 13,
+   "title": {
+    "en": "Numbers 21–30",
+    "ur": "اعداد 21–30",
+    "ar": "الأعداد 21–30"
+   },
+   "img": "/assets/learn/numbers/13-numbers-21-30.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "n": 14,
+   "title": {
+    "en": "Numbers 31–40",
+    "ur": "اعداد 31–40",
+    "ar": "الأعداد 31–40"
+   },
+   "img": "/assets/learn/numbers/14-numbers-31-40.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "n": 15,
+   "title": {
+    "en": "Numbers 41–50",
+    "ur": "اعداد 41–50",
+    "ar": "الأعداد 41–50"
+   },
+   "img": "/assets/learn/numbers/15-numbers-41-50.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "n": 16,
+   "title": {
+    "en": "Numbers 51–60",
+    "ur": "اعداد 51–60",
+    "ar": "الأعداد 51–60"
+   },
+   "img": "/assets/learn/numbers/16-numbers-51-60.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "n": 17,
+   "title": {
+    "en": "Numbers 61–70",
+    "ur": "اعداد 61–70",
+    "ar": "الأعداد 61–70"
+   },
+   "img": "/assets/learn/numbers/17-numbers-61-70.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "n": 18,
+   "title": {
+    "en": "Numbers 71–80",
+    "ur": "اعداد 71–80",
+    "ar": "الأعداد 71–80"
+   },
+   "img": "/assets/learn/numbers/18-numbers-71-80.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "n": 19,
+   "title": {
+    "en": "Numbers 81–90",
+    "ur": "اعداد 81–90",
+    "ar": "الأعداد 81–90"
+   },
+   "img": "/assets/learn/numbers/19-numbers-81-90.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "n": 20,
+   "title": {
+    "en": "Numbers 91–100",
+    "ur": "اعداد 91–100",
+    "ar": "الأعداد 91–100"
+   },
+   "img": "/assets/learn/numbers/20-numbers-91-100.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "n": 21,
+   "title": {
+    "en": "Hundreds 100–900",
+    "ur": "سینکڑے 100–900",
+    "ar": "المئات 100–900"
+   },
+   "img": "/assets/learn/numbers/21-hundreds-100-900.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "n": 22,
+   "title": {
+    "en": "Large numbers 1,000 to 1 billion",
+    "ur": "بڑے اعداد 1,000 سے 1 ارب تک",
+    "ar": "أعداد كبيرة من 1000 إلى مليار"
+   },
+   "img": "/assets/learn/numbers/22-large-numbers-1000-to-1billion.webp",
+   "w": 720,
+   "h": 900
+  }
+ ]
+}

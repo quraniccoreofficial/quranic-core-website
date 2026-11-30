@@ -1,0 +1,893 @@
+{
+ "pages": {
+  "learn": {
+   "en": [
+    "Free Learning Center | Quranic Core",
+    "Free Learning Center",
+    "Practise Arabic letters and numbers, learn daily duas, download printable resources and take a free level test."
+   ],
+   "ur": [
+    "مفت تعلیمی مرکز | Quranic Core",
+    "مفت تعلیمی مرکز",
+    "عربی حروف اور اعداد کی مشق کریں، روزمرہ دعائیں سیکھیں، پرنٹ ایبل مواد ڈاؤن لوڈ کریں اور مفت لیول ٹیسٹ دیں۔"
+   ],
+   "ar": [
+    "مركز التعلّم المجاني | Quranic Core",
+    "مركز التعلّم المجاني",
+    "تدرّب على الحروف والأرقام العربية، وتعلّم الأدعية اليومية، وحمّل المواد القابلة للطباعة، وأجرِ اختبار مستوى مجانياً."
+   ]
+  },
+  "alphabet": {
+   "en": [
+    "Arabic Alphabet for Beginners: 28 Letters with Pictures | Quranic Core",
+    "Arabic Alphabet",
+    "Learn the 28 Arabic letters with picture words, then test yourself with the practice quizzes."
+   ],
+   "ur": [
+    "عربی حروفِ تہجی: 28 حروف تصاویر کے ساتھ | Quranic Core",
+    "عربی حروفِ تہجی",
+    "28 عربی حروف تصویری الفاظ کے ساتھ سیکھیں، پھر مشقی کوئز سے خود کو جانچیں۔"
+   ],
+   "ar": [
+    "الحروف العربية للمبتدئين: 28 حرفاً مع الصور | Quranic Core",
+    "الحروف العربية",
+    "تعلّم الحروف العربية الثمانية والعشرين مع كلمات مصوّرة، ثم اختبر نفسك بالتمارين."
+   ]
+  },
+  "numbers": {
+   "en": [
+    "Arabic Numbers and Counting | Quranic Core",
+    "Arabic Numbers & Counting",
+    "Learn Arabic numerals and number words from 0 to one billion, then practise with a quiz."
+   ],
+   "ur": [
+    "عربی اعداد اور گنتی | Quranic Core",
+    "عربی اعداد اور گنتی",
+    "0 سے ایک ارب تک عربی ہندسے اور اعداد کے الفاظ سیکھیں، پھر کوئز سے مشق کریں۔"
+   ],
+   "ar": [
+    "الأرقام العربية والعدّ | Quranic Core",
+    "الأرقام العربية والعدّ",
+    "تعلّم الأرقام وألفاظ الأعداد العربية من 0 إلى مليار، ثم تدرّب بالاختبار."
+   ]
+  },
+  "duas": {
+   "en": [
+    "Daily Duas Library | Quranic Core",
+    "Daily Duas",
+    "A library of 30 dua posters supplied by Quranic Core, with the Arabic text, translation and reference printed on each poster."
+   ],
+   "ur": [
+    "روزمرہ دعاؤں کی لائبریری | Quranic Core",
+    "روزمرہ دعائیں",
+    "Quranic Core کے فراہم کردہ 30 دعا پوسٹرز، ہر پوسٹر پر عربی متن، ترجمہ اور حوالہ درج ہے۔"
+   ],
+   "ar": [
+    "مكتبة الأدعية اليومية | Quranic Core",
+    "الأدعية اليومية",
+    "مكتبة من 30 لوحة دعاء من Quranic Core، وعلى كل لوحة النص العربي والترجمة والمرجع."
+   ]
+  },
+  "names": {
+   "en": [
+    "Arabic Names | Quranic Core",
+    "Arabic Names",
+    "Browse Arabic names with their spelling and transliteration. Meanings are shown only when verified."
+   ],
+   "ur": [
+    "عربی نام | Quranic Core",
+    "عربی نام",
+    "عربی ناموں کا املا اور رومن تلفظ دیکھیں۔ مطلب صرف تصدیق کے بعد دکھایا جاتا ہے۔"
+   ],
+   "ar": [
+    "أسماء عربية | Quranic Core",
+    "أسماء عربية",
+    "تصفّح الأسماء العربية مع كتابتها ونطقها بالحروف اللاتينية. تُعرض المعاني فقط بعد التحقق منها."
+   ]
+  },
+  "resources": {
+   "en": [
+    "Free Learning Resources | Quranic Core",
+    "Free Learning Resources",
+    "Download printable Arabic alphabet and number charts, daily dua posters and a Hifz revision planner."
+   ],
+   "ur": [
+    "مفت تعلیمی وسائل | Quranic Core",
+    "مفت تعلیمی وسائل",
+    "عربی حروف اور اعداد کے چارٹ، روزمرہ دعا پوسٹرز اور حفظ کی دہرائی کا پلانر پرنٹ کے لیے ڈاؤن لوڈ کریں۔"
+   ],
+   "ar": [
+    "موارد تعليمية مجانية | Quranic Core",
+    "موارد تعليمية مجانية",
+    "حمّل جداول الحروف والأرقام العربية ولوحات الأدعية اليومية وخطة مراجعة الحفظ للطباعة."
+   ]
+  },
+  "test": {
+   "en": [
+    "Free Online Quran Level Test | Quranic Core",
+    "Free Quran Level Test",
+    "Answer 20 short questions on Qaida, Quran reading, Tajweed basics and Arabic basics to find a suitable starting course."
+   ],
+   "ur": [
+    "مفت آن لائن قرآن لیول ٹیسٹ | Quranic Core",
+    "مفت قرآن لیول ٹیسٹ",
+    "قاعدہ، قرآن پڑھنے، تجوید اور بنیادی عربی کے 20 مختصر سوالات حل کریں اور مناسب کورس معلوم کریں۔"
+   ],
+   "ar": [
+    "اختبار مستوى القرآن المجاني | Quranic Core",
+    "اختبار مستوى القرآن المجاني",
+    "أجب عن 20 سؤالاً قصيراً في القاعدة وقراءة القرآن وأساسيات التجويد والعربية لمعرفة الدورة المناسبة لبدايتك."
+   ]
+  },
+  "tz": {
+   "en": [
+    "International Time Zone Converter for Class Timings | Quranic Core",
+    "Time Zone Converter",
+    "Convert your class time between Pakistan, the UK, the USA, Canada, Australia, Saudi Arabia, the UAE and more, with daylight saving handled automatically."
+   ],
+   "ur": [
+    "کلاس کے اوقات کے لیے بین الاقوامی ٹائم زون کنورٹر | Quranic Core",
+    "ٹائم زون کنورٹر",
+    "پاکستان، برطانیہ، امریکہ، کینیڈا، آسٹریلیا، سعودی عرب، یو اے ای اور دیگر ممالک کے درمیان کلاس کا وقت تبدیل کریں؛ ڈے لائٹ سیونگ خود بخود شامل ہے۔"
+   ],
+   "ar": [
+    "محوّل المناطق الزمنية لمواعيد الحصص | Quranic Core",
+    "محوّل المناطق الزمنية",
+    "حوّل وقت حصتك بين باكستان وبريطانيا وأمريكا وكندا وأستراليا والسعودية والإمارات وغيرها، مع احتساب التوقيت الصيفي تلقائياً."
+   ]
+  },
+  "policies": {
+   "en": [
+    "Academy Policies | Quranic Core",
+    "Academy Policies",
+    "Our Privacy Policy is available now. The academy’s other policies will be published here once they are finalised."
+   ],
+   "ur": [
+    "اکیڈمی کی پالیسیز | Quranic Core",
+    "اکیڈمی کی پالیسیز",
+    "ہماری پرائیویسی پالیسی دستیاب ہے۔ اکیڈمی کی دیگر پالیسیاں حتمی ہونے کے بعد یہاں شائع کی جائیں گی۔"
+   ],
+   "ar": [
+    "سياسات الأكاديمية | Quranic Core",
+    "سياسات الأكاديمية",
+    "سياسة الخصوصية متاحة الآن. وستُنشر بقية سياسات الأكاديمية هنا بعد اعتمادها."
+   ]
+  },
+  "teachers": {
+   "en": [
+    "Online Quran Teachers | Quranic Core",
+    "Meet Our Teachers",
+    "Learn with dedicated Quran teachers who provide personalized guidance, individual attention, and a supportive learning environment."
+   ],
+   "ur": [
+    "آن لائن قرآن کے اساتذہ | Quranic Core",
+    "ہمارے اساتذہ سے ملیں",
+    "ایسے سرشار قرآن اساتذہ کے ساتھ سیکھیں جو ذاتی رہنمائی، انفرادی توجہ اور معاون ماحول فراہم کرتے ہیں۔"
+   ],
+   "ar": [
+    "معلّمو القرآن عبر الإنترنت | Quranic Core",
+    "تعرّف على معلّمينا",
+    "تعلّم مع معلّمين متفانين يقدّمون إرشاداً شخصياً واهتماماً فردياً وبيئة داعمة."
+   ]
+  },
+  "home": {
+   "en": [
+    "Learn Quran Online | Online Quran Academy | QURANIC CORE",
+    "Learn the Holy Quran and Arabic Online",
+    "Personalized one-to-one online Quran and Arabic classes for students around the world. One free trial class for every new student."
+   ],
+   "ur": [
+    "آن لائن قرآن سیکھیں | آن لائن قرآن اکیڈمی | QURANIC CORE",
+    "قرآنِ مجید اور عربی آن لائن سیکھیں",
+    "دنیا بھر کے طلبہ کے لیے انفرادی آن لائن قرآن اور عربی کلاسز۔ ہر نئے طالب علم کے لیے ایک مفت ٹرائل کلاس۔"
+   ],
+   "ar": [
+    "تعلّم القرآن عبر الإنترنت | أكاديمية القرآن | QURANIC CORE",
+    "تعلّم القرآن الكريم والعربية عبر الإنترنت",
+    "حصص قرآن وعربية فردية عبر الإنترنت للطلاب حول العالم. حصة تجريبية مجانية لكل طالب جديد."
+   ]
+  }
+ },
+ "lab": {
+  "learn": {
+   "en": "Learn",
+   "ur": "سیکھیں",
+   "ar": "تعلّم"
+  },
+  "home": {
+   "en": "Home",
+   "ur": "ہوم",
+   "ar": "الرئيسية"
+  },
+  "search": {
+   "en": "Search…",
+   "ur": "تلاش کریں…",
+   "ar": "ابحث…"
+  },
+  "cards": {
+   "en": {
+    "alphabet": "Practise the 28 letters with picture words and a quiz.",
+    "numbers": "Numerals, number words, numeral systems and a counting quiz.",
+    "duas": "30 dua posters organised by occasion, with a learned-checklist.",
+    "resources": "Printable charts, dua posters and a Hifz planner (PDF).",
+    "test": "20 questions to find a suitable starting course.",
+    "timezone": "Convert class times between countries, with daylight saving.",
+    "names": "Arabic names with spelling and transliteration."
+   },
+   "ur": {
+    "alphabet": "28 حروف کی تصویری الفاظ اور کوئز کے ساتھ مشق۔",
+    "numbers": "ہندسے، اعداد کے الفاظ، اعداد کے نظام اور گنتی کا کوئز۔",
+    "duas": "مواقع کے لحاظ سے 30 دعا پوسٹرز اور سیکھی ہوئی دعاؤں کی فہرست۔",
+    "resources": "پرنٹ ایبل چارٹس، دعا پوسٹرز اور حفظ پلانر (PDF)۔",
+    "test": "مناسب ابتدائی کورس معلوم کرنے کے 20 سوالات۔",
+    "timezone": "ڈے لائٹ سیونگ کے ساتھ ممالک کے درمیان کلاس کا وقت تبدیل کریں۔",
+    "names": "املا اور رومن تلفظ کے ساتھ عربی نام۔"
+   },
+   "ar": {
+    "alphabet": "تدرّب على الحروف الثمانية والعشرين مع كلمات مصوّرة واختبار.",
+    "numbers": "الأرقام وألفاظ الأعداد وأنظمة الأرقام واختبار في العدّ.",
+    "duas": "30 لوحة دعاء مرتّبة حسب المناسبة مع قائمة المحفوظ.",
+    "resources": "جداول قابلة للطباعة ولوحات أدعية وخطة للحفظ (PDF).",
+    "test": "20 سؤالاً لمعرفة الدورة المناسبة لبدايتك.",
+    "timezone": "حوّل مواعيد الحصص بين الدول مع التوقيت الصيفي.",
+    "names": "أسماء عربية مع الكتابة والنطق."
+   }
+  },
+  "alpha": {
+   "en": {
+    "gal": "The 28 Arabic letters",
+    "prac": "Practise",
+    "note": "Each card shows the letter, its name and a picture word. Tap a card to open the full poster."
+   },
+   "ur": {
+    "gal": "28 عربی حروف",
+    "prac": "مشق کریں",
+    "note": "ہر کارڈ پر حرف، اس کا نام اور تصویری لفظ ہے۔ پورا پوسٹر کھولنے کے لیے کارڈ دبائیں۔"
+   },
+   "ar": {
+    "gal": "الحروف العربية الثمانية والعشرون",
+    "prac": "تدرّب",
+    "note": "تُظهر كل بطاقة الحرف واسمه وكلمة مصوّرة. اضغط على البطاقة لفتح اللوحة كاملة."
+   }
+  },
+  "num": {
+   "en": {
+    "sys": "Numeral systems",
+    "sysp": "Three sets of digits are in everyday use. Arabic-Indic digits (٠–٩) are used in many Arabic-language contexts, while Western digits (0–9) are also common. Urdu and Persian use the Extended Arabic-Indic digits (۰–۹), where 4, 5 and 6 are written differently from Arabic.",
+    "w": "Western (0–9)",
+    "a": "Arabic-Indic (٠–٩)",
+    "u": "Extended Arabic-Indic (۰–۹, Urdu/Persian)",
+    "t0": "Numbers 0 to 10",
+    "t1": "Tens, hundred and thousand",
+    "hn": [
+     "Number",
+     "Arabic-Indic",
+     "Urdu digits",
+     "Arabic word",
+     "Pronunciation",
+     "Meaning"
+    ],
+    "post": "Number posters",
+    "prac": "Practise"
+   },
+   "ur": {
+    "sys": "اعداد کے نظام",
+    "sysp": "روزمرہ میں ہندسوں کے تین سیٹ استعمال ہوتے ہیں۔ عربی-ہندی ہندسے (٠–٩) عربی زبان کے بہت سے مقامات پر استعمال ہوتے ہیں، جبکہ مغربی ہندسے (0–9) بھی عام ہیں۔ اردو اور فارسی میں توسیع شدہ عربی-ہندی ہندسے (۰–۹) استعمال ہوتے ہیں جن میں 4، 5 اور 6 عربی سے مختلف لکھے جاتے ہیں۔",
+    "w": "مغربی (0–9)",
+    "a": "عربی-ہندی (٠–٩)",
+    "u": "توسیع شدہ عربی-ہندی (۰–۹، اردو/فارسی)",
+    "t0": "اعداد 0 سے 10",
+    "t1": "دہائیاں، سو اور ہزار",
+    "hn": [
+     "عدد",
+     "عربی ہندسہ",
+     "اردو ہندسہ",
+     "عربی لفظ",
+     "تلفظ",
+     "مطلب"
+    ],
+    "post": "اعداد کے پوسٹرز",
+    "prac": "مشق کریں"
+   },
+   "ar": {
+    "sys": "أنظمة الأرقام",
+    "sysp": "تُستخدم ثلاث مجموعات من الأرقام في الحياة اليومية. تُستعمل الأرقام الهندية العربية (٠–٩) في كثير من سياقات اللغة العربية، كما تنتشر الأرقام الغربية (0–9). وتستخدم الأردية والفارسية الأرقام الهندية العربية الممتدة (۰–۹) حيث تُكتب 4 و5 و6 بشكل مختلف عن العربية.",
+    "w": "الغربية (0–9)",
+    "a": "الهندية العربية (٠–٩)",
+    "u": "الهندية العربية الممتدة (۰–۹، الأردية/الفارسية)",
+    "t0": "الأعداد من 0 إلى 10",
+    "t1": "العشرات والمئة والألف",
+    "hn": [
+     "العدد",
+     "الرقم العربي",
+     "الرقم الأردي",
+     "اللفظ بالعربية",
+     "النطق",
+     "المعنى"
+    ],
+    "post": "لوحات الأعداد",
+    "prac": "تدرّب"
+   }
+  },
+  "dua": {
+   "en": {
+    "note": "These posters are supplied by Quranic Core. The Arabic text, translation and reference are printed on each poster.",
+    "all": "All"
+   },
+   "ur": {
+    "note": "یہ پوسٹرز Quranic Core کے فراہم کردہ ہیں۔ ہر پوسٹر پر عربی متن، ترجمہ اور حوالہ درج ہے۔",
+    "all": "تمام"
+   },
+   "ar": {
+    "note": "هذه اللوحات من إعداد Quranic Core. وعلى كل لوحة النص العربي والترجمة والمرجع.",
+    "all": "الكل"
+   }
+  },
+  "res": {
+   "en": {
+    "dl": "Download PDF",
+    "pg": "pages",
+    "mb": "MB",
+    "lang": {
+     "AR": "Arabic",
+     "EN": "English"
+    }
+   },
+   "ur": {
+    "dl": "PDF ڈاؤن لوڈ کریں",
+    "pg": "صفحات",
+    "mb": "ایم بی",
+    "lang": {
+     "AR": "عربی",
+     "EN": "انگریزی"
+    }
+   },
+   "ar": {
+    "dl": "تحميل PDF",
+    "pg": "صفحات",
+    "mb": "ميغابايت",
+    "lang": {
+     "AR": "العربية",
+     "EN": "الإنجليزية"
+    }
+   }
+  },
+  "nojs": {
+   "en": "Please enable JavaScript to use this tool.",
+   "ur": "اس ٹول کے لیے براہ کرم جاوا اسکرپٹ فعال کریں۔",
+   "ar": "يرجى تفعيل جافا سكربت لاستخدام هذه الأداة."
+  }
+ },
+ "home": {
+  "badge": {
+   "en": "",
+   "ur": "ہر نئے طالب علم کے لیے<br>ایک مفت ٹرائل کلاس!",
+   "ar": "حصة تجريبية مجانية<br>لكل طالب جديد!"
+  },
+  "h1": {
+   "en": "",
+   "ur": "قرآنِ مجید اور عربی<br>آن لائن سیکھیں",
+   "ar": "تعلّم القرآن الكريم<br>والعربية عبر الإنترنت"
+  },
+  "lead": {
+   "en": "",
+   "ur": "دنیا بھر کے طلبہ کے لیے انفرادی (ون ٹو ون) آن لائن قرآن اور عربی کلاسز۔",
+   "ar": "حصص قرآن وعربية فردية (واحد لواحد) عبر الإنترنت للطلاب حول العالم."
+  },
+  "book": {
+   "en": "",
+   "ur": "مفت ٹرائل کلاس بُک کریں",
+   "ar": "احجز حصة تجريبية مجانية"
+  },
+  "book2": {
+   "en": "",
+   "ur": "مفت 30 منٹ کی ٹرائل کلاس",
+   "ar": "حصة تجريبية مجانية مدتها 30 دقيقة"
+  },
+  "explore": {
+   "en": "",
+   "ur": "کورسز دیکھیں",
+   "ar": "استعرض الدورات"
+  },
+  "enroll": {
+   "en": "",
+   "ur": "داخلہ لیں",
+   "ar": "سجّل الآن"
+  },
+  "wh": {
+   "en": "",
+   "ur": "Quranic Core میں خوش آمدید",
+   "ar": "مرحباً بكم في Quranic Core"
+  },
+  "wp": {
+   "en": "",
+   "ur": [
+    "Quranic Core ایک آن لائن قرآن اور عربی اکیڈمی ہے جو ہر عمر کے طلبہ کو قرآن پڑھنے، تلاوت، حفظ کی دہرائی اور عربی زبان کی مہارت بہتر بنانے میں مدد دیتی ہے۔",
+    "ہم انفرادی (ون ٹو ون) آن لائن اسباق اور لچکدار کلاس اوقات فراہم کرتے ہیں۔",
+    "ہمارا مقصد سیکھنے کو بامعنی، آسان اور دنیا بھر کے طلبہ کے لیے مفید بنانا ہے۔"
+   ],
+   "ar": [
+    "Quranic Core أكاديمية عبر الإنترنت لتعليم القرآن والعربية، تساعد الطلاب من جميع الأعمار على تحسين قراءة القرآن والتلاوة ومراجعة الحفظ ومهارات اللغة العربية.",
+    "نقدّم دروساً فردية (واحد لواحد) عبر الإنترنت مع مواعيد مرنة للحصص.",
+    "هدفنا أن يكون التعلّم ذا معنى ومتاحاً ومفيداً للطلاب حول العالم."
+   ]
+  },
+  "why": {
+   "en": "",
+   "ur": "ہمیں کیوں منتخب کریں؟",
+   "ar": "لماذا Quranic Core؟"
+  },
+  "wl": {
+   "en": "",
+   "ur": [
+    [
+     "🧑‍🏫",
+     "انفرادی ون ٹو ون اسباق",
+     "ہر طالب علم کو انفرادی آن لائن اسباق میں ذاتی توجہ ملتی ہے۔"
+    ],
+    [
+     "🗣️",
+     "اردو اور عربی میں تدریس",
+     "طلبہ اردو اور عربی میں رہنمائی کے ساتھ سیکھ سکتے ہیں۔"
+    ],
+    [
+     "🕒",
+     "لچکدار کلاس اوقات",
+     "کلاس کے اوقات طالب علم اور استاد کی دستیابی کے مطابق طے کیے جاتے ہیں۔"
+    ],
+    [
+     "📖",
+     "باقاعدہ مشق",
+     "ہوم ورک، پڑھنے کی مشق اور دہرائی کی مشقیں مسلسل سیکھنے میں مدد دیتی ہیں۔"
+    ],
+    [
+     "🌍",
+     "دنیا بھر کے طلبہ کا خیرمقدم",
+     "مختلف ممالک کے طلبہ Quranic Core میں داخلے کے لیے درخواست دے سکتے ہیں۔"
+    ],
+    [
+     "🎁",
+     "مفت ٹرائل کلاس",
+     "ہر نئے طالب علم کو ایک مفت ٹرائل کلاس ملتی ہے۔"
+    ]
+   ],
+   "ar": [
+    [
+     "🧑‍🏫",
+     "دروس فردية (واحد لواحد)",
+     "يحصل كل طالب على اهتمام شخصي من خلال دروس فردية عبر الإنترنت."
+    ],
+    [
+     "🗣️",
+     "التدريس بالأردية والعربية",
+     "يمكن للطلاب التعلّم بإرشاد باللغتين الأردية والعربية."
+    ],
+    [
+     "🕒",
+     "مواعيد مرنة للحصص",
+     "تُحدَّد مواعيد الحصص بحسب توفر الطالب والمعلّم."
+    ],
+    [
+     "📖",
+     "تدريب منتظم",
+     "الواجبات وتدريبات القراءة والمراجعة تدعم التعلّم المستمر."
+    ],
+    [
+     "🌍",
+     "نرحّب بالطلاب من أنحاء العالم",
+     "يمكن للطلاب من دول مختلفة التقدّم للالتحاق بـ Quranic Core."
+    ],
+    [
+     "🎁",
+     "حصة تجريبية مجانية",
+     "يحصل كل طالب جديد على حصة تجريبية مجانية واحدة."
+    ]
+   ]
+  },
+  "ch": {
+   "en": "",
+   "ur": "ہمارے چار کورسز",
+   "ar": "دوراتنا الأربع"
+  },
+  "cl": {
+   "en": "",
+   "ur": [
+    [
+     "nazra",
+     "learn-quran-online",
+     "قرآن ناظرہ",
+     "ذاتی رہنمائی کے ساتھ قرآن پڑھنے، درست تلفظ اور روانی کی مشق۔"
+    ],
+    [
+     "qaida",
+     "tajweed-basics",
+     "قاعدہ",
+     "عربی پڑھنے کی مضبوط بنیاد بنائیں اور قرآن پڑھنے کی تیاری کریں۔"
+    ],
+    [
+     "arabic",
+     "basic-arabic-for-quran-students",
+     "بنیادی عربی",
+     "الفاظ، معانی، آسان جملوں اور ابتدائی قواعد کے ذریعے عربی کی بنیاد مضبوط کریں۔"
+    ],
+    [
+     "hifz",
+     "hifz-revision-tips",
+     "حفظ کی دہرائی (منزل)",
+     "ان طلبہ کے لیے جو قرآن کے کچھ حصے یا پورا قرآن یاد کر چکے ہیں اور اسے مضبوط رکھنا چاہتے ہیں۔"
+    ]
+   ],
+   "ar": [
+    [
+     "nazra",
+     "learn-quran-online",
+     "القرآن (ناظرة)",
+     "تحسين قراءة القرآن بإرشاد شخصي مع العناية بالنطق الصحيح والطلاقة."
+    ],
+    [
+     "qaida",
+     "tajweed-basics",
+     "القاعدة",
+     "ابنِ أساساً قوياً في قراءة العربية واستعد لقراءة القرآن الكريم."
+    ],
+    [
+     "arabic",
+     "basic-arabic-for-quran-students",
+     "العربية الأساسية",
+     "طوّر أساسك في اللغة العربية عبر المفردات ومعاني الكلمات والجمل البسيطة والنحو التمهيدي."
+    ],
+    [
+     "hifz",
+     "hifz-revision-tips",
+     "مراجعة الحفظ (المنزل)",
+     "لطلاب حفظوا أجزاء من القرآن أو القرآن كاملاً ويريدون الحفاظ على محفوظهم وتقويته."
+    ]
+   ]
+  },
+  "more": {
+   "en": "",
+   "ur": "مزید جانیں",
+   "ar": "اعرف المزيد"
+  },
+  "note": {
+   "en": "",
+   "ur": "کورسز کے تفصیلی صفحات فی الحال انگریزی میں ہیں۔",
+   "ar": "صفحات تفاصيل الدورات متوفرة حالياً بالإنجليزية."
+  },
+  "jh": {
+   "en": "",
+   "ur": "Quranic Core میں شامل ہوں",
+   "ar": "انضم إلى Quranic Core"
+  },
+  "jp": {
+   "en": "",
+   "ur": "اپنے قرآن اور عربی سیکھنے کے سفر کا پہلا قدم اٹھائیں۔ رجسٹریشن فارم مکمل کریں تاکہ ہماری ٹیم آپ کی ضروریات سمجھ کر آپ سے رابطہ کر سکے۔ رجسٹریشن جمع کرانے سے داخلہ یا کلاس کا شیڈول خودبخود طے نہیں ہو جاتا۔",
+   "ar": "اتخذ الخطوة الأولى في رحلتك لتعلّم القرآن والعربية. املأ نموذج التسجيل ليفهم فريقنا احتياجاتك ويتواصل معك. لا يعني إرسال النموذج تأكيد القبول أو موعد الحصة تلقائياً."
+  },
+  "reg": {
+   "en": "",
+   "ur": "رجسٹریشن فارم مکمل کریں",
+   "ar": "أكمل نموذج التسجيل"
+  },
+  "wa": {
+   "en": "",
+   "ur": "واٹس ایپ پر پیغام کریں",
+   "ar": "راسلنا على واتساب"
+  }
+ },
+ "teach": {
+  "role": {
+   "en": {},
+   "ur": {
+    "Founder": "بانی",
+    "Co-Founder": "شریک بانی",
+    "Academy Teacher": "اکیڈمی کے استاد"
+   },
+   "ar": {
+    "Founder": "المؤسس",
+    "Co-Founder": "المؤسس المشارك",
+    "Academy Teacher": "معلّم في الأكاديمية"
+   }
+  },
+  "area": {
+   "en": {},
+   "ur": {
+    "Quran Nazra": "قرآن ناظرہ",
+    "Qaida": "قاعدہ",
+    "Basic Arabic Learning": "بنیادی عربی",
+    "Hifz and Revision": "حفظ اور دہرائی"
+   },
+   "ar": {
+    "Quran Nazra": "القرآن (ناظرة)",
+    "Qaida": "القاعدة",
+    "Basic Arabic Learning": "العربية الأساسية",
+    "Hifz and Revision": "الحفظ والمراجعة"
+   }
+  },
+  "exp": {
+   "en": {},
+   "ur": {
+    "4 Years": "4 سال کا تدریسی تجربہ",
+    "2 Years": "2 سال کا تدریسی تجربہ",
+    "1 Year": "1 سال کا تدریسی تجربہ"
+   },
+   "ar": {
+    "4 Years": "خبرة 4 سنوات في التدريس",
+    "2 Years": "خبرة سنتين في التدريس",
+    "1 Year": "خبرة سنة واحدة في التدريس"
+   }
+  }
+ },
+ "ui": {
+  "en": {
+   "next": "Next",
+   "prev": "Back",
+   "finish": "Finish",
+   "again": "Try again",
+   "score": "Score",
+   "best": "Best score",
+   "right": "Correct!",
+   "wrong": "Not quite.",
+   "was": "Correct answer:",
+   "qn": "Question {n} of {t}",
+   "start": "Start quiz",
+   "res": "{s} out of {t}",
+   "good": "Well done! Keep practising regularly.",
+   "keep": "Good effort. Revise and try again.",
+   "aq": "Which letter is this?",
+   "wq": "What does this word mean?",
+   "t1": "Letter quiz",
+   "t2": "Picture-word quiz",
+   "n1": "What is the Arabic word for this numeral?",
+   "n2": "Which numeral matches this Arabic word?",
+   "tn": "Number quiz",
+   "dl": "Mark as learned",
+   "dd": "Learned ✓",
+   "dp": "{n} of {t} duas marked as learned",
+   "dn": "No duas match your search.",
+   "rn": "No resources match your search.",
+   "T": {
+    "intro": "Answer 20 short questions. Optionally add your name and age to include them in the WhatsApp result message.",
+    "name": "Name (optional)",
+    "age": "Age (optional)",
+    "start": "Start the test",
+    "qn": "Question {n} of {t}",
+    "cat": {
+     "qaida": "Qaida (letters & marks)",
+     "reading": "Quran reading",
+     "tajweed": "Tajweed basics",
+     "arabic": "Arabic basics"
+    },
+    "pick": "Please choose an answer to continue.",
+    "see": "See my result",
+    "rt": "Your result",
+    "sc": "Total score",
+    "bd": "Score by category",
+    "lv": "Your approximate level",
+    "rec": "Suggested next step",
+    "lvl": {
+     "beginner": [
+      "Beginner",
+      "You are at the start of your Quran reading journey.",
+      "Start with the Qaida course, then continue to Quran Nazra."
+     ],
+     "elementary": [
+      "Elementary",
+      "You know some of the basics and will benefit from guided practice.",
+      "Revise Qaida with a teacher and begin Quran Nazra."
+     ],
+     "intermediate": [
+      "Intermediate",
+      "You have a good grasp of the basics.",
+      "Continue with Quran Nazra, paying attention to Tajweed, and consider Basic Arabic Learning."
+     ],
+     "practice": [
+      "Needs Reading Practice",
+      "Your general knowledge is fine, but your reading skills need more practice.",
+      "Focus on guided reading practice in Quran Nazra."
+     ]
+    },
+    "disc": "This is an approximate learning assessment, not a formal scholarly certification. A teacher will confirm your level in your free trial class.",
+    "wa": "Send my result on WhatsApp",
+    "book": "BOOK FREE TRIAL CLASS",
+    "again": "Restart the test",
+    "courses": "Related courses"
+   },
+   "Z": {
+    "from": "Class time in",
+    "date": "Date",
+    "time": "Time",
+    "now": "Use current time",
+    "other": "Other time zone…",
+    "conv": "Converted times",
+    "same": "Same day",
+    "next": "Next day",
+    "prev": "Previous day",
+    "dst": "Daylight saving time",
+    "std": "Standard time",
+    "bad": "Please choose a valid date and time.",
+    "gap": "This local time does not exist on that date because clocks move forward. The nearest valid time is used."
+   }
+  },
+  "ur": {
+   "next": "آگے",
+   "prev": "پیچھے",
+   "finish": "مکمل کریں",
+   "again": "دوبارہ کوشش کریں",
+   "score": "اسکور",
+   "best": "بہترین اسکور",
+   "right": "درست!",
+   "wrong": "درست نہیں۔",
+   "was": "درست جواب:",
+   "qn": "سوال {n} از {t}",
+   "start": "کوئز شروع کریں",
+   "res": "{t} میں سے {s}",
+   "good": "شاباش! باقاعدہ مشق جاری رکھیں۔",
+   "keep": "اچھی کوشش۔ دہرائیں اور دوبارہ کوشش کریں۔",
+   "aq": "یہ کون سا حرف ہے؟",
+   "wq": "اس لفظ کا مطلب کیا ہے؟",
+   "t1": "حروف کا کوئز",
+   "t2": "تصویری الفاظ کا کوئز",
+   "n1": "اس ہندسے کا عربی لفظ کیا ہے؟",
+   "n2": "اس عربی لفظ سے کون سا ہندسہ ملتا ہے؟",
+   "tn": "اعداد کا کوئز",
+   "dl": "سیکھ لی",
+   "dd": "سیکھ لی ✓",
+   "dp": "{t} میں سے {n} دعائیں سیکھ لی ہیں",
+   "dn": "آپ کی تلاش سے کوئی دعا نہیں ملی۔",
+   "rn": "آپ کی تلاش سے کوئی مواد نہیں ملا۔",
+   "T": {
+    "intro": "20 مختصر سوالات حل کریں۔ چاہیں تو نام اور عمر لکھیں تاکہ واٹس ایپ نتیجے کے پیغام میں شامل ہو سکیں۔",
+    "name": "نام (اختیاری)",
+    "age": "عمر (اختیاری)",
+    "start": "ٹیسٹ شروع کریں",
+    "qn": "سوال {n} از {t}",
+    "cat": {
+     "qaida": "قاعدہ (حروف اور علامات)",
+     "reading": "قرآن پڑھنا",
+     "tajweed": "تجوید کی بنیاد",
+     "arabic": "بنیادی عربی"
+    },
+    "pick": "آگے بڑھنے کے لیے جواب منتخب کریں۔",
+    "see": "میرا نتیجہ دیکھیں",
+    "rt": "آپ کا نتیجہ",
+    "sc": "کل اسکور",
+    "bd": "زمرہ وار اسکور",
+    "lv": "آپ کی تقریبی سطح",
+    "rec": "تجویز کردہ اگلا قدم",
+    "lvl": {
+     "beginner": [
+      "مبتدی",
+      "آپ قرآن پڑھنے کے سفر کے آغاز میں ہیں۔",
+      "قاعدہ کورس سے آغاز کریں، پھر قرآن ناظرہ جاری رکھیں۔"
+     ],
+     "elementary": [
+      "ابتدائی",
+      "آپ بنیادی باتیں جانتے ہیں اور رہنمائی کے ساتھ مشق سے فائدہ اٹھائیں گے۔",
+      "استاد کے ساتھ قاعدہ دہرائیں اور قرآن ناظرہ شروع کریں۔"
+     ],
+     "intermediate": [
+      "درمیانی",
+      "آپ کی بنیاد اچھی ہے۔",
+      "قرآن ناظرہ جاری رکھیں، تجوید پر توجہ دیں اور بنیادی عربی پر غور کریں۔"
+     ],
+     "practice": [
+      "پڑھنے کی مشق درکار",
+      "آپ کی عمومی معلومات ٹھیک ہیں مگر پڑھنے کی مہارت کو مزید مشق چاہیے۔",
+      "قرآن ناظرہ میں رہنمائی کے ساتھ پڑھنے کی مشق پر توجہ دیں۔"
+     ]
+    },
+    "disc": "یہ تعلیمی سطح کا تقریبی اندازہ ہے، کوئی باقاعدہ علمی سند نہیں۔ آپ کی مفت ٹرائل کلاس میں استاد آپ کی سطح کی تصدیق کریں گے۔",
+    "wa": "میرا نتیجہ واٹس ایپ پر بھیجیں",
+    "book": "مفت ٹرائل کلاس بُک کریں",
+    "again": "ٹیسٹ دوبارہ شروع کریں",
+    "courses": "متعلقہ کورسز"
+   },
+   "Z": {
+    "from": "کلاس کا وقت (ٹائم زون)",
+    "date": "تاریخ",
+    "time": "وقت",
+    "now": "موجودہ وقت استعمال کریں",
+    "other": "کوئی اور ٹائم زون…",
+    "conv": "تبدیل شدہ اوقات",
+    "same": "اسی دن",
+    "next": "اگلا دن",
+    "prev": "پچھلا دن",
+    "dst": "ڈے لائٹ سیونگ ٹائم",
+    "std": "معیاری وقت",
+    "bad": "درست تاریخ اور وقت منتخب کریں۔",
+    "gap": "اس تاریخ پر یہ مقامی وقت موجود نہیں کیونکہ گھڑیاں آگے ہو جاتی ہیں۔ قریب ترین درست وقت استعمال کیا گیا ہے۔"
+   }
+  },
+  "ar": {
+   "next": "التالي",
+   "prev": "السابق",
+   "finish": "إنهاء",
+   "again": "حاول مرة أخرى",
+   "score": "النتيجة",
+   "best": "أفضل نتيجة",
+   "right": "صحيح!",
+   "wrong": "ليس تماماً.",
+   "was": "الإجابة الصحيحة:",
+   "qn": "السؤال {n} من {t}",
+   "start": "ابدأ الاختبار",
+   "res": "{s} من {t}",
+   "good": "أحسنت! واصل التدرّب بانتظام.",
+   "keep": "محاولة جيدة. راجع وحاول مجدداً.",
+   "aq": "أي حرف هذا؟",
+   "wq": "ما معنى هذه الكلمة؟",
+   "t1": "اختبار الحروف",
+   "t2": "اختبار الكلمات المصوّرة",
+   "n1": "ما اللفظ العربي لهذا الرقم؟",
+   "n2": "أي رقم يطابق هذه الكلمة العربية؟",
+   "tn": "اختبار الأرقام",
+   "dl": "تم حفظها",
+   "dd": "تم الحفظ ✓",
+   "dp": "{n} من {t} أدعية محفوظة",
+   "dn": "لا توجد أدعية مطابقة لبحثك.",
+   "rn": "لا توجد موارد مطابقة لبحثك.",
+   "T": {
+    "intro": "أجب عن 20 سؤالاً قصيراً. يمكنك إضافة اسمك وعمرك ليُدرَجا في رسالة النتيجة على واتساب.",
+    "name": "الاسم (اختياري)",
+    "age": "العمر (اختياري)",
+    "start": "ابدأ الاختبار",
+    "qn": "السؤال {n} من {t}",
+    "cat": {
+     "qaida": "القاعدة (الحروف والعلامات)",
+     "reading": "قراءة القرآن",
+     "tajweed": "أساسيات التجويد",
+     "arabic": "أساسيات العربية"
+    },
+    "pick": "اختر إجابة للمتابعة.",
+    "see": "عرض نتيجتي",
+    "rt": "نتيجتك",
+    "sc": "المجموع",
+    "bd": "النتيجة حسب التصنيف",
+    "lv": "مستواك التقريبي",
+    "rec": "الخطوة المقترحة",
+    "lvl": {
+     "beginner": [
+      "مبتدئ",
+      "أنت في بداية رحلتك مع قراءة القرآن.",
+      "ابدأ بدورة القاعدة ثم تابع مع القرآن (ناظرة)."
+     ],
+     "elementary": [
+      "أولي",
+      "تعرف بعض الأساسيات وستستفيد من التدريب الموجّه.",
+      "راجع القاعدة مع معلّم وابدأ دورة القرآن (ناظرة)."
+     ],
+     "intermediate": [
+      "متوسط",
+      "لديك فهم جيد للأساسيات.",
+      "تابع دورة القرآن (ناظرة) مع العناية بالتجويد، وفكّر في تعلّم العربية الأساسية."
+     ],
+     "practice": [
+      "يحتاج إلى تدريب على القراءة",
+      "معلوماتك العامة جيدة لكن مهارة القراءة تحتاج إلى مزيد من التدريب.",
+      "ركّز على التدريب الموجّه على القراءة في دورة القرآن (ناظرة)."
+     ]
+    },
+    "disc": "هذا تقدير تقريبي للمستوى التعليمي وليس شهادة علمية رسمية. سيؤكد المعلّم مستواك في حصتك التجريبية المجانية.",
+    "wa": "أرسل نتيجتي عبر واتساب",
+    "book": "احجز حصة تجريبية مجانية",
+    "again": "إعادة الاختبار",
+    "courses": "الدورات ذات الصلة"
+   },
+   "Z": {
+    "from": "وقت الحصة بتوقيت",
+    "date": "التاريخ",
+    "time": "الوقت",
+    "now": "استخدم الوقت الحالي",
+    "other": "منطقة زمنية أخرى…",
+    "conv": "الأوقات المحوّلة",
+    "same": "اليوم نفسه",
+    "next": "اليوم التالي",
+    "prev": "اليوم السابق",
+    "dst": "التوقيت الصيفي",
+    "std": "التوقيت القياسي",
+    "bad": "يرجى اختيار تاريخ ووقت صحيحين.",
+    "gap": "هذا الوقت المحلي غير موجود في ذلك التاريخ بسبب تقديم الساعة. استُخدم أقرب وقت صحيح."
+   }
+  }
+ }
+}

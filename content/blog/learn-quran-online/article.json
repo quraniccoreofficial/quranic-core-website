@@ -1,0 +1,10 @@
+{
+  "category": "online-quran-education",
+  "date": "2026-11-27",
+  "updated": null,
+  "featured": true,
+  "image": "learn-quran-online",
+  "primaryKeyword": "learn Quran online",
+  "related": ["noorani-qaida-guide","daily-quran-reading-routine"],
+  "courses": ["qaida","nazra"]
+}

@@ -1,0 +1,130 @@
+{
+ "slug": "how-to-learn-quran-reading-from-the-beginning",
+ "title": "How to Learn Quran Reading from the Beginning",
+ "description": "A clear roadmap from Arabic letters to fluent Quran reading, including the most common reading mistakes and how to correct them.",
+ "category": "quran-reading",
+ "date": "2026-12-03",
+ "updated": "2026-12-04",
+ "readMinutes": 7,
+ "featured": true,
+ "summary": "A stage-by-stage roadmap from recognising letters to reading the Quran fluently, with the mistakes beginners most often make along the way.",
+ "sections": [
+  {
+   "h": "The journey in stages",
+   "blocks": [
+    "Learning to read the Quran from zero can feel like one huge task. It becomes manageable when you split it into stages and stay at each stage until it is comfortable. Teachers sometimes differ on details, but the overall order below is widely used.",
+    {
+     "ol": [
+      "**Recognise the letters** and say their names and basic sounds.",
+      "**Learn the short vowels** (fatha, kasra, damma) so letters can become syllables.",
+      "**Join letters** into words, noticing how shapes change at the start, middle and end.",
+      "**Add the remaining signs:** sukoon, shaddah, tanween and the long vowels.",
+      "**Read short passages slowly** with a teacher's correction.",
+      "**Build fluency** through regular reading of a limited portion, then extend it.",
+      "**Refine** pronunciation and rules of tajweed gradually."
+     ]
+    },
+    "Stages one to four are normally covered in a Qaida course. Stages five to seven are the focus of a [Nazra Quran course](/courses/quran-nazra/)."
+   ]
+  },
+  {
+   "h": "Stage 1 to 3: letters, vowels and joining",
+   "blocks": [
+    "Arabic has 28 letters and is written from right to left. Many letters look similar apart from the dots, so beginners learn them in families of similar shapes. Our [Arabic alphabet page](/arabic-learning/alphabet/) shows each letter with a picture word to help memory.",
+    "Short vowels are small marks above or below a letter. Fatha is a small stroke above, kasra a small stroke below, and damma a small curl above. Together with the letters they create the sounds you will hear in every verse.",
+    "When letters join, their shapes adapt. Practise reading the same letter in its isolated, initial, medial and final forms, because they appear differently in real text.",
+    "If you are starting here, begin with [Noorani Qaida for beginners](/blog/noorani-qaida-for-beginners/) and the [Arabic letters guide](/blog/arabic-letters-for-beginners/)."
+   ]
+  },
+  {
+   "h": "Stage 4 to 5: signs and first passages",
+   "blocks": [
+    "Once the vowels are steady, you add the signs that shape rhythm and sound.",
+    {
+     "ul": [
+      "**Sukoon** marks a consonant with no vowel; the letter closes the syllable.",
+      "**Shaddah** marks a doubled letter, pronounced with a slight pause on the stress.",
+      "**Tanween** is a doubled vowel mark at the end of a word, giving an extra n sound.",
+      "**Long vowels** come from alif, waw and ya in specific positions and are held longer."
+     ]
+    },
+    "At this point, ask the teacher to give you a short passage rather than a long page. Reading ten lines carefully is more valuable than reading two pages with hidden errors."
+   ]
+  },
+  {
+   "h": "Stage 6: fluency comes from repetition",
+   "blocks": [
+    "Fluency does not come from reading faster. It comes from reading the same material correctly enough times that your eyes and mouth no longer hesitate. A simple pattern works well:",
+    {
+     "ol": [
+      "Read the passage slowly, pointing to each word.",
+      "Repeat it aloud until you can read it with no pauses.",
+      "Read it once more the next day before moving on.",
+      "Only then add the next few lines."
+     ]
+    },
+    "The Quran itself describes recitation as measured and unhurried. Chapter 73, verse 4 instructs the Prophet to recite the Quran in a slow, measured way (tartil). You do not need to treat this as a technical ruling to take the lesson from it: slow and accurate is the right pace to build the habit."
+   ]
+  },
+  {
+   "h": "Common reading mistakes and how to fix them",
+   "blocks": [
+    {
+     "h3": "Mixing up similar-sounding letters",
+     "p": "Letters such as the throat sounds and the heavy and light pairs are easily confused. Ask your teacher to say two sounds side by side, then repeat them until you can hear the difference yourself."
+    },
+    {
+     "h3": "Rushing short vowels or shortening long ones",
+     "p": "Beginners sometimes read every vowel at the same length. Tap a steady beat while reading so that short vowels are brief and long vowels are held."
+    },
+    {
+     "h3": "Skipping signs",
+     "p": "Eyes jump over small marks. Slow down and touch each mark until the habit changes."
+    },
+    {
+     "h3": "Guessing from memory instead of reading",
+     "p": "If you have heard a passage often you may recite it from memory and miss text errors. Read a passage you do not know well from time to time to check your real reading."
+    },
+    {
+     "h3": "Reading silently",
+     "p": "Silent reading cannot be corrected. Always read aloud, even softly."
+    }
+   ]
+  },
+  {
+   "h": "How a teacher speeds this up",
+   "blocks": [
+    "You can learn a great deal alone from books and audio, but a teacher hears what you cannot: a sound slightly out of place, a vowel too long or a habit repeated across pages. In a one-to-one setting this feedback is immediate. Quranic Core teaches in Urdu and Arabic, and you can see how the stages above map to the [courses](/courses/). To see the format in practice, [book a free 30-minute trial class](/free-trial/), or take the [level test](/level-test/) for an approximate starting point."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How long does it take to learn to read the Quran?",
+   "a": "It varies with age, practice time and starting point. A teacher can give a realistic estimate after hearing you read. Be wary of fixed guarantees."
+  },
+  {
+   "q": "Should I learn Qaida first?",
+   "a": "If you cannot yet read Arabic letters with vowels confidently, yes. It builds the foundation that makes later reading smoother."
+  },
+  {
+   "q": "Can I learn without a teacher?",
+   "a": "Books and audio help, but correction from a qualified teacher is the most reliable way to avoid errors becoming habits."
+  }
+ ],
+ "references": [
+  {
+   "text": "Quran 73:4 (Surah Al-Muzzammil): recite the Quran with measured recitation; translation text from the Quranic Arabic Corpus.",
+   "url": "https://corpus.quran.com/translation.jsp?chapter=73&verse=4"
+  }
+ ],
+ "related": [
+  "noorani-qaida-for-beginners",
+  "daily-quran-reading-routine",
+  "tajweed-basics-for-beginners"
+ ],
+ "courses": [
+  "qaida",
+  "nazra"
+ ]
+}

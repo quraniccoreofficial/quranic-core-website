@@ -1,0 +1,103 @@
+محمد|Muhammad|Boys|Praised; one who is much praised|قابلِ تعریف، بہت سراہا گیا|المحمود، كثير الحمد
+أحمد|Ahmad|Boys|Most praiseworthy|سب سے زیادہ قابلِ تعریف|الأكثر حمدًا
+عبد الله|Abdullah|Boys|Servant of Allah|اللہ کا بندہ|عبدُ الله
+عبد الرحمن|Abdur Rahman|Boys|Servant of the Most Merciful|رحمٰن کا بندہ|عبدُ الرحمن
+إبراهيم|Ibrahim|Boys|A prophet of Allah mentioned in the Quran|اللہ کے نبی جن کا ذکر قرآن میں ہے|نبيّ من أنبياء الله ورد ذكره في القرآن
+إسماعيل|Ismail|Boys|A prophet of Allah mentioned in the Quran|اللہ کے نبی جن کا ذکر قرآن میں ہے|نبيّ من أنبياء الله ورد ذكره في القرآن
+إسحاق|Ishaq|Boys|A prophet of Allah mentioned in the Quran|اللہ کے نبی جن کا ذکر قرآن میں ہے|نبيّ من أنبياء الله ورد ذكره في القرآن
+يعقوب|Yaqub|Boys|A prophet of Allah mentioned in the Quran|اللہ کے نبی جن کا ذکر قرآن میں ہے|نبيّ من أنبياء الله ورد ذكره في القرآن
+يوسف|Yusuf|Boys|A prophet of Allah mentioned in the Quran|اللہ کے نبی جن کا ذکر قرآن میں ہے|نبيّ من أنبياء الله ورد ذكره في القرآن
+موسى|Musa|Boys|A prophet of Allah mentioned in the Quran|اللہ کے نبی جن کا ذکر قرآن میں ہے|نبيّ من أنبياء الله ورد ذكره في القرآن
+هارون|Harun|Boys|A prophet of Allah mentioned in the Quran|اللہ کے نبی جن کا ذکر قرآن میں ہے|نبيّ من أنبياء الله ورد ذكره في القرآن
+داود|Dawud|Boys|A prophet of Allah mentioned in the Quran|اللہ کے نبی جن کا ذکر قرآن میں ہے|نبيّ من أنبياء الله ورد ذكره في القرآن
+سليمان|Sulaiman|Boys|A prophet of Allah mentioned in the Quran|اللہ کے نبی جن کا ذکر قرآن میں ہے|نبيّ من أنبياء الله ورد ذكره في القرآن
+يحيى|Yahya|Boys|A prophet of Allah mentioned in the Quran|اللہ کے نبی جن کا ذکر قرآن میں ہے|نبيّ من أنبياء الله ورد ذكره في القرآن
+إدريس|Idris|Boys|A prophet of Allah mentioned in the Quran|اللہ کے نبی جن کا ذکر قرآن میں ہے|نبيّ من أنبياء الله ورد ذكره في القرآن
+زكريا|Zakariyya|Boys|A prophet of Allah mentioned in the Quran|اللہ کے نبی جن کا ذکر قرآن میں ہے|نبيّ من أنبياء الله ورد ذكره في القرآن
+أيوب|Ayyub|Boys|A prophet of Allah mentioned in the Quran|اللہ کے نبی جن کا ذکر قرآن میں ہے|نبيّ من أنبياء الله ورد ذكره في القرآن
+يونس|Yunus|Boys|A prophet of Allah mentioned in the Quran|اللہ کے نبی جن کا ذکر قرآن میں ہے|نبيّ من أنبياء الله ورد ذكره في القرآن
+نوح|Nuh|Boys|A prophet of Allah mentioned in the Quran|اللہ کے نبی جن کا ذکر قرآن میں ہے|نبيّ من أنبياء الله ورد ذكره في القرآن
+هود|Hud|Boys|A prophet of Allah mentioned in the Quran|اللہ کے نبی جن کا ذکر قرآن میں ہے|نبيّ من أنبياء الله ورد ذكره في القرآن
+صالح|Salih|Boys|Righteous; also the name of a prophet mentioned in the Quran|نیک، صالح؛ قرآن میں مذکور ایک نبی کا نام بھی ہے|الصالح؛ وهو اسم نبيّ ورد في القرآن
+أبو بكر|Abu Bakr|Boys|Name of the first caliph, a close companion of the Prophet ﷺ|پہلے خلیفہ اور نبی ﷺ کے قریبی صحابی کا نام|اسم الخليفة الأول وصاحب النبي ﷺ المقرّب
+عمر|Umar|Boys|Name of the second caliph, a companion of the Prophet ﷺ|دوسرے خلیفہ اور نبی ﷺ کے صحابی کا نام|اسم الخليفة الثاني وصحابي النبي ﷺ
+عثمان|Uthman|Boys|Name of the third caliph, a companion of the Prophet ﷺ|تیسرے خلیفہ اور نبی ﷺ کے صحابی کا نام|اسم الخليفة الثالث وصحابي النبي ﷺ
+علي|Ali|Boys|High, exalted|بلند، اعلیٰ مرتبہ|العالي، الرفيع
+حمزة|Hamza|Boys|Strong, steadfast; name of a companion of the Prophet ﷺ|مضبوط، ثابت قدم؛ نبی ﷺ کے ایک صحابی کا نام|القوي الثابت؛ واسم صحابي للنبي ﷺ
+بلال|Bilal|Boys|Name of the Prophet’s ﷺ companion who gave the first call to prayer|نبی ﷺ کے اس صحابی کا نام جنہوں نے پہلی اذان دی|اسم صحابي النبي ﷺ الذي أذّن أول أذان
+سلمان|Salman|Boys|Safe, secure; name of a companion of the Prophet ﷺ|محفوظ، سلامت؛ نبی ﷺ کے ایک صحابی کا نام|السالم؛ واسم صحابي للنبي ﷺ
+زيد|Zayd|Boys|Growth, abundance|بڑھوتری، فراوانی|النماء والزيادة
+خالد|Khalid|Boys|Everlasting, immortal|ہمیشہ رہنے والا|الخالد، الباقي
+حسن|Hasan|Boys|Good, beautiful|اچھا، خوبصورت|الجميل، الحسن
+حسين|Husayn|Boys|Good, handsome (a diminutive of Hasan)|اچھا، خوش شکل (حسن سے تصغیر)|الحسن الجميل (تصغير حسن)
+حامد|Hamid|Boys|One who praises (Allah)|تعریف کرنے والا|الحامد، كثير الحمد
+كريم|Karim|Boys|Generous, noble|سخی، شریف|الكريم، الجواد
+ناصر|Nasir|Boys|Helper, supporter|مددگار|المعين، المؤيّد
+سالم|Salim|Boys|Safe, sound|سلامت، صحیح|السليم، المعافى
+جمال|Jamal|Boys|Beauty|خوبصورتی|الحسن والبهاء
+كمال|Kamal|Boys|Perfection, completeness|کمال، مکمل ہونا|التمام والاكتمال
+فيصل|Faisal|Boys|Decisive; one who judges fairly|فیصلہ کن، انصاف سے فیصلہ کرنے والا|الحاسم، القاضي بالعدل
+هادي|Hadi|Boys|Guide|رہنما، ہدایت دینے والا|المرشد إلى الخير
+حكيم|Hakim|Boys|Wise|دانا، حکمت والا|الحكيم، صاحب الحكمة
+لقمان|Luqman|Boys|Name of the wise man after whom a chapter of the Quran is named|اس دانا شخص کا نام جس کے نام پر قرآن کی ایک سورت ہے|اسم الرجل الحكيم الذي سُمّيت باسمه سورة في القرآن
+مصطفى|Mustafa|Boys|Chosen, selected|چنا ہوا، منتخب|المختار، المصطفى
+سعد|Saad|Boys|Good fortune, happiness|خوش بختی، سعادت|السعد والسعادة
+أنس|Anas|Boys|Friendliness, companionship|انس، دوستی|الأُنس والمؤانسة
+طلحة|Talha|Boys|Name of a companion of the Prophet ﷺ|نبی ﷺ کے ایک صحابی کا نام|اسم صحابي للنبي ﷺ
+الزبير|Zubair|Boys|Name of a companion of the Prophet ﷺ|نبی ﷺ کے ایک صحابی کا نام|اسم صحابي للنبي ﷺ
+أسامة|Usama|Boys|Lion; name of a companion of the Prophet ﷺ|شیر؛ نبی ﷺ کے ایک صحابی کا نام|الأسد؛ واسم صحابي للنبي ﷺ
+أيمن|Ayman|Boys|Blessed, fortunate|بابرکت، خوش نصیب|الميمون، المبارك
+منير|Munir|Boys|Shining, radiant|روشن، منور|المضيء، المنير
+سراج|Siraj|Boys|Lamp|چراغ|المصباح
+رشيد|Rashid|Boys|Rightly guided, mature in judgement|راہِ راست پر، سمجھ دار|الراشد، الراجح العقل
+بشير|Bashir|Boys|Bringer of good news|خوشخبری دینے والا|المبشّر
+مريم|Maryam|Girls|Name of the mother of Prophet Isa; a chapter of the Quran is named after her|حضرت عیسیٰ کی والدہ کا نام؛ قرآن کی ایک سورت ان کے نام پر ہے|اسم أم النبي عيسى، وسُمّيت باسمها سورة في القرآن
+خديجة|Khadijah|Girls|Name of the first wife of the Prophet ﷺ|نبی ﷺ کی پہلی زوجہ کا نام|اسم أول زوجات النبي ﷺ
+عائشة|Aisha|Girls|Living, alive; name of a wife of the Prophet ﷺ|زندہ رہنے والی؛ نبی ﷺ کی ایک زوجہ کا نام|الحيّة؛ واسم زوجة للنبي ﷺ
+فاطمة|Fatimah|Girls|Name of the daughter of the Prophet ﷺ|نبی ﷺ کی صاحبزادی کا نام|اسم ابنة النبي ﷺ
+زينب|Zaynab|Girls|Name of a daughter and of a wife of the Prophet ﷺ|نبی ﷺ کی ایک صاحبزادی اور ایک زوجہ کا نام|اسم ابنة وزوجة للنبي ﷺ
+حفصة|Hafsa|Girls|Name of a wife of the Prophet ﷺ|نبی ﷺ کی ایک زوجہ کا نام|اسم زوجة للنبي ﷺ
+رقية|Ruqayyah|Girls|Name of a daughter of the Prophet ﷺ|نبی ﷺ کی ایک صاحبزادی کا نام|اسم ابنة للنبي ﷺ
+أم كلثوم|Umm Kulthum|Girls|Name of a daughter of the Prophet ﷺ|نبی ﷺ کی ایک صاحبزادی کا نام|اسم ابنة للنبي ﷺ
+سمية|Sumayyah|Girls|Name of the first woman martyr in Islam|اسلام کی پہلی شہیدہ کا نام|اسم أول شهيدة في الإسلام
+أسماء|Asma|Girls|Name of a female companion of the Prophet ﷺ|نبی ﷺ کی ایک صحابیہ کا نام|اسم صحابية للنبي ﷺ
+هاجر|Hajar|Girls|Name of the wife of Prophet Ibrahim and mother of Prophet Ismail|حضرت ابراہیم کی زوجہ اور حضرت اسماعیل کی والدہ کا نام|اسم زوجة النبي إبراهيم وأم النبي إسماعيل
+سارة|Sarah|Girls|Name of the wife of Prophet Ibrahim|حضرت ابراہیم کی زوجہ کا نام|اسم زوجة النبي إبراهيم
+آسية|Asiyah|Girls|Name of the believing wife of Pharaoh mentioned in the Quran|فرعون کی اس مومنہ بیوی کا نام جن کا ذکر قرآن میں ہے|اسم امرأة فرعون المؤمنة المذكورة في القرآن
+آمنة|Aminah|Girls|Secure, trustworthy|پُرامن، امانت دار|الآمنة، الأمينة
+صفية|Safiyyah|Girls|Pure, sincere friend; name of a wife of the Prophet ﷺ|خالص دوست؛ نبی ﷺ کی ایک زوجہ کا نام|الصافية الصفيّة؛ واسم زوجة للنبي ﷺ
+ميمونة|Maymunah|Girls|Blessed; name of a wife of the Prophet ﷺ|بابرکت؛ نبی ﷺ کی ایک زوجہ کا نام|الميمونة المباركة؛ واسم زوجة للنبي ﷺ
+سودة|Sawdah|Girls|Name of a wife of the Prophet ﷺ|نبی ﷺ کی ایک زوجہ کا نام|اسم زوجة للنبي ﷺ
+زهراء|Zahra|Girls|Radiant, shining|روشن، چمکتی ہوئی|المشرقة، المتلألئة
+نور|Noor|Girls|Light|روشنی، نور|الضياء
+عالية|Aaliyah|Girls|Exalted, high|بلند مرتبہ|الرفيعة، السامية
+أمل|Amal|Girls|Hope|امید|الرجاء
+أميرة|Amira|Girls|Princess; leader|شہزادی؛ سردار|الأميرة
+هناء|Hana|Girls|Happiness, contentment|خوشی، اطمینان|السعادة والسرور
+هبة|Hiba|Girls|Gift|تحفہ، عطیہ|العطيّة
+هدى|Huda|Girls|Guidance|ہدایت|الرشاد
+إيمان|Iman|Girls|Faith|ایمان|التصديق والإيمان
+عناية|Inaya|Girls|Care, concern|توجہ، نگہداشت|الرعاية
+جنة|Jannah|Girls|Garden; Paradise|باغ؛ جنت|البستان؛ الجنّة
+ليلى|Layla|Girls|Night|رات|الليل
+رحمة|Rahma|Girls|Mercy|رحمت|الرأفة والرحمة
+رضا|Rida|Girls|Contentment, satisfaction|رضامندی، خوشنودی|الرضا
+صفاء|Safa|Girls|Purity, clarity|پاکیزگی، صفائی|النقاء والصفاء
+سلمى|Salma|Girls|Peaceful, safe|پُرسکون، محفوظ|المسالمة، السليمة
+سناء|Sana|Girls|Brilliance, radiance|چمک، روشنی|الرفعة والسنا
+سدرة|Sidra|Girls|Lote tree (Sidrat al-Muntaha is mentioned in the Quran)|بیری کا درخت (سدرۃ المنتہیٰ کا ذکر قرآن میں ہے)|شجرة السدر (وذُكرت سدرة المنتهى في القرآن)
+سكينة|Sakinah|Girls|Tranquillity, calm (a word used in the Quran)|سکون، اطمینان (قرآن میں آنے والا لفظ)|الطمأنينة والسكون (لفظ ورد في القرآن)
+تقوى|Taqwa|Girls|God-consciousness, piety|اللہ کا خوف اور پرہیزگاری|مخافة الله والورع
+ياسمين|Yasmin|Girls|Jasmine (a fragrant flower)|چنبیلی (خوشبودار پھول)|الياسمين (زهر عطر)
+بشرى|Bushra|Girls|Good news|خوشخبری|البشارة
+دعاء|Dua|Girls|Supplication, prayer|دعا|الدعاء والتضرع
+فوزية|Fawziyah|Girls|Successful, victorious|کامیاب|الفائزة
+جميلة|Jamilah|Girls|Beautiful|خوبصورت|الحسناء
+كريمة|Karimah|Girls|Generous, noble|سخی، شریف|الكريمة
+لطيفة|Latifah|Girls|Gentle, kind|نرم خو، مہربان|الرقيقة اللطيفة
+مروة|Marwa|Girls|Name of a hill at Makkah between which Safa and Marwa is walked|مکہ کی اس پہاڑی کا نام جس کے ساتھ صفا کے درمیان سعی کی جاتی ہے|اسم جبل بمكة يُسعى بينه وبين الصفا
+نبيلة|Nabilah|Girls|Noble, distinguished|شریف، باوقار|النبيلة
+شفاء|Shifa|Girls|Healing, cure|شفا|البرء والعافية
+وفاء|Wafa|Girls|Loyalty, faithfulness|وفاداری|الإخلاص والوفاء
+زكية|Zakiyyah|Girls|Pure, righteous|پاک، نیک|الطاهرة الزكية
+حنين|Hanin|Girls|Tenderness, longing|نرمی، شفقت|الحنان والشوق

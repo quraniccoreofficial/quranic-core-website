@@ -1,0 +1,22 @@
+# Quranic Core — Cloudflare configuration.
+# Build command:  node build.mjs      (Set SITE_URL=https://qc.quraniccoreofficial.workers.dev in the build environment)
+name = "teachers"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[assets]
+directory = "./website"
+binding = "ASSETS"
+not_found_handling = "404-page"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "qc-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"   # run: wrangler d1 create qc-db
+migrations_dir = "migrations"
+
+[vars]
+PORTAL = "teachers"
+SITE_URL = "https://qc.quraniccoreofficial.workers.dev"   # main site address (also used for links in emails)
+# Secrets (set with `wrangler secret put NAME`): RESEND_API_KEY, SETUP_TOKEN
+# Optional vars: FROM_EMAIL, TO_EMAIL, ALLOWED_ORIGIN

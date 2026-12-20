@@ -1,0 +1,116 @@
+{
+ "slug": "preparing-your-child-for-an-online-quran-class",
+ "title": "Preparing Your Child for an Online Quran Class",
+ "description": "A simple checklist for parents: setting up the space and device, helping a child focus, and following up after each online Quran lesson.",
+ "category": "quran-learning-methods",
+ "date": "2026-12-03",
+ "updated": "2026-12-04",
+ "readMinutes": 5,
+ "featured": false,
+ "summary": "Good preparation helps a child settle quickly and learn more. Use this checklist for the space, the device, the child and the follow-up.",
+ "sections": [
+  {
+   "h": "Why preparation matters for children",
+   "blocks": [
+    "Young children can lose focus in the first minutes if something is missing: the book, the sound, a quiet room. Spending a few minutes getting ready lets the lesson begin calmly and the time with the teacher be used for learning."
+   ]
+  },
+  {
+   "h": "The space",
+   "blocks": [
+    {
+     "ul": [
+      "Choose a quiet room or corner where other family members will not walk through.",
+      "Place the device on a table at eye level, not on the bed or floor.",
+      "Make sure the light is good so the teacher can see your child's face and, where relevant, mouth movements.",
+      "Remove toys, snacks and the television from view.",
+      "Have a glass of water nearby."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The device and connection",
+   "blocks": [
+    {
+     "ul": [
+      "Charge the device and close other apps.",
+      "Test the microphone and speaker a few minutes before class.",
+      "If the internet is unstable, move closer to the router or use a cable.",
+      "Keep the volume at a comfortable level, or use headphones if the room is noisy.",
+      "Join the lesson link a minute or two early."
+     ]
+    },
+    "If you and the teacher are in different time zones, double-check the lesson time with the [time zone converter](/time-zone-converter/), which accounts for daylight saving."
+   ]
+  },
+  {
+   "h": "The child",
+   "blocks": [
+    {
+     "ul": [
+      "Choose a lesson time when your child is alert, not just after school or late at night, if you can.",
+      "Let them use the toilet and have a drink before starting.",
+      "Have them wash their face or sit calmly for a minute to settle.",
+      "Open their Quran or Qaida to the correct page.",
+      "Have a pencil and notebook ready for the homework.",
+      "Remind them briefly of what they practised last time."
+     ]
+    },
+    "A short, positive reminder works better than a lecture: today you will read the page you practised and learn a new one."
+   ]
+  },
+  {
+   "h": "During the lesson",
+   "blocks": [
+    "Stay nearby but let the teacher lead. If your child is very young, sit quietly beside them. For older children, being in the next room with the door open can feel more independent while keeping you close. Note the homework the teacher gives so that you can help your child remember it.",
+    "If your child is distracted or upset, do not interrupt in front of the teacher unless needed; talk with the teacher afterwards about adjusting the approach."
+   ]
+  },
+  {
+   "h": "After the lesson",
+   "blocks": [
+    {
+     "ol": [
+      "Ask your child what they learned and let them show you.",
+      "Praise the effort and one specific improvement.",
+      "Schedule practice for the same day while the lesson is fresh.",
+      "Write down any questions for the teacher.",
+      "Keep the book and notebook in the same place for next time."
+     ]
+    },
+    "More ideas for supporting your child between lessons are in [how parents can help children learn Quran](/blog/how-parents-can-help-children-learn-quran/)."
+   ]
+  },
+  {
+   "h": "Next step",
+   "blocks": [
+    "If you are not sure where your child should begin, the [Qaida course](/courses/qaida/) is the usual starting point for beginners, and our [free level test](/level-test/) can give an approximate idea of their current level. You can also [book a free 30-minute trial class](/free-trial/) so that your child can meet the teacher with you nearby."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Should a parent sit with the child during class?",
+   "a": "For young children it often helps. Older children may prefer a parent nearby but not in the room. Either way, a parent should know when lessons take place."
+  },
+  {
+   "q": "What if my child is shy on camera?",
+   "a": "Tell the teacher in advance. A patient teacher will go slowly and help the child feel comfortable."
+  },
+  {
+   "q": "Which device is best?",
+   "a": "A tablet or computer is easier to read from than a phone, but any device with clear audio will work."
+  }
+ ],
+ "references": [],
+ "related": [
+  "how-parents-can-help-children-learn-quran",
+  "how-to-choose-an-online-quran-teacher",
+  "how-to-learn-quran-online"
+ ],
+ "courses": [
+  "qaida",
+  "nazra"
+ ]
+}

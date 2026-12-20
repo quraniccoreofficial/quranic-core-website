@@ -1,0 +1,324 @@
+{
+ "categories": [
+  {
+   "id": "morning-evening",
+   "en": "Morning and Evening",
+   "ur": "صبح اور شام",
+   "ar": "الصباح والمساء"
+  },
+  {
+   "id": "daily-life",
+   "en": "Daily Life",
+   "ur": "روزمرہ زندگی",
+   "ar": "الحياة اليومية"
+  },
+  {
+   "id": "eating-drinking",
+   "en": "Eating and Drinking",
+   "ur": "کھانا پینا",
+   "ar": "الطعام والشراب"
+  },
+  {
+   "id": "sleeping-waking",
+   "en": "Sleeping and Waking Up",
+   "ur": "سونا اور جاگنا",
+   "ar": "النوم والاستيقاظ"
+  },
+  {
+   "id": "travel",
+   "en": "Travel",
+   "ur": "سفر",
+   "ar": "السفر"
+  },
+  {
+   "id": "protection",
+   "en": "Protection",
+   "ur": "حفاظت",
+   "ar": "الحفظ والحماية"
+  },
+  {
+   "id": "quranic",
+   "en": "Quranic Duas",
+   "ur": "قرآنی دعائیں",
+   "ar": "أدعية قرآنية"
+  }
+ ],
+ "duas": [
+  {
+   "cat": "morning-evening",
+   "title": {
+    "en": "Morning remembrance (opening words)",
+    "ur": "صبح کا ذکر (ابتدائی کلمات)",
+    "ar": "ذكر الصباح (مطلعه)"
+   },
+   "arabic": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ",
+   "en": "We have entered the morning, and all dominion belongs to Allah.",
+   "ur": "ہم نے صبح کی اور تمام بادشاہی اللہ ہی کی ہے۔",
+   "ref": "Sahih Muslim 2723 (the beginning of a longer morning remembrance)"
+  },
+  {
+   "cat": "daily-life",
+   "title": {
+    "en": "Leaving home",
+    "ur": "گھر سے نکلتے وقت",
+    "ar": "عند الخروج من البيت"
+   },
+   "arabic": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+   "en": "In the name of Allah. I place my trust in Allah. There is no power and no strength except through Allah.",
+   "ur": "اللہ کے نام سے، میں نے اللہ پر بھروسا کیا، اور نہ کوئی طاقت ہے نہ قوت مگر اللہ ہی کی مدد سے۔",
+   "ref": "Sunan Abi Dawud 5095"
+  },
+  {
+   "cat": "daily-life",
+   "title": {
+    "en": "Entering home",
+    "ur": "گھر میں داخل ہوتے وقت",
+    "ar": "عند دخول البيت"
+   },
+   "arabic": "بِسْمِ اللَّهِ",
+   "en": "In the name of Allah.",
+   "ur": "اللہ کے نام سے۔",
+   "ref": "Sahih Muslim 2018"
+  },
+  {
+   "cat": "daily-life",
+   "title": {
+    "en": "Greeting the household",
+    "ur": "گھر والوں کو سلام",
+    "ar": "السلام على أهل البيت"
+   },
+   "arabic": "السَّلَامُ عَلَيْكُمْ",
+   "en": "Peace be upon you.",
+   "ur": "تم پر سلامتی ہو۔",
+   "ref": "Quran 24:61"
+  },
+  {
+   "cat": "daily-life",
+   "title": {
+    "en": "Before entering the toilet",
+    "ur": "بیت الخلا میں داخل ہونے سے پہلے",
+    "ar": "قبل دخول الخلاء"
+   },
+   "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+   "en": "O Allah, I seek refuge in You from male and female devils.",
+   "ur": "اے اللہ! میں تیری پناہ مانگتا ہوں خبیث جنوں اور جننیوں سے۔",
+   "ref": "Sahih al-Bukhari 142"
+  },
+  {
+   "cat": "daily-life",
+   "title": {
+    "en": "After leaving the toilet",
+    "ur": "بیت الخلا سے نکلنے کے بعد",
+    "ar": "بعد الخروج من الخلاء"
+   },
+   "arabic": "غُفْرَانَكَ",
+   "en": "I seek Your forgiveness.",
+   "ur": "میں تجھ سے مغفرت مانگتا ہوں۔",
+   "ref": "Sunan Abi Dawud 30"
+  },
+  {
+   "cat": "daily-life",
+   "title": {
+    "en": "When wearing a new garment",
+    "ur": "نیا لباس پہنتے وقت",
+    "ar": "عند لبس الثوب الجديد"
+   },
+   "arabic": "اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ كَسَوْتَنِيهِ",
+   "en": "O Allah, all praise belongs to You; You have clothed me with it.",
+   "ur": "اے اللہ! تیرے ہی لیے تمام تعریف ہے، تو نے مجھے یہ پہنایا۔",
+   "ref": "Sunan Abi Dawud 4023"
+  },
+  {
+   "cat": "eating-drinking",
+   "title": {
+    "en": "Before eating",
+    "ur": "کھانے سے پہلے",
+    "ar": "قبل الطعام"
+   },
+   "arabic": "بِسْمِ اللَّهِ",
+   "en": "In the name of Allah.",
+   "ur": "اللہ کے نام سے۔",
+   "ref": "Sunan Abi Dawud 3767–3768; Jami‘ al-Tirmidhi 3458"
+  },
+  {
+   "cat": "eating-drinking",
+   "title": {
+    "en": "If you forget to say Bismillah",
+    "ur": "بسم اللہ کہنا بھول جائیں تو",
+    "ar": "إذا نسي التسمية"
+   },
+   "arabic": "بِسْمِ اللَّهِ أَوَّلَهُ وَآخِرَهُ",
+   "en": "In the name of Allah, at its beginning and its end.",
+   "ur": "اللہ کے نام سے، اس کے شروع میں بھی اور اس کے آخر میں بھی۔",
+   "ref": "Sunan Abi Dawud 3767–3768; Jami‘ al-Tirmidhi 3458"
+  },
+  {
+   "cat": "eating-drinking",
+   "title": {
+    "en": "After eating",
+    "ur": "کھانے کے بعد",
+    "ar": "بعد الطعام"
+   },
+   "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ",
+   "en": "All praise belongs to Allah, who fed me this and provided it for me without any power or strength on my part.",
+   "ur": "تمام تعریف اللہ کے لیے ہے جس نے مجھے یہ کھلایا اور مجھے یہ عطا کیا، میری کسی طاقت اور قوت کے بغیر۔",
+   "ref": "Sunan Abi Dawud 3767–3768; Jami‘ al-Tirmidhi 3458"
+  },
+  {
+   "cat": "eating-drinking",
+   "title": {
+    "en": "Praise after eating or drinking",
+    "ur": "کھانے پینے کے بعد حمد",
+    "ar": "الحمد بعد الأكل والشرب"
+   },
+   "arabic": "الْحَمْدُ لِلَّهِ",
+   "en": "All praise belongs to Allah.",
+   "ur": "تمام تعریف اللہ کے لیے ہے۔",
+   "ref": ""
+  },
+  {
+   "cat": "eating-drinking",
+   "title": {
+    "en": "When given food and drink",
+    "ur": "کھانا پینا ملنے پر",
+    "ar": "عند الإطعام والسقيا"
+   },
+   "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي وَسَقَانِي وَجَعَلَنِي مِنَ الْمُسْلِمِينَ",
+   "en": "All praise belongs to Allah, who fed me, gave me drink, and made me one of the Muslims.",
+   "ur": "تمام تعریف اللہ کے لیے ہے جس نے مجھے کھلایا، پلایا اور مجھے مسلمانوں میں سے بنایا۔",
+   "ref": "Jami‘ al-Tirmidhi 3457"
+  },
+  {
+   "cat": "sleeping-waking",
+   "title": {
+    "en": "Before sleeping",
+    "ur": "سونے سے پہلے",
+    "ar": "قبل النوم"
+   },
+   "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+   "en": "In Your name, O Allah, I die and I live.",
+   "ur": "اے اللہ! تیرے ہی نام سے میں مرتا ہوں اور جیتا ہوں۔",
+   "ref": "Sahih al-Bukhari 6324"
+  },
+  {
+   "cat": "sleeping-waking",
+   "title": {
+    "en": "Upon waking up",
+    "ur": "جاگنے کے وقت",
+    "ar": "عند الاستيقاظ"
+   },
+   "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+   "en": "All praise belongs to Allah, who gave us life after causing us to die, and to Him is the resurrection.",
+   "ur": "تمام تعریف اللہ کے لیے ہے جس نے ہمیں مرنے (سونے) کے بعد زندہ کیا اور اسی کی طرف اٹھنا ہے۔",
+   "ref": "Sahih al-Bukhari 6312"
+  },
+  {
+   "cat": "travel",
+   "title": {
+    "en": "Beginning the journey",
+    "ur": "سفر کا آغاز",
+    "ar": "بداية السفر"
+   },
+   "arabic": "اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ، وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ",
+   "en": "Allah is the Greatest. Glory be to Him who has subjected this to us, for we could not have controlled it ourselves, and surely to our Lord we will return.",
+   "ur": "اللہ سب سے بڑا ہے۔ پاک ہے وہ ذات جس نے اس (سواری) کو ہمارے تابع کر دیا، حالانکہ ہم اسے قابو میں نہ لا سکتے تھے، اور بے شک ہم اپنے رب ہی کی طرف لوٹنے والے ہیں۔",
+   "ref": "Sahih Muslim 1342"
+  },
+  {
+   "cat": "travel",
+   "title": {
+    "en": "Prayer for a good journey",
+    "ur": "اچھے سفر کی دعا",
+    "ar": "دعاء السفر"
+   },
+   "arabic": "اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى، وَمِنَ الْعَمَلِ مَا تَرْضَى، اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ، اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ وَالْخَلِيفَةُ فِي الْأَهْلِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ وَكَآبَةِ الْمَنْظَرِ وَسُوءِ الْمُنْقَلَبِ فِي الْمَالِ وَالْأَهْلِ",
+   "en": "O Allah, we ask You for righteousness and piety on this journey of ours, and for deeds that please You. O Allah, make this journey easy for us and shorten its distance for us. O Allah, You are the Companion on the journey and the Guardian of the family. O Allah, I seek refuge in You from the hardship of travel, from a sorrowful sight, and from an evil return in wealth and family.",
+   "ur": "اے اللہ! ہم اپنے اس سفر میں تجھ سے نیکی اور تقویٰ اور ایسے عمل کا سوال کرتے ہیں جو تجھے پسند ہو۔ اے اللہ! ہمارے لیے یہ سفر آسان کر دے اور اس کی دوری ہم سے لپیٹ دے۔ اے اللہ! تو سفر میں ساتھی اور گھر والوں میں نگہبان ہے۔ اے اللہ! میں سفر کی مشقت، دل گرفتہ منظر اور مال و اہل میں بری واپسی سے تیری پناہ مانگتا ہوں۔",
+   "ref": "Sahih Muslim 1342"
+  },
+  {
+   "cat": "protection",
+   "title": {
+    "en": "Ayat al-Kursi",
+    "ur": "آیت الکرسی",
+    "ar": "آية الكرسي"
+   },
+   "arabic": "اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+   "en": "Allah—there is no god worthy of worship except Him, the Ever-Living, the Sustainer of all. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is before them and what is behind them, and they encompass nothing of His knowledge except what He wills. His Throne extends over the heavens and the earth, and their preservation does not tire Him. And He is the Most High, the Most Great.",
+   "ur": "اللہ کے سوا کوئی معبود نہیں، وہ زندہ ہے، سب کو تھامنے والا ہے۔ نہ اسے اونگھ آتی ہے نہ نیند۔ آسمانوں اور زمین میں جو کچھ ہے اسی کا ہے۔ کون ہے جو اس کی اجازت کے بغیر اس کے ہاں سفارش کرے؟ وہ جانتا ہے جو ان کے سامنے ہے اور جو ان کے پیچھے ہے، اور وہ اس کے علم میں سے کسی چیز کا احاطہ نہیں کر سکتے مگر جتنا وہ چاہے۔ اس کی کرسی آسمانوں اور زمین کو محیط ہے، اور ان کی حفاظت اسے تھکاتی نہیں، اور وہی بلند و عظیم ہے۔",
+   "ref": "Quran 2:255; Sahih al-Bukhari 2311"
+  },
+  {
+   "cat": "protection",
+   "title": {
+    "en": "Surah Al-Ikhlas",
+    "ur": "سورۃ الاخلاص",
+    "ar": "سورة الإخلاص"
+   },
+   "arabic": "قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ",
+   "en": "Say: He is Allah, the One. Allah, the Eternal Refuge. He neither begets nor is born, nor is there anyone equal to Him.",
+   "ur": "کہہ دیجیے: وہ اللہ ایک ہے۔ اللہ بے نیاز ہے۔ نہ اس نے کسی کو جنا اور نہ وہ جنا گیا، اور نہ کوئی اس کے برابر ہے۔",
+   "ref": "Quran 112; Sahih al-Bukhari 5017"
+  },
+  {
+   "cat": "protection",
+   "title": {
+    "en": "Firmness of the heart",
+    "ur": "دل کی ثابت قدمی",
+    "ar": "تثبيت القلب"
+   },
+   "arabic": "يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ",
+   "en": "O Turner of hearts, keep my heart firm upon Your religion.",
+   "ur": "اے دلوں کو پھیرنے والے! میرے دل کو اپنے دین پر ثابت رکھ۔",
+   "ref": "Jami‘ al-Tirmidhi 2140"
+  },
+  {
+   "cat": "quranic",
+   "title": {
+    "en": "Steadfastness and mercy",
+    "ur": "ثابت قدمی اور رحمت",
+    "ar": "الثبات والرحمة"
+   },
+   "arabic": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً إِنَّكَ أَنْتَ الْوَهَّابُ",
+   "en": "Our Lord, do not let our hearts deviate after You have guided us, and grant us mercy from Yourself. Indeed, You are the Bestower.",
+   "ur": "اے ہمارے رب! ہدایت دینے کے بعد ہمارے دلوں کو ٹیڑھا نہ کر اور ہمیں اپنے پاس سے رحمت عطا فرما، بے شک تو ہی بہت عطا کرنے والا ہے۔",
+   "ref": "Quran 3:8"
+  },
+  {
+   "cat": "quranic",
+   "title": {
+    "en": "Good in this world and the Hereafter",
+    "ur": "دنیا اور آخرت کی بھلائی",
+    "ar": "حسنة الدنيا والآخرة"
+   },
+   "arabic": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+   "en": "Our Lord, grant us good in this world and good in the Hereafter, and protect us from the punishment of the Fire.",
+   "ur": "اے ہمارے رب! ہمیں دنیا میں بھلائی دے اور آخرت میں بھی بھلائی دے اور ہمیں آگ کے عذاب سے بچا۔",
+   "ref": "Quran 2:201"
+  },
+  {
+   "cat": "quranic",
+   "title": {
+    "en": "Increase in knowledge",
+    "ur": "علم میں اضافہ",
+    "ar": "زيادة العلم"
+   },
+   "arabic": "رَبِّ زِدْنِي عِلْمًا",
+   "en": "My Lord, increase me in knowledge.",
+   "ur": "اے میرے رب! میرے علم میں اضافہ فرما۔",
+   "ref": "Quran 20:114"
+  },
+  {
+   "cat": "quranic",
+   "title": {
+    "en": "Dua of Prophet Musa (peace be upon him)",
+    "ur": "حضرت موسیٰ علیہ السلام کی دعا",
+    "ar": "دعاء موسى عليه السلام"
+   },
+   "arabic": "رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي",
+   "en": "My Lord, expand my chest for me and make my task easy for me.",
+   "ur": "اے میرے رب! میرا سینہ کھول دے اور میرا کام آسان کر دے۔",
+   "ref": "Quran 20:25–28"
+  }
+ ]
+}

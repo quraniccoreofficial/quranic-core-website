@@ -1,0 +1,20 @@
+{
+  "name": "quranic-core-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Quranic Core static website for Cloudflare Pages",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node tests/api-test.mjs && node tests/portals-test.mjs && node tests/worker-hosts-test.mjs",
+    "deploy:qc": "wrangler deploy -c wrangler.toml",
+    "deploy:admin": "wrangler deploy -c wrangler.admin.toml",
+    "deploy:students": "wrangler deploy -c wrangler.students.toml",
+    "deploy:parents": "wrangler deploy -c wrangler.parents.toml",
+    "deploy:teachers": "wrangler deploy -c wrangler.teachers.toml",
+    "deploy:all": "npm run build && npm run deploy:qc && npm run deploy:admin && npm run deploy:students && npm run deploy:parents && npm run deploy:teachers"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

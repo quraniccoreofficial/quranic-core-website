@@ -1,0 +1,124 @@
+{
+ "slug": "arabic-letters-for-beginners",
+ "title": "Arabic Letters for Beginners: Shapes, Sounds and Learning Groups",
+ "description": "Learn the 28 Arabic letters in manageable groups, with tips on similar shapes, joining and pronunciation for Quran students.",
+ "category": "arabic-language",
+ "date": "2026-12-03",
+ "updated": "2026-12-04",
+ "readMinutes": 6,
+ "featured": false,
+ "summary": "The 28 Arabic letters are easier when learned in groups of similar shapes and sounds. Here is a practical way to approach them.",
+ "sections": [
+  {
+   "h": "The basics",
+   "blocks": [
+    "The Arabic alphabet has **28 letters**. It is written and read from right to left, and most letters connect to the next one in a word. Because of this, most letters have up to four forms: isolated, initial, medial and final. The core shape stays recognisable, so you are learning one letter in different outfits, not four different letters.",
+    "Arabic letters represent consonants, with vowels shown by small marks (harakat) above or below. Beginners often read with the vowel marks fully written, as in a Qaida and the Quran."
+   ]
+  },
+  {
+   "h": "Learn by shape families",
+   "blocks": [
+    "Instead of memorizing the alphabet in one long list, group letters that share a basic shape. Dots then become the main difference to learn.",
+    {
+     "ul": [
+      "**Ba, ta, tha (and noon, ya in some positions):** a shallow base with one, two or three dots.",
+      "**Jeem, haa, khaa:** a similar curved body, differing by the dot.",
+      "**Daal and thaal; raa and zay:** short letters that do not join forward, differing by the dot.",
+      "**Seen and sheen; saad and daad:** the same body, with and without dots.",
+      "**Taa (heavy) and zaa (heavy):** a loop with a vertical stroke.",
+      "**Ain and ghain:** a rounded body, with and without a dot.",
+      "**Faa and qaaf:** similar round heads with one or two dots.",
+      "**Kaaf, laam, meem, noon, haa, waaw, ya:** the remaining letters, each with its own character."
+     ]
+    },
+    "Our [Arabic alphabet page](/arabic-learning/alphabet/) shows every letter with a picture word, which is a helpful memory aid for new students."
+   ]
+  },
+  {
+   "h": "Pronunciation groups",
+   "blocks": [
+    "Pronunciation is a separate task from shape. It helps to group letters by where the sound is produced.",
+    {
+     "h3": "Throat letters",
+     "p": "Hamza, haa (soft), ain, haa (deep), ghain and khaa come from the throat. Many learners need guided practice for ain and the deep haa because their first language may lack them."
+    },
+    {
+     "h3": "Heavy and light letters",
+     "p": "Letters such as saad, daad, taa (heavy), zaa (heavy), qaaf, khaa and ghain are pronounced with a fuller, heavier mouth. Their lighter partners (seen, daal, taa, thaal) are thinner. Practise the pairs side by side."
+    },
+    {
+     "h3": "Lip letters",
+     "p": "Baa, meem and waaw use the lips. Faa uses the upper teeth and the lower lip."
+    },
+    "For a gentle introduction to where each sound comes from, see [Makharij al-Huruf explained](/blog/makharij-al-huruf-explained/). A teacher can demonstrate these far more reliably than text can."
+   ]
+  },
+  {
+   "h": "Joining letters",
+   "blocks": [
+    "Six letters do not connect to the letter that follows them: alif, daal, thaal, raa, zay and waaw. After one of them, the next letter starts in its initial form even inside a word. Learning this early prevents confusion when reading.",
+    "A practical drill is to take one letter and write or read it in all four forms, then read ten short words where it appears in different positions."
+   ]
+  },
+  {
+   "h": "A four-week letter plan",
+   "blocks": [
+    {
+     "ol": [
+      "**Week 1:** the first group of shape-alike letters, with names and sounds, reading and tracing each daily.",
+      "**Week 2:** the next two groups, plus a quick review of week 1 every day.",
+      "**Week 3:** remaining letters, plus mixed reading of random letter rows.",
+      "**Week 4:** introduce short vowels, so letters become syllables, and begin short reading drills."
+     ]
+    },
+    "This is a suggested pace only. A teacher will adjust it according to your age and progress."
+   ]
+  },
+  {
+   "h": "Practice ideas",
+   "blocks": [
+    {
+     "ul": [
+      "Say each letter's name aloud while pointing to it.",
+      "Cover the dots and guess the letter, then check.",
+      "Make flashcards, or use the cards in the [Arabic Learning Center](/arabic-learning/).",
+      "Read row after row of random letters, aiming for a steady rhythm.",
+      "Record yourself and compare with the teacher's recitation."
+     ]
+    },
+    "Short practice exercises are available in the [Arabic Learning Center](/arabic-learning/)."
+   ]
+  },
+  {
+   "h": "Next step",
+   "blocks": [
+    "When letters feel familiar, move on to vowels and joining with the [Qaida course](/courses/qaida/). If you would like to be heard by a teacher first, a [free 30-minute trial class](/free-trial/) is available to every new student, and you can read about [Noorani Qaida](/blog/noorani-qaida-for-beginners/) to see what comes next."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How many letters are in the Arabic alphabet?",
+   "a": "There are 28 letters."
+  },
+  {
+   "q": "Do Arabic letters change shape?",
+   "a": "Yes. Most letters have isolated, initial, medial and final forms, though the core shape stays recognisable."
+  },
+  {
+   "q": "Which letters do not join to the next letter?",
+   "a": "Alif, daal, thaal, raa, zay and waaw do not connect to the letter that follows them."
+  }
+ ],
+ "references": [],
+ "related": [
+  "noorani-qaida-for-beginners",
+  "makharij-al-huruf-explained",
+  "how-to-learn-quran-reading-from-the-beginning"
+ ],
+ "courses": [
+  "qaida",
+  "arabic"
+ ]
+}

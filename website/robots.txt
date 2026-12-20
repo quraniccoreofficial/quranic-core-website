@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /student/
+Disallow: /parent/
+Disallow: /teacher/
+Disallow: /api/
+Disallow: /login/
+Disallow: /forgot-password/
+Disallow: /reset-password/
+
+Sitemap: https://qc.quraniccoreofficial.workers.dev/sitemap.xml

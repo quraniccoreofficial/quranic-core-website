@@ -1,0 +1,128 @@
+{
+ "slug": "noorani-qaida-for-beginners",
+ "title": "Noorani Qaida for Beginners: What It Is and How to Study It",
+ "description": "What Noorani Qaida covers, the order of its lessons, how long to spend on each stage and how to know you are ready to move to the Quran.",
+ "category": "qaida-learning",
+ "date": "2026-12-03",
+ "updated": "2026-12-04",
+ "readMinutes": 6,
+ "featured": true,
+ "summary": "Qaida is the foundation course for Quran reading. This guide explains what it contains, how to approach each stage and when you are ready to move on.",
+ "sections": [
+  {
+   "h": "What is Qaida?",
+   "blocks": [
+    "A Qaida is a short primer that teaches the building blocks of Arabic reading in a gradual order. Students use it to learn to recognise letters, add vowels, join letters into words and read the signs that appear in the Quran. Several editions exist, such as the widely used Noorani Qaida, and while the exact order of chapters can differ between them, the overall progression is very similar.",
+    "It is not a book to read once and set aside. It is practice material: every page is read aloud, repeatedly, with correction, until it is smooth."
+   ]
+  },
+  {
+   "h": "What the lessons usually cover",
+   "blocks": [
+    {
+     "ol": [
+      "**Single letters.** The 28 Arabic letters with their names and sounds.",
+      "**Joined letters.** How letters connect and change shape inside words.",
+      "**Short vowels.** Fatha, kasra and damma.",
+      "**Tanween.** The doubled vowel signs at the end of words.",
+      "**Long vowels.** Madd with alif, waw and ya.",
+      "**Leen letters.** Waw and ya with a sukoon after a fatha.",
+      "**Sukoon.** A letter with no vowel.",
+      "**Shaddah.** A doubled letter.",
+      "**Reading practice.** Short words and phrases combining all of the above."
+     ]
+    },
+    "If your edition arranges lessons differently, that is fine. What matters is that each sign is mastered before you move to the next."
+   ]
+  },
+  {
+   "h": "How to study each lesson",
+   "blocks": [
+    "Follow the same simple method for every page.",
+    {
+     "ol": [
+      "Listen to the teacher read the whole page once.",
+      "Repeat each line after the teacher, slowly.",
+      "Read the page alone while the teacher listens.",
+      "Note every error and re-read just those lines.",
+      "Practise the page aloud on your own the same day.",
+      "Re-read the same page at the start of the next lesson."
+     ]
+    },
+    "Resist the urge to turn the page the moment it feels almost fine. The goal is to read each page accurately and without hesitation."
+   ]
+  },
+  {
+   "h": "Common difficulties",
+   "blocks": [
+    {
+     "h3": "Letters that look alike",
+     "p": "Many letters share a body and differ only in dots. Practise reading rows of them, counting dots out loud, until the distinction is automatic. The [Arabic alphabet page](/arabic-learning/alphabet/) groups letters with picture words to help recall."
+    },
+    {
+     "h3": "Sounds that do not exist in your first language",
+     "p": "Throat sounds and heavy letters are new to many students. Your teacher can show you where in the mouth they come from, and you can read more in [Makharij al-Huruf explained](/blog/makharij-al-huruf-explained/)."
+    },
+    {
+     "h3": "Reading too fast",
+     "p": "Speed is a result of accuracy, not a method. Slow down, even if you already feel confident."
+    },
+    {
+     "h3": "Forgetting yesterday's lesson",
+     "p": "Spend two minutes at the start of each session re-reading previous material. Repetition is how the page becomes automatic."
+    }
+   ]
+  },
+  {
+   "h": "How long does Qaida take?",
+   "blocks": [
+    "There is no single answer. Children and adults, regular and occasional practice, previous exposure to Arabic script and the hours available each week all change the pace. It is better to rely on mastery than on a calendar: when you can read any page of the Qaida at a steady pace without help, you are ready to move on."
+   ]
+  },
+  {
+   "h": "Signs you are ready for the Quran",
+   "blocks": [
+    {
+     "ul": [
+      "You can name and read all letters in any position without hesitation.",
+      "You apply short and long vowels correctly.",
+      "You recognise tanween, sukoon and shaddah immediately.",
+      "You can read unfamiliar short words, not only the ones you have memorized.",
+      "Your teacher hears fewer repeated errors from page to page."
+     ]
+    },
+    "After that, [Nazra Quran](/courses/quran-nazra/) builds fluency in the text itself."
+   ]
+  },
+  {
+   "h": "Studying Qaida with Quranic Core",
+   "blocks": [
+    "Our [Qaida course](/courses/qaida/) is taught one-to-one in Urdu and Arabic, for children, teenagers and adults, with no upper age limit. If you are unsure whether to start with Qaida or move straight to reading, the [free level test](/level-test/) gives an approximate indication, and a [free 30-minute trial class](/free-trial/) lets a teacher hear you read and recommend a starting point."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Qaida only for children?",
+   "a": "No. Many adults begin with Qaida because it is the most reliable foundation for reading."
+  },
+  {
+   "q": "Do all Qaida books follow the same order?",
+   "a": "They are very similar in content, but chapter order can differ. Follow your teacher's edition."
+  },
+  {
+   "q": "Can I finish Qaida with an app alone?",
+   "a": "Apps help with letter recognition, but they cannot hear and correct your pronunciation the way a teacher can."
+  }
+ ],
+ "references": [],
+ "related": [
+  "arabic-letters-for-beginners",
+  "how-to-learn-quran-reading-from-the-beginning",
+  "makharij-al-huruf-explained"
+ ],
+ "courses": [
+  "qaida",
+  "nazra"
+ ]
+}

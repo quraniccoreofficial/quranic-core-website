@@ -1,0 +1,32 @@
+[
+ {
+  "slug": "qaida-learning",
+  "title": "Qaida Learning",
+  "description": "Beginner guides to Noorani Qaida and the foundations of Quran reading."
+ },
+ {
+  "slug": "quran-reading",
+  "title": "Quran Reading",
+  "description": "Guidance on learning to read the Quran step by step and building a steady routine."
+ },
+ {
+  "slug": "tajweed",
+  "title": "Tajweed",
+  "description": "Plain-language introductions to tajweed, articulation points and correct pronunciation."
+ },
+ {
+  "slug": "hifz-revision",
+  "title": "Hifz Revision",
+  "description": "Revision methods and habits for students who have already memorized the Quran."
+ },
+ {
+  "slug": "arabic-language",
+  "title": "Arabic Language",
+  "description": "Beginner guides to Arabic letters and the basics of the Arabic language."
+ },
+ {
+  "slug": "quran-learning-methods",
+  "title": "Quran Learning Methods",
+  "description": "How to learn the Quran effectively online, choosing a teacher and supporting children."
+ }
+]

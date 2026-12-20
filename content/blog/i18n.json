@@ -1,0 +1,210 @@
+{
+ "categories": {
+  "Qaida Learning": {
+   "title": [
+    "قاعدہ سیکھنا",
+    "تعلّم القاعدة"
+   ],
+   "description": [
+    "نورانی قاعدہ اور قرآن پڑھنے کی بنیادوں کے لیے ابتدائی رہنما مضامین۔",
+    "مقالات للمبتدئين عن القاعدة النورانية وأسس قراءة القرآن."
+   ]
+  },
+  "Quran Reading": {
+   "title": [
+    "قرآن ناظرہ",
+    "قراءة القرآن"
+   ],
+   "description": [
+    "قرآن مجید کو قدم بہ قدم پڑھنا سیکھنے اور مستقل معمول بنانے کی رہنمائی۔",
+    "إرشادات لتعلّم قراءة القرآن خطوة بخطوة وبناء روتين ثابت."
+   ]
+  },
+  "Tajweed": {
+   "title": [
+    "تجوید",
+    "التجويد"
+   ],
+   "description": [
+    "تجوید، مخارج اور درست تلفظ کا آسان زبان میں تعارف۔",
+    "مقدمات مبسّطة في التجويد ومخارج الحروف والنطق الصحيح."
+   ]
+  },
+  "Hifz Revision": {
+   "title": [
+    "حفظ ریویژن",
+    "مراجعة الحفظ"
+   ],
+   "description": [
+    "ان طلبہ کے لیے دہرائی کے طریقے اور عادات جو قرآن حفظ کر چکے ہیں۔",
+    "طرائق وعادات المراجعة للطلاب الذين أتمّوا حفظ القرآن."
+   ]
+  },
+  "Arabic Language": {
+   "title": [
+    "عربی زبان",
+    "اللغة العربية"
+   ],
+   "description": [
+    "عربی حروف اور عربی زبان کی بنیادوں کے لیے ابتدائی رہنما مضامین۔",
+    "مقالات للمبتدئين عن الحروف العربية وأساسيات اللغة العربية."
+   ]
+  },
+  "Quran Learning Methods": {
+   "title": [
+    "قرآن سیکھنے کے طریقے",
+    "طرائق تعلّم القرآن"
+   ],
+   "description": [
+    "آن لائن قرآن مؤثر طریقے سے سیکھنے، استاد کے انتخاب اور بچوں کی معاونت کے طریقے۔",
+    "كيف تتعلّم القرآن بفعالية عبر الإنترنت، واختيار المعلّم ودعم الأطفال."
+   ]
+  }
+ },
+ "posts": {
+  "noorani-qaida-for-beginners": {
+   "title_en": "Noorani Qaida for Beginners: What It Is and How to Study It",
+   "summary_en": "Qaida is the foundation course for Quran reading. This guide explains what it contains, how to approach each stage and when you are ready to move on.",
+   "title": [
+    "نورانی قاعدہ مبتدیوں کے لیے: یہ کیا ہے اور اسے کیسے پڑھیں",
+    "القاعدة النورانية للمبتدئين: ما هي وكيف تُدرَس"
+   ],
+   "summary": [
+    "قاعدہ قرآن پڑھنے کی بنیادی کتاب ہے۔ یہ رہنما بتاتا ہے کہ اس میں کیا ہے، ہر مرحلے کو کیسے پڑھیں اور آگے کب بڑھیں۔",
+    "القاعدة هي الأساس لقراءة القرآن. يشرح هذا الدليل محتواها وكيفية التعامل مع كل مرحلة ومتى تنتقل."
+   ]
+  },
+  "how-to-learn-quran-reading-from-the-beginning": {
+   "title_en": "How to Learn Quran Reading from the Beginning",
+   "summary_en": "A stage-by-stage roadmap from recognising letters to reading the Quran fluently, with the mistakes beginners most often make along the way.",
+   "title": [
+    "شروع سے قرآن پڑھنا کیسے سیکھیں",
+    "كيف تتعلّم قراءة القرآن من البداية"
+   ],
+   "summary": [
+    "حروف پہچاننے سے رواں قرآن پڑھنے تک مرحلہ وار راستہ، اور مبتدیوں کی عام غلطیاں۔",
+    "خارطة طريق من معرفة الحروف إلى القراءة المتقنة، مع أكثر أخطاء المبتدئين شيوعًا."
+   ]
+  },
+  "daily-quran-reading-routine": {
+   "title_en": "How to Build a Daily Quran Reading Routine That Lasts",
+   "summary_en": "A small, well-placed daily habit beats an ambitious plan that collapses. Here is how to choose a time, set a realistic amount and keep going.",
+   "title": [
+    "قرآن پڑھنے کا پائیدار روزانہ معمول کیسے بنائیں",
+    "كيف تبني روتينًا يوميًا دائمًا لقراءة القرآن"
+   ],
+   "summary": [
+    "چھوٹی مگر مستقل روزانہ عادت بڑے منصوبے سے بہتر ہے۔ وقت اور مقدار کیسے طے کریں اور جاری کیسے رکھیں۔",
+    "عادة يومية صغيرة ومنتظمة خير من خطة طموحة تنهار. كيف تختار الوقت والمقدار وتستمر."
+   ]
+  },
+  "tajweed-basics-for-beginners": {
+   "title_en": "Tajweed Basics for Beginners: Where to Start",
+   "summary_en": "Tajweed means reciting the Quran with correct pronunciation and care. This guide lists the core topics beginners meet first and a sensible order for learning them.",
+   "title": [
+    "تجوید کی بنیادیں مبتدیوں کے لیے: آغاز کہاں سے کریں",
+    "أساسيات التجويد للمبتدئين: من أين تبدأ"
+   ],
+   "summary": [
+    "تجوید کا مطلب قرآن کو درست تلفظ اور توجہ سے پڑھنا ہے۔ ابتدائی موضوعات اور سیکھنے کی مناسب ترتیب۔",
+    "التجويد هو تلاوة القرآن بنطق صحيح وعناية. يعرض هذا الدليل الموضوعات الأولى وترتيبًا مناسبًا لتعلّمها."
+   ]
+  },
+  "makharij-al-huruf-explained": {
+   "title_en": "Makharij al-Huruf Explained: Where Arabic Letters Come From",
+   "summary_en": "Makharij are the places in the mouth and throat that letters come from. This overview covers the five broad areas and how to practise them with a teacher.",
+   "title": [
+    "مخارجِ حروف کی وضاحت: عربی حروف کہاں سے نکلتے ہیں",
+    "شرح مخارج الحروف: من أين تخرج الحروف العربية"
+   ],
+   "summary": [
+    "مخارج منہ اور حلق کے وہ مقامات ہیں جہاں سے حروف نکلتے ہیں۔ پانچ بڑے حصے اور استاد کے ساتھ مشق کا طریقہ۔",
+    "المخارج هي المواضع في الفم والحلق التي تخرج منها الحروف. نظرة على المناطق الخمس الكبرى وكيفية التدرّب مع المعلّم."
+   ]
+  },
+  "hifz-revision-techniques": {
+   "title_en": "Hifz Revision Techniques: A Practical Manzil Plan",
+   "summary_en": "Revision is what keeps memorization alive. This guide shows how to plan a Manzil rotation, find weak portions and fix errors before they settle.",
+   "title": [
+    "حفظ ریویژن کی تکنیکیں: منزل کا عملی منصوبہ",
+    "تقنيات مراجعة الحفظ: خطة عملية للمنزل"
+   ],
+   "summary": [
+    "دہرائی ہی حفظ کو زندہ رکھتی ہے۔ منزل کی گردش کیسے بنائیں، کمزور حصے کیسے پہچانیں اور غلطیاں کیسے درست کریں۔",
+    "المراجعة هي ما يُبقي الحفظ حيًّا. كيف تخطّط لدورة المنزل وتكتشف المواضع الضعيفة وتصحّح الأخطاء."
+   ]
+  },
+  "how-to-maintain-quran-memorization": {
+   "title_en": "How to Maintain Quran Memorization for the Long Term",
+   "summary_en": "Keeping memorization strong is mostly about habit and environment. These practical ideas help you stay consistent, including through busy seasons and breaks.",
+   "title": [
+    "قرآن کا حفظ طویل مدت تک کیسے برقرار رکھیں",
+    "كيف تحافظ على حفظ القرآن مدى الحياة"
+   ],
+   "summary": [
+    "حفظ مضبوط رکھنا زیادہ تر عادت اور ماحول کا معاملہ ہے۔ مصروف دنوں اور وقفوں میں بھی مستقل رہنے کے عملی طریقے۔",
+    "الحفاظ على الحفظ يعتمد على العادة والبيئة. أفكار عملية للاستمرار حتى في الأوقات المزدحمة وبعد الانقطاع."
+   ]
+  },
+  "arabic-letters-for-beginners": {
+   "title_en": "Arabic Letters for Beginners: Shapes, Sounds and Learning Groups",
+   "summary_en": "The 28 Arabic letters are easier when learned in groups of similar shapes and sounds. Here is a practical way to approach them.",
+   "title": [
+    "مبتدیوں کے لیے عربی حروف: شکلیں، آوازیں اور سیکھنے کے گروہ",
+    "الحروف العربية للمبتدئين: الأشكال والأصوات ومجموعات التعلّم"
+   ],
+   "summary": [
+    "28 عربی حروف ملتی جلتی شکلوں اور آوازوں کے گروہوں میں آسانی سے سیکھے جاتے ہیں۔ اس کا عملی طریقہ۔",
+    "تُتعلَّم الحروف العربية الثمانية والعشرون بسهولة في مجموعات متشابهة الشكل والصوت. إليك طريقة عملية."
+   ]
+  },
+  "how-to-learn-quran-online": {
+   "title_en": "How to Learn Quran Online: A Practical Guide for Beginners",
+   "summary_en": "Learning Quran online is practical for students anywhere. This guide covers what you need, how a good lesson flows and how to stay consistent.",
+   "title": [
+    "آن لائن قرآن کیسے سیکھیں: مبتدیوں کے لیے عملی رہنما",
+    "كيف تتعلّم القرآن عبر الإنترنت: دليل عملي للمبتدئين"
+   ],
+   "summary": [
+    "آن لائن قرآن سیکھنا ہر جگہ کے طلبہ کے لیے عملی ہے۔ کیا درکار ہے، اچھی کلاس کیسے چلتی ہے اور مستقل کیسے رہیں۔",
+    "تعلّم القرآن عبر الإنترنت عملي لطلاب أي مكان. ما تحتاجه، وكيف تسير الحصة الجيدة، وكيف تستمر."
+   ]
+  },
+  "how-to-choose-an-online-quran-teacher": {
+   "title_en": "How to Choose an Online Quran Teacher and Prepare for Class",
+   "summary_en": "A practical checklist for choosing a teacher, asking the right questions before you start, and getting ready for each online class.",
+   "title": [
+    "آن لائن قرآن استاد کا انتخاب اور کلاس کی تیاری",
+    "كيف تختار معلّم قرآن عبر الإنترنت وتستعدّ للحصة"
+   ],
+   "summary": [
+    "استاد منتخب کرنے، داخلے سے پہلے سوالات پوچھنے اور ہر کلاس کی تیاری کے لیے عملی فہرست۔",
+    "قائمة عملية لاختيار المعلّم وطرح الأسئلة المناسبة قبل البدء والاستعداد لكل حصة."
+   ]
+  },
+  "how-parents-can-help-children-learn-quran": {
+   "title_en": "How Parents Can Help Children Learn Quran",
+   "summary_en": "A child's progress depends on more than lesson time. These ideas show parents how to support routine, motivation and a good relationship with the Quran.",
+   "title": [
+    "والدین بچوں کو قرآن سیکھنے میں کیسے مدد دیں",
+    "كيف يساعد الوالدان أطفالهما على تعلّم القرآن"
+   ],
+   "summary": [
+    "بچے کی پیش رفت صرف کلاس کے وقت پر منحصر نہیں۔ والدین معمول، حوصلہ افزائی اور قرآن سے اچھا تعلق کیسے بنائیں۔",
+    "تقدّم الطفل لا يعتمد على وقت الدرس وحده. أفكار تساعد الوالدين على دعم الروتين والدافعية وعلاقة طيبة بالقرآن."
+   ]
+  },
+  "preparing-your-child-for-an-online-quran-class": {
+   "title_en": "Preparing Your Child for an Online Quran Class",
+   "summary_en": "Good preparation helps a child settle quickly and learn more. Use this checklist for the space, the device, the child and the follow-up.",
+   "title": [
+    "اپنے بچے کو آن لائن قرآن کلاس کے لیے تیار کرنا",
+    "تهيئة طفلك لحصة قرآن عبر الإنترنت"
+   ],
+   "summary": [
+    "اچھی تیاری بچے کو جلد مانوس ہونے اور بہتر سیکھنے میں مدد دیتی ہے۔ جگہ، آلے، بچے اور فالو اپ کی فہرست۔",
+    "التهيئة الجيدة تساعد الطفل على الاندماج بسرعة والتعلّم أكثر. قائمة للمكان والجهاز والطفل والمتابعة."
+   ]
+  }
+ }
+}

@@ -1,0 +1,1107 @@
+{
+ "categories": [
+  {
+   "id": "qaida",
+   "title": {
+    "en": "Qaida Reading",
+    "ur": "قاعدہ پڑھنا",
+    "ar": "قراءة القاعدة"
+   },
+   "intro": {
+    "en": "Short vowels and basic reading marks.",
+    "ur": "حرکات اور پڑھنے کی بنیادی علامات۔",
+    "ar": "الحركات وعلامات القراءة الأساسية."
+   }
+  },
+  {
+   "id": "nazra",
+   "title": {
+    "en": "Quran Reading (Nazra)",
+    "ur": "قرآن پڑھنا (ناظرہ)",
+    "ar": "قراءة القرآن (ناظرة)"
+   },
+   "intro": {
+    "en": "Letter shapes and reading direction.",
+    "ur": "حروف کی شکلیں اور پڑھنے کی سمت۔",
+    "ar": "أشكال الحروف واتجاه القراءة."
+   }
+  },
+  {
+   "id": "tajweed",
+   "title": {
+    "en": "Tajweed Knowledge",
+    "ur": "تجوید کا علم",
+    "ar": "معرفة التجويد"
+   },
+   "intro": {
+    "en": "Where letters come from and basic rules.",
+    "ur": "حروف کے مخارج اور بنیادی اصول۔",
+    "ar": "مخارج الحروف وأحكام أساسية."
+   }
+  },
+  {
+   "id": "hifz",
+   "title": {
+    "en": "Hifz Revision Assessment",
+    "ur": "حفظ ریوژن کا جائزہ",
+    "ar": "تقييم مراجعة الحفظ"
+   },
+   "intro": {
+    "en": "For students who have already memorized the Quran. This section checks existing knowledge of the Quran and revision habits. It does not test new memorization. If you have not memorized the Quran, answer what you can.",
+    "ur": "ان طلبہ کے لیے جو قرآن حفظ کر چکے ہیں۔ یہ حصہ قرآن کے موجودہ علم اور دہرائی کی عادتوں کو جانچتا ہے۔ یہ نیا حفظ نہیں جانچتا۔ اگر آپ نے قرآن حفظ نہیں کیا تو جو جانتے ہوں اس کا جواب دیں۔",
+    "ar": "للطلاب الذين حفظوا القرآن. يقيس هذا القسم المعرفة الحالية بالقرآن وعادات المراجعة، ولا يختبر حفظًا جديدًا. إن لم تكن قد حفظت القرآن فأجب بما تعرف."
+   }
+  },
+  {
+   "id": "arabic",
+   "title": {
+    "en": "Basic Arabic Knowledge",
+    "ur": "بنیادی عربی کا علم",
+    "ar": "معرفة اللغة العربية الأساسية"
+   },
+   "intro": {
+    "en": "Simple everyday words and sentences.",
+    "ur": "روزمرہ کے آسان الفاظ اور جملے۔",
+    "ar": "كلمات وجمل يومية بسيطة."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "q6",
+   "cat": "qaida",
+   "q": {
+    "en": "A small slanted stroke below a letter is called:",
+    "ur": "حرف کے نیچے لگنے والی چھوٹی ترچھی لکیر کو کیا کہتے ہیں؟",
+    "ar": "تُسمّى الشرطة المائلة الصغيرة تحت الحرف:"
+   },
+   "opts": [
+    {
+     "en": "Fatha",
+     "ur": "زبر (فتحہ)",
+     "ar": "فتحة"
+    },
+    {
+     "en": "Damma",
+     "ur": "پیش (ضمہ)",
+     "ar": "ضمة"
+    },
+    {
+     "en": "Kasra",
+     "ur": "زیر (کسرہ)",
+     "ar": "كسرة"
+    },
+    {
+     "en": "Sukoon",
+     "ur": "جزم (سکون)",
+     "ar": "سكون"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "en": "Kasra sits below the letter and gives a short \"i\" sound, as in بِ (bi).",
+    "ur": "کسرہ حرف کے نیچے لگتا ہے اور مختصر \"اِ\" کی آواز دیتا ہے، جیسے بِ (bi)۔",
+    "ar": "الكسرة تكون تحت الحرف وتعطي صوت (i) قصيراً مثل بِ (bi)."
+   }
+  },
+  {
+   "id": "q7",
+   "cat": "qaida",
+   "q": {
+    "en": "What is the small circle above a letter, meaning \"no vowel\", called?",
+    "ur": "حرف کے اوپر چھوٹا سا دائرہ، جو \"کوئی حرکت نہیں\" ظاہر کرتا ہے، کیا کہلاتا ہے؟",
+    "ar": "ما اسم الدائرة الصغيرة فوق الحرف التي تدل على عدم وجود حركة؟"
+   },
+   "opts": [
+    {
+     "en": "Sukoon",
+     "ur": "جزم (سکون)",
+     "ar": "سكون"
+    },
+    {
+     "en": "Shaddah",
+     "ur": "تشدید",
+     "ar": "شدّة"
+    },
+    {
+     "en": "Fatha",
+     "ur": "زبر (فتحہ)",
+     "ar": "فتحة"
+    },
+    {
+     "en": "Damma",
+     "ur": "پیش (ضمہ)",
+     "ar": "ضمة"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "en": "Sukoon (ْ) means the letter is silent: it carries no vowel.",
+    "ur": "سکون (ْ) کا مطلب ہے حرف ساکن ہے، یعنی اس پر کوئی حرکت نہیں۔",
+    "ar": "السكون (ْ) يعني أن الحرف ساكن، أي بلا حركة."
+   }
+  },
+  {
+   "id": "q8",
+   "cat": "qaida",
+   "q": {
+    "en": "Which mark looks like a tiny و above a letter and gives a short \"u\" sound?",
+    "ur": "حرف کے اوپر چھوٹے سے و جیسی کون سی علامت ہے جو مختصر \"اُ\" کی آواز دیتی ہے؟",
+    "ar": "ما العلامة التي تشبه واواً صغيرة فوق الحرف وتعطي صوت (u) قصيراً؟"
+   },
+   "opts": [
+    {
+     "en": "Kasra",
+     "ur": "زیر (کسرہ)",
+     "ar": "كسرة"
+    },
+    {
+     "en": "Fatha",
+     "ur": "زبر (فتحہ)",
+     "ar": "فتحة"
+    },
+    {
+     "en": "Sukoon",
+     "ur": "جزم (سکون)",
+     "ar": "سكون"
+    },
+    {
+     "en": "Damma",
+     "ur": "پیش (ضمہ)",
+     "ar": "ضمة"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "en": "Damma (ُ) is the small و-shaped mark; بُ is read \"bu\".",
+    "ur": "پیش (ُ) چھوٹے و کی شکل کی علامت ہے؛ بُ کو \"bu\" پڑھا جاتا ہے۔",
+    "ar": "الضمة (ُ) علامة على شكل واو صغيرة؛ وتُقرأ بُ «bu»."
+   }
+  },
+  {
+   "id": "q9",
+   "cat": "qaida",
+   "q": {
+    "en": "How is بَ read?",
+    "ur": "بَ کیسے پڑھا جاتا ہے؟",
+    "ar": "كيف تُقرأ بَ؟"
+   },
+   "opts": [
+    {
+     "en": "bi",
+     "ur": "bi",
+     "ar": "bi"
+    },
+    {
+     "en": "ba",
+     "ur": "ba",
+     "ar": "ba"
+    },
+    {
+     "en": "bu",
+     "ur": "bu",
+     "ar": "bu"
+    },
+    {
+     "en": "b",
+     "ur": "b",
+     "ar": "b"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "en": "Fatha gives a short \"a\" sound, so بَ is read \"ba\".",
+    "ur": "فتحہ مختصر \"a\" کی آواز دیتا ہے، اس لیے بَ \"ba\" پڑھا جاتا ہے۔",
+    "ar": "تعطي الفتحة صوت (a) قصيراً، فتُقرأ بَ «ba»."
+   }
+  },
+  {
+   "id": "q10",
+   "cat": "qaida",
+   "q": {
+    "en": "What is tanween?",
+    "ur": "تنوین کیا ہے؟",
+    "ar": "ما التنوين؟"
+   },
+   "opts": [
+    {
+     "en": "A mark that doubles a letter",
+     "ur": "حرف کو دوہرانے والی علامت",
+     "ar": "علامة تضعيف الحرف"
+    },
+    {
+     "en": "A mark for silence",
+     "ur": "سکوت کی علامت",
+     "ar": "علامة السكون"
+    },
+    {
+     "en": "A doubled short-vowel mark that adds an \"n\" sound at the end of a word",
+     "ur": "دوہری حرکت جو لفظ کے آخر میں \"ن\" کی آواز بڑھاتی ہے",
+     "ar": "حركة مضاعفة تضيف صوت نون ساكنة في آخر الكلمة"
+    },
+    {
+     "en": "A mark that lengthens a vowel",
+     "ur": "وہ علامت جو حرکت کو لمبا کرتی ہے",
+     "ar": "علامة تُطيل الحركة"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "en": "Tanween (ً ٍ ٌ) is a doubled vowel mark at the end of a word, read with an \"n\" sound, for example كِتَابٌ is read \"kitaabun\".",
+    "ur": "تنوین (ً ٍ ٌ) لفظ کے آخر میں دوہری حرکت ہے جو \"ن\" کی آواز کے ساتھ پڑھی جاتی ہے، جیسے كِتَابٌ \"kitaabun\" پڑھا جاتا ہے۔",
+    "ar": "التنوين (ً ٍ ٌ) حركة مضاعفة في آخر الكلمة تُقرأ بصوت نون، مثل كِتَابٌ تُقرأ «kitaabun»."
+   }
+  },
+  {
+   "id": "q1",
+   "cat": "nazra",
+   "q": {
+    "en": "In which direction is Arabic written and read?",
+    "ur": "عربی کس سمت میں لکھی اور پڑھی جاتی ہے؟",
+    "ar": "في أي اتجاه تُكتب اللغة العربية وتُقرأ؟"
+   },
+   "opts": [
+    {
+     "en": "Left to right",
+     "ur": "بائیں سے دائیں",
+     "ar": "من اليسار إلى اليمين"
+    },
+    {
+     "en": "Right to left",
+     "ur": "دائیں سے بائیں",
+     "ar": "من اليمين إلى اليسار"
+    },
+    {
+     "en": "Top to bottom",
+     "ur": "اوپر سے نیچے",
+     "ar": "من الأعلى إلى الأسفل"
+    },
+    {
+     "en": "Any direction",
+     "ur": "کسی بھی سمت",
+     "ar": "في أي اتجاه"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "en": "Arabic lines run from right to left, so the Quran is read from right to left.",
+    "ur": "عربی کی سطریں دائیں سے بائیں چلتی ہیں، اس لیے قرآن بھی دائیں سے بائیں پڑھا جاتا ہے۔",
+    "ar": "تُكتب العربية من اليمين إلى اليسار، لذلك يُقرأ المصحف من اليمين إلى اليسار."
+   }
+  },
+  {
+   "id": "q2",
+   "cat": "nazra",
+   "q": {
+    "en": "How many letters are in the Arabic alphabet?",
+    "ur": "عربی حروفِ تہجی کتنے ہیں؟",
+    "ar": "كم عدد حروف الهجاء العربية؟"
+   },
+   "opts": [
+    {
+     "en": "24",
+     "ur": "24",
+     "ar": "24"
+    },
+    {
+     "en": "26",
+     "ur": "26",
+     "ar": "26"
+    },
+    {
+     "en": "28",
+     "ur": "28",
+     "ar": "28"
+    },
+    {
+     "en": "30",
+     "ur": "30",
+     "ar": "30"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "en": "The Arabic alphabet has 28 letters.",
+    "ur": "عربی حروفِ تہجی 28 ہیں۔",
+    "ar": "في الأبجدية العربية 28 حرفاً."
+   }
+  },
+  {
+   "id": "q3",
+   "cat": "nazra",
+   "q": {
+    "en": "Which letter has a single dot below it?",
+    "ur": "کس حرف کے نیچے ایک نقطہ ہے؟",
+    "ar": "أي حرف تحته نقطة واحدة؟"
+   },
+   "opts": [
+    {
+     "en": "ب",
+     "ur": "ب",
+     "ar": "ب"
+    },
+    {
+     "en": "ت",
+     "ur": "ت",
+     "ar": "ت"
+    },
+    {
+     "en": "ث",
+     "ur": "ث",
+     "ar": "ث"
+    },
+    {
+     "en": "ن",
+     "ur": "ن",
+     "ar": "ن"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "en": "ب has one dot below. ت has two dots above, ث three dots above, and ن one dot above.",
+    "ur": "ب کے نیچے ایک نقطہ ہے۔ ت کے اوپر دو، ث کے اوپر تین اور ن کے اوپر ایک نقطہ ہے۔",
+    "ar": "حرف ب تحته نقطة واحدة؛ وت فوقه نقطتان، وث فوقه ثلاث نقاط، ون فوقه نقطة."
+   }
+  },
+  {
+   "id": "q4",
+   "cat": "nazra",
+   "q": {
+    "en": "What mainly tells ب ت ث apart?",
+    "ur": "ب، ت اور ث میں بنیادی فرق کس چیز سے ہوتا ہے؟",
+    "ar": "ما الذي يميّز ب وت وث عن بعضها أساساً؟"
+   },
+   "opts": [
+    {
+     "en": "Their size",
+     "ur": "ان کا سائز",
+     "ar": "حجمها"
+    },
+    {
+     "en": "The number and position of dots",
+     "ur": "نقطوں کی تعداد اور جگہ",
+     "ar": "عدد النقاط ومكانها"
+    },
+    {
+     "en": "Their colour",
+     "ur": "ان کا رنگ",
+     "ar": "لونها"
+    },
+    {
+     "en": "Nothing, they are identical",
+     "ur": "کوئی فرق نہیں، یہ بالکل ایک جیسے ہیں",
+     "ar": "لا فرق، فهي متطابقة"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "en": "These letters share the same base shape and differ only by their dots.",
+    "ur": "ان حروف کی بنیادی شکل ایک ہی ہے اور فرق صرف نقطوں کا ہے۔",
+    "ar": "لهذه الحروف الشكل الأساسي نفسه، وتختلف بالنقاط فقط."
+   }
+  },
+  {
+   "id": "q5",
+   "cat": "nazra",
+   "q": {
+    "en": "Which of these letters does NOT join to the letter after it?",
+    "ur": "ان میں سے کون سا حرف اپنے بعد والے حرف سے نہیں جڑتا؟",
+    "ar": "أي هذه الحروف لا يتصل بالحرف الذي بعده؟"
+   },
+   "opts": [
+    {
+     "en": "ب",
+     "ur": "ب",
+     "ar": "ب"
+    },
+    {
+     "en": "س",
+     "ur": "س",
+     "ar": "س"
+    },
+    {
+     "en": "ل",
+     "ur": "ل",
+     "ar": "ل"
+    },
+    {
+     "en": "د",
+     "ur": "د",
+     "ar": "د"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "en": "د is one of the letters (ا د ذ ر ز و) that do not connect to the next letter.",
+    "ur": "د ان حروف (ا د ذ ر ز و) میں سے ہے جو اپنے بعد والے حرف سے نہیں جڑتے۔",
+    "ar": "حرف د من الحروف (ا د ذ ر ز و) التي لا تتصل بما بعدها."
+   }
+  },
+  {
+   "id": "q11",
+   "cat": "tajweed",
+   "q": {
+    "en": "What is Tajweed?",
+    "ur": "تجوید کیا ہے؟",
+    "ar": "ما التجويد؟"
+   },
+   "opts": [
+    {
+     "en": "Memorising quickly",
+     "ur": "جلدی حفظ کرنا",
+     "ar": "الحفظ السريع"
+    },
+    {
+     "en": "Reciting the Quran with correct pronunciation and rules",
+     "ur": "قرآن کو صحیح تلفظ اور قواعد کے ساتھ پڑھنا",
+     "ar": "قراءة القرآن بنطق صحيح ومع أحكامه"
+    },
+    {
+     "en": "Writing Arabic beautifully",
+     "ur": "عربی کو خوبصورت لکھنا",
+     "ar": "كتابة العربية بخط جميل"
+    },
+    {
+     "en": "Translating the Quran into other languages",
+     "ur": "قرآن کا دوسری زبانوں میں ترجمہ کرنا",
+     "ar": "ترجمة القرآن إلى لغات أخرى"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "en": "Tajweed is the knowledge of giving each letter its correct sound and following the rules of recitation.",
+    "ur": "تجوید ہر حرف کو اس کی صحیح آواز دینے اور تلاوت کے اصولوں پر عمل کرنے کا علم ہے۔",
+    "ar": "التجويد علم إعطاء كل حرف حقّه من النطق الصحيح ومراعاة أحكام التلاوة."
+   }
+  },
+  {
+   "id": "q12",
+   "cat": "tajweed",
+   "q": {
+    "en": "Which of these letters is pronounced from the throat?",
+    "ur": "ان میں سے کون سا حرف حلق سے ادا ہوتا ہے؟",
+    "ar": "أي هذه الحروف يخرج من الحلق؟"
+   },
+   "opts": [
+    {
+     "en": "ب",
+     "ur": "ب",
+     "ar": "ب"
+    },
+    {
+     "en": "م",
+     "ur": "م",
+     "ar": "م"
+    },
+    {
+     "en": "ع",
+     "ur": "ع",
+     "ar": "ع"
+    },
+    {
+     "en": "ف",
+     "ur": "ف",
+     "ar": "ف"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "en": "ع is one of the throat letters: ء ه ع ح غ خ.",
+    "ur": "ع حلقی حروف میں سے ہے: ء ه ع ح غ خ۔",
+    "ar": "حرف ع من حروف الحلق: ء ه ع ح غ خ."
+   }
+  },
+  {
+   "id": "q13",
+   "cat": "tajweed",
+   "q": {
+    "en": "Which group lists the qalqalah letters?",
+    "ur": "قلقلہ کے حروف کون سے ہیں؟",
+    "ar": "ما حروف القلقلة؟"
+   },
+   "opts": [
+    {
+     "en": "ق ط ب ج د",
+     "ur": "ق ط ب ج د",
+     "ar": "ق ط ب ج د"
+    },
+    {
+     "en": "ء ه ع ح غ خ",
+     "ur": "ء ه ع ح غ خ",
+     "ar": "ء ه ع ح غ خ"
+    },
+    {
+     "en": "ا و ي",
+     "ur": "ا و ي",
+     "ar": "ا و ي"
+    },
+    {
+     "en": "ن م",
+     "ur": "ن م",
+     "ar": "ن م"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "en": "The qalqalah letters are ق ط ب ج د. When silent, they are read with a slight echo.",
+    "ur": "قلقلہ کے حروف ق ط ب ج د ہیں؛ ساکن ہونے پر ان میں ہلکی سی گونج کے ساتھ آواز نکلتی ہے۔",
+    "ar": "حروف القلقلة هي ق ط ب ج د؛ وإذا سكنت ظهر فيها صدى خفيف."
+   }
+  },
+  {
+   "id": "q14",
+   "cat": "tajweed",
+   "q": {
+    "en": "Which letters can act as long-vowel (madd) letters?",
+    "ur": "کون سے حروف مد (لمبی آواز) کے حروف بن سکتے ہیں؟",
+    "ar": "أي الحروف يمكن أن تكون حروف مدّ؟"
+   },
+   "opts": [
+    {
+     "en": "ق ط ب ج د",
+     "ur": "ق ط ب ج د",
+     "ar": "ق ط ب ج د"
+    },
+    {
+     "en": "ء ه ع ح غ خ",
+     "ur": "ء ه ع ح غ خ",
+     "ar": "ء ه ع ح غ خ"
+    },
+    {
+     "en": "ن م",
+     "ur": "ن م",
+     "ar": "ن م"
+    },
+    {
+     "en": "ا و ي",
+     "ur": "ا و ي",
+     "ar": "ا و ي"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "en": "ا و ي can lengthen a vowel when the right conditions are met, for example an alif after a fatha.",
+    "ur": "ا و ي مناسب شرائط کے ساتھ حرکت کو لمبا کرتے ہیں، جیسے فتحہ کے بعد الف۔",
+    "ar": "يمكن لـ ا و ي أن تُطيل الحركة إذا توفرت شروطها، مثل الألف بعد الفتحة."
+   }
+  },
+  {
+   "id": "q15",
+   "cat": "tajweed",
+   "q": {
+    "en": "What is the \"makhraj\" of a letter?",
+    "ur": "حرف کا \"مخرج\" کیا ہوتا ہے؟",
+    "ar": "ما المقصود بـ«مخرج» الحرف؟"
+   },
+   "opts": [
+    {
+     "en": "Its written form",
+     "ur": "اس کی تحریری شکل",
+     "ar": "شكله المكتوب"
+    },
+    {
+     "en": "Its numeric value",
+     "ur": "اس کی عددی قیمت",
+     "ar": "قيمته العددية"
+    },
+    {
+     "en": "The place where the letter is articulated",
+     "ur": "وہ جگہ جہاں سے حرف ادا ہوتا ہے",
+     "ar": "المكان الذي يخرج منه الحرف"
+    },
+    {
+     "en": "Its meaning",
+     "ur": "اس کا مطلب",
+     "ar": "معناه"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "en": "The makhraj (plural: makharij) is a letter's point of articulation. Learning it helps each letter sound distinct.",
+    "ur": "مخرج (جمع: مخارج) حرف کے ادا ہونے کی جگہ ہے۔ اسے سیکھنے سے ہر حرف واضح ادا ہوتا ہے۔",
+    "ar": "المخرج (والجمع: مخارج) هو موضع خروج الحرف، ومعرفته تساعد على نطق كل حرف بوضوح."
+   }
+  },
+  {
+   "cat": "hifz",
+   "q": {
+    "en": "How many parts (juz) is the Quran divided into?",
+    "ur": "قرآنِ پاک کتنے پاروں میں تقسیم ہے؟",
+    "ar": "إلى كم جزءًا ينقسم القرآن الكريم؟"
+   },
+   "opts": [
+    {
+     "en": "20",
+     "ur": "20",
+     "ar": "20"
+    },
+    {
+     "en": "30",
+     "ur": "30",
+     "ar": "30"
+    },
+    {
+     "en": "40",
+     "ur": "40",
+     "ar": "40"
+    },
+    {
+     "en": "60",
+     "ur": "60",
+     "ar": "60"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "cat": "hifz",
+   "q": {
+    "en": "Which surah comes immediately after Surah Al-Kahf?",
+    "ur": "سورۃ الکہف کے فوراً بعد کون سی سورت آتی ہے؟",
+    "ar": "أي سورة تأتي مباشرة بعد سورة الكهف؟"
+   },
+   "opts": [
+    {
+     "en": "Maryam",
+     "ur": "مریم",
+     "ar": "مريم"
+    },
+    {
+     "en": "Al-Baqarah",
+     "ur": "البقرہ",
+     "ar": "البقرة"
+    },
+    {
+     "en": "Yasin",
+     "ur": "یٰسٓ",
+     "ar": "يس"
+    },
+    {
+     "en": "Al-Mulk",
+     "ur": "الملک",
+     "ar": "الملك"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "cat": "hifz",
+   "q": {
+    "en": "Which surah comes immediately before Surah Al-Mulk?",
+    "ur": "سورۃ الملک سے فوراً پہلے کون سی سورت ہے؟",
+    "ar": "أي سورة تأتي مباشرة قبل سورة الملك؟"
+   },
+   "opts": [
+    {
+     "en": "At-Tahrim",
+     "ur": "التحریم",
+     "ar": "التحريم"
+    },
+    {
+     "en": "Al-Qalam",
+     "ur": "القلم",
+     "ar": "القلم"
+    },
+    {
+     "en": "An-Naba",
+     "ur": "النبأ",
+     "ar": "النبأ"
+    },
+    {
+     "en": "Al-Fatihah",
+     "ur": "الفاتحہ",
+     "ar": "الفاتحة"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "cat": "hifz",
+   "q": {
+    "en": "Which is the last surah in the Mushaf?",
+    "ur": "مصحف کی آخری سورت کون سی ہے؟",
+    "ar": "ما هي آخر سورة في المصحف؟"
+   },
+   "opts": [
+    {
+     "en": "Al-Ikhlas",
+     "ur": "الاخلاص",
+     "ar": "الإخلاص"
+    },
+    {
+     "en": "Al-Falaq",
+     "ur": "الفلق",
+     "ar": "الفلق"
+    },
+    {
+     "en": "An-Nas",
+     "ur": "الناس",
+     "ar": "الناس"
+    },
+    {
+     "en": "Al-Asr",
+     "ur": "العصر",
+     "ar": "العصر"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "cat": "hifz",
+   "q": {
+    "en": "Which habit best keeps a memorized Quran strong?",
+    "ur": "حفظ شدہ قرآن کو مضبوط رکھنے کے لیے کون سی عادت سب سے بہتر ہے؟",
+    "ar": "أي عادة تحفظ القرآن المحفوظ قويًا؟"
+   },
+   "opts": [
+    {
+     "en": "Revising a fixed portion every day, and reciting to a teacher or listener who can correct mistakes",
+     "ur": "روزانہ مقررہ حصے کی دہرائی، اور استاد یا سننے والے کو سنانا جو غلطی درست کرے",
+     "ar": "مراجعة مقدار ثابتة كل يوم، والتسميع على معلم أو مستمع يصحح الأخطاء"
+    },
+    {
+     "en": "Revising only when a mistake is noticed",
+     "ur": "صرف غلطی محسوس ہونے پر دہرانا",
+     "ar": "المراجعة فقط عند ملاحظة خطأ"
+    },
+    {
+     "en": "Revising only during one month of the year",
+     "ur": "سال میں صرف ایک مہینے دہرانا",
+     "ar": "المراجعة في شهر واحد فقط من السنة"
+    },
+    {
+     "en": "Avoiding revision to prevent mixing up verses",
+     "ur": "آیات خلط ملط ہونے کے ڈر سے دہرانا چھوڑ دینا",
+     "ar": "ترك المراجعة خوفًا من اختلاط الآيات"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q16",
+   "cat": "arabic",
+   "q": {
+    "en": "What does كِتَابٌ mean?",
+    "ur": "كِتَابٌ کا کیا مطلب ہے؟",
+    "ar": "ما معنى كِتَابٌ بالإنجليزية؟"
+   },
+   "opts": [
+    {
+     "en": "Pen",
+     "ur": "قلم",
+     "ar": "Pen"
+    },
+    {
+     "en": "House",
+     "ur": "گھر",
+     "ar": "House"
+    },
+    {
+     "en": "Moon",
+     "ur": "چاند",
+     "ar": "Moon"
+    },
+    {
+     "en": "Book",
+     "ur": "کتاب",
+     "ar": "Book"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "en": "كِتَابٌ (kitaab) means \"book\".",
+    "ur": "كِتَابٌ (kitaab) کا مطلب \"کتاب\" ہے۔",
+    "ar": "كِتَابٌ (kitaab) تعني \"Book\"."
+   }
+  },
+  {
+   "id": "q17",
+   "cat": "arabic",
+   "q": {
+    "en": "What does قَلَمٌ mean?",
+    "ur": "قَلَمٌ کا کیا مطلب ہے؟",
+    "ar": "ما معنى قَلَمٌ بالإنجليزية؟"
+   },
+   "opts": [
+    {
+     "en": "Pen",
+     "ur": "قلم",
+     "ar": "Pen"
+    },
+    {
+     "en": "Book",
+     "ur": "کتاب",
+     "ar": "Book"
+    },
+    {
+     "en": "Sun",
+     "ur": "سورج",
+     "ar": "Sun"
+    },
+    {
+     "en": "Moon",
+     "ur": "چاند",
+     "ar": "Moon"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "en": "قَلَمٌ (qalam) means \"pen\".",
+    "ur": "قَلَمٌ (qalam) کا مطلب \"قلم\" ہے۔",
+    "ar": "قَلَمٌ (qalam) تعني \"Pen\"."
+   }
+  },
+  {
+   "id": "q18",
+   "cat": "arabic",
+   "q": {
+    "en": "What does شَمْسٌ mean?",
+    "ur": "شَمْسٌ کا کیا مطلب ہے؟",
+    "ar": "ما معنى شَمْسٌ بالإنجليزية؟"
+   },
+   "opts": [
+    {
+     "en": "Moon",
+     "ur": "چاند",
+     "ar": "Moon"
+    },
+    {
+     "en": "Sun",
+     "ur": "سورج",
+     "ar": "Sun"
+    },
+    {
+     "en": "House",
+     "ur": "گھر",
+     "ar": "House"
+    },
+    {
+     "en": "Pen",
+     "ur": "قلم",
+     "ar": "Pen"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "en": "شَمْسٌ (shams) means \"sun\".",
+    "ur": "شَمْسٌ (shams) کا مطلب \"سورج\" ہے۔",
+    "ar": "شَمْسٌ (shams) تعني \"Sun\"."
+   }
+  },
+  {
+   "id": "q19",
+   "cat": "arabic",
+   "q": {
+    "en": "What does بَيْتٌ mean?",
+    "ur": "بَيْتٌ کا کیا مطلب ہے؟",
+    "ar": "ما معنى بَيْتٌ بالإنجليزية؟"
+   },
+   "opts": [
+    {
+     "en": "Book",
+     "ur": "کتاب",
+     "ar": "Book"
+    },
+    {
+     "en": "Sun",
+     "ur": "سورج",
+     "ar": "Sun"
+    },
+    {
+     "en": "House",
+     "ur": "گھر",
+     "ar": "House"
+    },
+    {
+     "en": "Pen",
+     "ur": "قلم",
+     "ar": "Pen"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "en": "بَيْتٌ (bayt) means \"house\".",
+    "ur": "بَيْتٌ (bayt) کا مطلب \"گھر\" ہے۔",
+    "ar": "بَيْتٌ (bayt) تعني \"House\"."
+   }
+  },
+  {
+   "id": "q20",
+   "cat": "arabic",
+   "q": {
+    "en": "Which sentence means \"This is a book\"?",
+    "ur": "کون سا جملہ \"یہ ایک کتاب ہے\" کا مطلب دیتا ہے؟",
+    "ar": "أي جملة معناها «This is a book»؟"
+   },
+   "opts": [
+    {
+     "en": "هٰذَا قَلَمٌ",
+     "ur": "هٰذَا قَلَمٌ",
+     "ar": "هٰذَا قَلَمٌ"
+    },
+    {
+     "en": "هٰذَا كِتَابٌ",
+     "ur": "هٰذَا كِتَابٌ",
+     "ar": "هٰذَا كِتَابٌ"
+    },
+    {
+     "en": "هٰذَا بَيْتٌ",
+     "ur": "هٰذَا بَيْتٌ",
+     "ar": "هٰذَا بَيْتٌ"
+    },
+    {
+     "en": "هٰذَا قَمَرٌ",
+     "ur": "هٰذَا قَمَرٌ",
+     "ar": "هٰذَا قَمَرٌ"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "en": "هٰذَا means \"this\" and كِتَابٌ means \"book\".",
+    "ur": "هٰذَا کا مطلب \"یہ\" اور كِتَابٌ کا مطلب \"کتاب\" ہے۔",
+    "ar": "هٰذَا تعني \"this\" وكِتَابٌ تعني \"book\"."
+   }
+  }
+ ],
+ "levels": [
+  {
+   "id": "intermediate",
+   "minPct": 80,
+   "title": {
+    "en": "Intermediate",
+    "ur": "درمیانی سطح",
+    "ar": "متوسط"
+   },
+   "desc": {
+    "en": "You know the basics well. Focus on fluent, accurate reading and refining your tajweed.",
+    "ur": "آپ کی بنیاد اچھی ہے۔ روانی، درست تلاوت اور تجوید کی بہتری پر توجہ دیں۔",
+    "ar": "أساسك جيد. ركّز على الطلاقة وصحة القراءة وتحسين أحكام التجويد."
+   },
+   "course": "nazra"
+  },
+  {
+   "id": "elementary",
+   "minPct": 55,
+   "title": {
+    "en": "Elementary",
+    "ur": "بنیادی سطح",
+    "ar": "أساسي"
+   },
+   "desc": {
+    "en": "You know many of the basics. Regular guided reading practice will build your fluency.",
+    "ur": "آپ بہت سی بنیادی باتیں جانتے ہیں۔ رہنمائی کے ساتھ باقاعدہ مشق سے روانی بڑھے گی۔",
+    "ar": "تعرف كثيراً من الأساسيات. التدريب المنتظم بإرشاد معلّم سيبني لديك الطلاقة."
+   },
+   "course": "nazra"
+  },
+  {
+   "id": "beginner",
+   "minPct": 30,
+   "title": {
+    "en": "Beginner",
+    "ur": "مبتدی",
+    "ar": "مبتدئ"
+   },
+   "desc": {
+    "en": "You are at the start of your journey. A step-by-step Qaida course will build a solid foundation.",
+    "ur": "آپ سفر کے آغاز میں ہیں۔ قدم بہ قدم قاعدہ کورس مضبوط بنیاد بنائے گا۔",
+    "ar": "أنت في بداية الطريق. دورة القاعدة خطوة بخطوة ستبني لك أساساً متيناً."
+   },
+   "course": "qaida"
+  },
+  {
+   "id": "needs-practice",
+   "minPct": 0,
+   "title": {
+    "en": "Needs Reading Practice",
+    "ur": "تلاوت کی مشق درکار ہے",
+    "ar": "تحتاج إلى تدريب على القراءة"
+   },
+   "desc": {
+    "en": "Letters and reading marks need more practice. Starting with Qaida, with a teacher's patient guidance, is a good first step.",
+    "ur": "حروف اور پڑھنے کی علامات پر مزید مشق کی ضرورت ہے۔ استاد کی صبر آزما رہنمائی میں قاعدہ سے آغاز کرنا اچھا پہلا قدم ہے۔",
+    "ar": "تحتاج الحروف وعلامات القراءة إلى مزيد من التدريب. البدء بالقاعدة مع إرشاد معلّم صبور خطوة أولى جيدة."
+   },
+   "course": "qaida"
+  }
+ ],
+ "advice": {
+  "nazra": {
+   "low": {
+    "en": "Practise recognising letter shapes and dots every day.",
+    "ur": "روزانہ حروف کی شکلیں اور نقطے پہچاننے کی مشق کریں۔",
+    "ar": "تدرّب يومياً على تمييز أشكال الحروف ونقاطها."
+   },
+   "high": {
+    "en": "Your letter recognition is solid; keep reading aloud regularly.",
+    "ur": "حروف کی پہچان مضبوط ہے؛ باقاعدگی سے بلند آواز میں پڑھتے رہیں۔",
+    "ar": "تمييزك للحروف جيد؛ واصل القراءة بصوت مرتفع بانتظام."
+   }
+  },
+  "qaida": {
+   "low": {
+    "en": "Revise fatha, kasra, damma, sukoon and tanween with a teacher.",
+    "ur": "استاد کے ساتھ زبر، زیر، پیش، جزم اور تنوین کا اعادہ کریں۔",
+    "ar": "راجع الفتحة والكسرة والضمة والسكون والتنوين مع معلّم."
+   },
+   "high": {
+    "en": "You know the reading marks well; move on to guided Quran reading.",
+    "ur": "آپ پڑھنے کی علامات اچھی طرح جانتے ہیں؛ اب رہنمائی کے ساتھ قرآن پڑھنے کی طرف بڑھیں۔",
+    "ar": "تعرف علامات القراءة جيداً؛ انتقل إلى قراءة القرآن بإرشاد معلّم."
+   }
+  },
+  "tajweed": {
+   "low": {
+    "en": "Start slowly with the places of articulation and a few basic rules.",
+    "ur": "آہستہ آہستہ مخارج اور چند بنیادی اصولوں سے آغاز کریں۔",
+    "ar": "ابدأ تدريجياً بمخارج الحروف وبعض الأحكام الأساسية."
+   },
+   "high": {
+    "en": "Your tajweed basics are good; practise them while reciting aloud.",
+    "ur": "تجوید کی بنیاد اچھی ہے؛ تلاوت کے دوران ان کی مشق کریں۔",
+    "ar": "أساسيات التجويد لديك جيدة؛ طبّقها أثناء التلاوة بصوت مرتفع."
+   }
+  },
+  "arabic": {
+   "low": {
+    "en": "Learn simple everyday words first, a few each day.",
+    "ur": "پہلے روزمرہ کے آسان الفاظ سیکھیں، روزانہ چند الفاظ۔",
+    "ar": "تعلّم أولاً كلمات يومية بسيطة، بضع كلمات كل يوم."
+   },
+   "high": {
+    "en": "Your Arabic basics are good; try short sentences next.",
+    "ur": "عربی کی بنیاد اچھی ہے؛ اب مختصر جملوں کی طرف بڑھیں۔",
+    "ar": "أساسك في العربية جيد؛ جرّب الجمل القصيرة بعد ذلك."
+   }
+  },
+  "hifz": {
+   "low": {
+    "en": "Revise a fixed portion daily with a teacher.",
+    "ur": "روزانہ مقررہ حصہ استاد کے ساتھ دہرائیں۔",
+    "ar": "راجع مقدارًا ثابتًا يوميًا مع معلم."
+   },
+   "high": {
+    "en": "Keep your daily revision steady.",
+    "ur": "اپنی روزانہ دہرائی جاری رکھیں۔",
+    "ar": "حافظ على مراجعتك اليومية."
+   }
+  }
+ },
+ "disclaimer": {
+  "en": "This is an initial automatic result. A qualified teacher reviews your assessment and confirms the appropriate learning level. It is not an official certification.",
+  "ur": "یہ ابتدائی خودکار نتیجہ ہے۔ ایک اہل استاد آپ کے جائزے کو دیکھ کر مناسب تعلیمی سطح کی تصدیق کرتا ہے۔ یہ سرکاری سند نہیں ہے۔",
+  "ar": "هذه نتيجة أولية تلقائية. يراجع معلم مؤهل تقييمك ويؤكد المستوى التعليمي المناسب. وهي ليست شهادة رسمية."
+ },
+ "hifzRule": {
+  "area": "hifz",
+  "minOk": 4,
+  "alsoArea": "nazra",
+  "alsoMinOk": 4,
+  "level": {
+   "en": "Hifz Revision (teacher to verify existing memorization)",
+   "ur": "حفظ ریوژن (استاد موجودہ حفظ کی تصدیق کرے گا)",
+   "ar": "مراجعة الحفظ (يتحقق المعلم من الحفظ الحالي)"
+  },
+  "course": "hifz"
+ }
+}

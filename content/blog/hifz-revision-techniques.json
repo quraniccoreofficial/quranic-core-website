@@ -1,0 +1,125 @@
+{
+ "slug": "hifz-revision-techniques",
+ "title": "Hifz Revision Techniques: A Practical Manzil Plan",
+ "description": "Practical techniques for revising memorized Quran: planning a Manzil schedule, tracking weak spots, and using a teacher to catch hidden mistakes.",
+ "category": "hifz-revision",
+ "date": "2026-12-03",
+ "updated": "2026-12-04",
+ "readMinutes": 7,
+ "featured": true,
+ "summary": "Revision is what keeps memorization alive. This guide shows how to plan a Manzil rotation, find weak portions and fix errors before they settle.",
+ "sections": [
+  {
+   "h": "Why revision needs its own plan",
+   "blocks": [
+    "Memorizing something and keeping it are two different tasks. Most students who have learned portions of the Quran find that revision takes a growing share of their time, and without a plan the older portions fade quietly. A good revision plan keeps everything you have learned in regular, light rotation instead of letting it slip until it requires heavy relearning.",
+    "This is a study approach, not a ruling. Individual teachers and traditions use slightly different systems, and your own teacher's method should take priority."
+   ]
+  },
+  {
+   "h": "What is a Manzil?",
+   "blocks": [
+    "In many study traditions, a manzil is a fixed portion of the Quran that a student recites regularly as part of a revision cycle. Some students divide the whole Quran into seven portions and recite one per day, while others use different divisions that fit their level. If you have memorized only part of the Quran, your manzil is simply a set portion of what you know, sized to fit your time."
+   ]
+  },
+  {
+   "h": "Build your rotation",
+   "blocks": [
+    {
+     "ol": [
+      "**List what you know.** Write down every Para or portion you have memorized.",
+      "**Divide it into fixed daily portions.** Aim for a rotation you can complete in a set number of days, such as one week or one month.",
+      "**Add a small daily item.** Alongside the manzil, review the most recent portion you learned, because new material fades fastest.",
+      "**Assign weak spots extra time.** If a Para is shaky, give it a second pass in the rotation.",
+      "**Write it down.** A visible planner makes it easier to follow than one kept in your head."
+     ]
+    },
+    "Our [Hifz Revision (Manzil) course](/courses/hifz-revision/) includes personalized revision planning."
+   ]
+  },
+  {
+   "h": "Techniques that help",
+   "blocks": [
+    {
+     "h3": "Recite from memory first, then check",
+     "p": "Close the copy and recite the portion, then open it and note exactly where you hesitated or slipped. Honest checking is what separates revision from simply reading."
+    },
+    {
+     "h3": "Mark weak points",
+     "p": "Keep a small list of verses or transitions where you stumble. Revisit them more often than the rest."
+    },
+    {
+     "h3": "Practise the joins",
+     "p": "Many mistakes occur at the transition between verses or at the start of a new page. Practise the last few lines of one portion and the first few of the next."
+    },
+    {
+     "h3": "Vary the order",
+     "p": "Occasionally begin from the middle of a portion or recite a Para out of order. This tests whether you know the text or only the usual sequence."
+    },
+    {
+     "h3": "Recite aloud, at an even pace",
+     "p": "Speed can hide mistakes. Revising at a steady, clear pace keeps the pronunciation and tajweed intact."
+    },
+    {
+     "h3": "Use a mix of times",
+     "p": "Some students revise a manzil in the morning and review recent material in the evening. Pick times you can protect."
+    }
+   ]
+  },
+  {
+   "h": "Let someone else listen",
+   "blocks": [
+    "It is hard to hear your own errors in a passage you know well, because the mind fills in the expected words. Reciting to a teacher or a trusted listener catches mistakes in vowels, doubled letters and similar verses that you cannot notice yourself. In a one-to-one online lesson, the teacher follows the text while you recite and corrects as you go.",
+    "Quranic Core's Hifz Revision course is designed for students who have already memorized portions or the whole Quran. It is not a beginner memorization course."
+   ]
+  },
+  {
+   "h": "When revision feels heavy",
+   "blocks": [
+    "Revision can become discouraging when the memorized portion grows. If you are overwhelmed:",
+    {
+     "ul": [
+      "Reduce new memorization for a period and prioritise strengthening what you know.",
+      "Shorten daily portions so you can complete them calmly.",
+      "Revisit the plan with your teacher rather than abandoning it.",
+      "Remember that the Quran itself speaks of being made easy for remembrance (54:17). That is a reason for hope and steady effort, not a measure to judge yourself against."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Next step",
+   "blocks": [
+    "If you would like a teacher to listen and help you build a plan around your schedule, you can [book a free 30-minute trial class](/free-trial/) and ask about the [Hifz Revision course](/courses/hifz-revision/). You may also like [how to maintain Quran memorization](/blog/how-to-maintain-quran-memorization/) for habits that support a long-term routine."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is this course for beginners who want to start memorizing?",
+   "a": "No. Hifz Revision is for students who have already memorized portions or the complete Quran."
+  },
+  {
+   "q": "How much should I revise each day?",
+   "a": "That depends on how much you have memorized and how much time you have. A teacher can help size a daily portion that you can sustain."
+  },
+  {
+   "q": "Should I revise new and old portions together?",
+   "a": "Many students do both: a short review of the newest portion plus a rotation of the older ones."
+  }
+ ],
+ "references": [
+  {
+   "text": "Quran 54:17 (Surah Al-Qamar): the Quran has been made easy for remembrance; translation text from the Quranic Arabic Corpus.",
+   "url": "https://corpus.quran.com/translation.jsp?chapter=54&verse=17"
+  }
+ ],
+ "related": [
+  "how-to-maintain-quran-memorization",
+  "daily-quran-reading-routine",
+  "tajweed-basics-for-beginners"
+ ],
+ "courses": [
+  "hifz"
+ ]
+}

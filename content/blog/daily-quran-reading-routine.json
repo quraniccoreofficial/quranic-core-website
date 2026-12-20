@@ -1,0 +1,114 @@
+{
+ "slug": "daily-quran-reading-routine",
+ "title": "How to Build a Daily Quran Reading Routine That Lasts",
+ "description": "Simple, realistic ways to build a daily Quran reading habit, from choosing a time and amount to tracking progress and recovering after missed days.",
+ "category": "quran-reading",
+ "date": "2026-12-03",
+ "updated": "2026-12-04",
+ "readMinutes": 6,
+ "featured": false,
+ "summary": "A small, well-placed daily habit beats an ambitious plan that collapses. Here is how to choose a time, set a realistic amount and keep going.",
+ "sections": [
+  {
+   "h": "Start smaller than you think you need to",
+   "blocks": [
+    "Many people begin with a big plan, such as a full page every day, and abandon it within a fortnight. A routine that survives a tiring week is more useful than one that works only on your best days.",
+    "Choose an amount you could do even when you are busy or unwell: ten minutes, or a small fixed portion. You can always do more on a good day, but the minimum should feel almost too easy. Consistency is what builds fluency, and fluency is what makes reading enjoyable enough to continue.",
+    "The Quran describes itself as made easy for remembrance (54:17). You do not need to treat that verse as a promise about any individual plan, but it is a fair reminder that regular, gentle engagement is the intended way to approach it."
+   ]
+  },
+  {
+   "h": "Pick a time and attach it to something",
+   "blocks": [
+    "Habits stick when they follow an existing cue. Good anchors include:",
+    {
+     "ul": [
+      "Right after a daily prayer, while you are already settled.",
+      "Before breakfast or before checking your phone in the morning.",
+      "On the commute, if you listen and follow along.",
+      "Just before bed, with a light and a quiet room."
+     ]
+    },
+    "Choose one slot and use it for two weeks before judging whether it works. Changing the time every few days makes the habit harder to form."
+   ]
+  },
+  {
+   "h": "A simple structure for each session",
+   "blocks": [
+    {
+     "ol": [
+      "**Prepare (1 minute).** Sit comfortably, have the copy open at your place and settle your mind.",
+      "**Warm-up (2 minutes).** Re-read the last few lines from yesterday.",
+      "**New portion (5 to 10 minutes).** Read slowly, aloud, tracking each word.",
+      "**Mark difficulties.** Place a light pencil mark by anything you stumbled on, to ask your teacher.",
+      "**Close.** Stop at a natural point rather than when you are exhausted."
+     ]
+    },
+    "If you study with a teacher, your daily practice should mostly rehearse what the teacher assigned. Reading far ahead of your lesson can build wrong habits that must later be undone."
+   ]
+  },
+  {
+   "h": "Make it easy to do and hard to skip",
+   "blocks": [
+    {
+     "ul": [
+      "Keep your copy visible and within reach, not in a drawer.",
+      "Set a gentle reminder at your chosen time.",
+      "Mark a calendar or checklist after each session. The visible chain is motivating.",
+      "Tell a family member so they can support the time and place.",
+      "Prepare a fallback, such as a two-minute version for very busy days."
+     ]
+    },
+    "The [Arabic Learning Center](/arabic-learning/) offers short exercises for beginners."
+   ]
+  },
+  {
+   "h": "When you miss a day (or a week)",
+   "blocks": [
+    "Missing days is normal. What matters is how you return. Do not try to make up everything at once. Simply resume at your regular amount the next day, perhaps repeating the last portion to settle back in. Guilt tends to end routines faster than the missed days themselves.",
+    "If you repeatedly miss the same time slot, the slot is the problem, not your discipline. Move it."
+   ]
+  },
+  {
+   "h": "Reading, listening and understanding",
+   "blocks": [
+    "Listening to a skilled reciter while following the text can improve rhythm and pronunciation, but it should supplement your own aloud reading, not replace it. Over time, many students also add a little meaning study, for example through [Basic Arabic Language](/courses/basic-arabic-learning/), which makes the words feel familiar rather than just sounds.",
+    "Questions about rulings related to recitation or practices around reading belong with a qualified teacher or scholar. This article offers only general study advice."
+   ]
+  },
+  {
+   "h": "Next step",
+   "blocks": [
+    "If you would like help setting a plan that matches your level, you can [book a free 30-minute trial class](/free-trial/) and discuss your goals and preferred timings with a teacher. You may also enjoy [how to learn Quran reading from the beginning](/blog/how-to-learn-quran-reading-from-the-beginning/) for the bigger picture."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How much should a beginner read each day?",
+   "a": "A small, repeatable amount such as ten minutes. Your teacher can suggest a specific portion based on your level."
+  },
+  {
+   "q": "Is it better to read in the morning or evening?",
+   "a": "Whichever you can keep up. Consistency matters more than the particular time."
+  },
+  {
+   "q": "Should I read silently or aloud?",
+   "a": "Aloud, even quietly. It lets you hear and correct your own pronunciation."
+  }
+ ],
+ "references": [
+  {
+   "text": "Quran 54:17 (Surah Al-Qamar): the Quran has been made easy for remembrance; translation text from the Quranic Arabic Corpus.",
+   "url": "https://corpus.quran.com/translation.jsp?chapter=54&verse=17"
+  }
+ ],
+ "related": [
+  "how-to-learn-quran-reading-from-the-beginning",
+  "how-to-learn-quran-online",
+  "tajweed-basics-for-beginners"
+ ],
+ "courses": [
+  "nazra"
+ ]
+}

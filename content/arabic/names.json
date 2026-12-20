@@ -1,0 +1,805 @@
+{
+ "_help": "Arabic names shown on /arabic-learning/names/. Each entry: ar, translit, category (Boys/Girls), meaning (English), meaning_ur, meaning_ar. More names can be added here or from the admin Arabic Names section.",
+ "entries": [
+  {
+   "ar": "عالية",
+   "translit": "Aaliyah",
+   "category": "Girls",
+   "meaning": "Exalted, high",
+   "meaning_ur": "بلند مرتبہ",
+   "meaning_ar": "الرفيعة، السامية"
+  },
+  {
+   "ar": "عبد الله",
+   "translit": "Abdullah",
+   "category": "Boys",
+   "meaning": "Servant of Allah",
+   "meaning_ur": "اللہ کا بندہ",
+   "meaning_ar": "عبدُ الله"
+  },
+  {
+   "ar": "عبد الرحمن",
+   "translit": "Abdur Rahman",
+   "category": "Boys",
+   "meaning": "Servant of the Most Merciful",
+   "meaning_ur": "رحمٰن کا بندہ",
+   "meaning_ar": "عبدُ الرحمن"
+  },
+  {
+   "ar": "أبو بكر",
+   "translit": "Abu Bakr",
+   "category": "Boys",
+   "meaning": "Name of the first caliph, a close companion of the Prophet ﷺ",
+   "meaning_ur": "پہلے خلیفہ اور نبی ﷺ کے قریبی صحابی کا نام",
+   "meaning_ar": "اسم الخليفة الأول وصاحب النبي ﷺ المقرّب"
+  },
+  {
+   "ar": "أحمد",
+   "translit": "Ahmad",
+   "category": "Boys",
+   "meaning": "Most praiseworthy",
+   "meaning_ur": "سب سے زیادہ قابلِ تعریف",
+   "meaning_ar": "الأكثر حمدًا"
+  },
+  {
+   "ar": "عائشة",
+   "translit": "Aisha",
+   "category": "Girls",
+   "meaning": "Living, alive; name of a wife of the Prophet ﷺ",
+   "meaning_ur": "زندہ رہنے والی؛ نبی ﷺ کی ایک زوجہ کا نام",
+   "meaning_ar": "الحيّة؛ واسم زوجة للنبي ﷺ"
+  },
+  {
+   "ar": "علي",
+   "translit": "Ali",
+   "category": "Boys",
+   "meaning": "High, exalted",
+   "meaning_ur": "بلند، اعلیٰ مرتبہ",
+   "meaning_ar": "العالي، الرفيع"
+  },
+  {
+   "ar": "أمل",
+   "translit": "Amal",
+   "category": "Girls",
+   "meaning": "Hope",
+   "meaning_ur": "امید",
+   "meaning_ar": "الرجاء"
+  },
+  {
+   "ar": "آمنة",
+   "translit": "Aminah",
+   "category": "Girls",
+   "meaning": "Secure, trustworthy",
+   "meaning_ur": "پُرامن، امانت دار",
+   "meaning_ar": "الآمنة، الأمينة"
+  },
+  {
+   "ar": "أميرة",
+   "translit": "Amira",
+   "category": "Girls",
+   "meaning": "Princess; leader",
+   "meaning_ur": "شہزادی؛ سردار",
+   "meaning_ar": "الأميرة"
+  },
+  {
+   "ar": "أنس",
+   "translit": "Anas",
+   "category": "Boys",
+   "meaning": "Friendliness, companionship",
+   "meaning_ur": "انس، دوستی",
+   "meaning_ar": "الأُنس والمؤانسة"
+  },
+  {
+   "ar": "آسية",
+   "translit": "Asiyah",
+   "category": "Girls",
+   "meaning": "Name of the believing wife of Pharaoh mentioned in the Quran",
+   "meaning_ur": "فرعون کی اس مومنہ بیوی کا نام جن کا ذکر قرآن میں ہے",
+   "meaning_ar": "اسم امرأة فرعون المؤمنة المذكورة في القرآن"
+  },
+  {
+   "ar": "أسماء",
+   "translit": "Asma",
+   "category": "Girls",
+   "meaning": "Name of a female companion of the Prophet ﷺ",
+   "meaning_ur": "نبی ﷺ کی ایک صحابیہ کا نام",
+   "meaning_ar": "اسم صحابية للنبي ﷺ"
+  },
+  {
+   "ar": "أيمن",
+   "translit": "Ayman",
+   "category": "Boys",
+   "meaning": "Blessed, fortunate",
+   "meaning_ur": "بابرکت، خوش نصیب",
+   "meaning_ar": "الميمون، المبارك"
+  },
+  {
+   "ar": "أيوب",
+   "translit": "Ayyub",
+   "category": "Boys",
+   "meaning": "A prophet of Allah mentioned in the Quran",
+   "meaning_ur": "اللہ کے نبی جن کا ذکر قرآن میں ہے",
+   "meaning_ar": "نبيّ من أنبياء الله ورد ذكره في القرآن"
+  },
+  {
+   "ar": "بشير",
+   "translit": "Bashir",
+   "category": "Boys",
+   "meaning": "Bringer of good news",
+   "meaning_ur": "خوشخبری دینے والا",
+   "meaning_ar": "المبشّر"
+  },
+  {
+   "ar": "بلال",
+   "translit": "Bilal",
+   "category": "Boys",
+   "meaning": "Name of the Prophet’s ﷺ companion who gave the first call to prayer",
+   "meaning_ur": "نبی ﷺ کے اس صحابی کا نام جنہوں نے پہلی اذان دی",
+   "meaning_ar": "اسم صحابي النبي ﷺ الذي أذّن أول أذان"
+  },
+  {
+   "ar": "بشرى",
+   "translit": "Bushra",
+   "category": "Girls",
+   "meaning": "Good news",
+   "meaning_ur": "خوشخبری",
+   "meaning_ar": "البشارة"
+  },
+  {
+   "ar": "داود",
+   "translit": "Dawud",
+   "category": "Boys",
+   "meaning": "A prophet of Allah mentioned in the Quran",
+   "meaning_ur": "اللہ کے نبی جن کا ذکر قرآن میں ہے",
+   "meaning_ar": "نبيّ من أنبياء الله ورد ذكره في القرآن"
+  },
+  {
+   "ar": "دعاء",
+   "translit": "Dua",
+   "category": "Girls",
+   "meaning": "Supplication, prayer",
+   "meaning_ur": "دعا",
+   "meaning_ar": "الدعاء والتضرع"
+  },
+  {
+   "ar": "فيصل",
+   "translit": "Faisal",
+   "category": "Boys",
+   "meaning": "Decisive; one who judges fairly",
+   "meaning_ur": "فیصلہ کن، انصاف سے فیصلہ کرنے والا",
+   "meaning_ar": "الحاسم، القاضي بالعدل"
+  },
+  {
+   "ar": "فاطمة",
+   "translit": "Fatimah",
+   "category": "Girls",
+   "meaning": "Name of the daughter of the Prophet ﷺ",
+   "meaning_ur": "نبی ﷺ کی صاحبزادی کا نام",
+   "meaning_ar": "اسم ابنة النبي ﷺ"
+  },
+  {
+   "ar": "فوزية",
+   "translit": "Fawziyah",
+   "category": "Girls",
+   "meaning": "Successful, victorious",
+   "meaning_ur": "کامیاب",
+   "meaning_ar": "الفائزة"
+  },
+  {
+   "ar": "هادي",
+   "translit": "Hadi",
+   "category": "Boys",
+   "meaning": "Guide",
+   "meaning_ur": "رہنما، ہدایت دینے والا",
+   "meaning_ar": "المرشد إلى الخير"
+  },
+  {
+   "ar": "حفصة",
+   "translit": "Hafsa",
+   "category": "Girls",
+   "meaning": "Name of a wife of the Prophet ﷺ",
+   "meaning_ur": "نبی ﷺ کی ایک زوجہ کا نام",
+   "meaning_ar": "اسم زوجة للنبي ﷺ"
+  },
+  {
+   "ar": "هاجر",
+   "translit": "Hajar",
+   "category": "Girls",
+   "meaning": "Name of the wife of Prophet Ibrahim and mother of Prophet Ismail",
+   "meaning_ur": "حضرت ابراہیم کی زوجہ اور حضرت اسماعیل کی والدہ کا نام",
+   "meaning_ar": "اسم زوجة النبي إبراهيم وأم النبي إسماعيل"
+  },
+  {
+   "ar": "حكيم",
+   "translit": "Hakim",
+   "category": "Boys",
+   "meaning": "Wise",
+   "meaning_ur": "دانا، حکمت والا",
+   "meaning_ar": "الحكيم، صاحب الحكمة"
+  },
+  {
+   "ar": "حامد",
+   "translit": "Hamid",
+   "category": "Boys",
+   "meaning": "One who praises (Allah)",
+   "meaning_ur": "تعریف کرنے والا",
+   "meaning_ar": "الحامد، كثير الحمد"
+  },
+  {
+   "ar": "حمزة",
+   "translit": "Hamza",
+   "category": "Boys",
+   "meaning": "Strong, steadfast; name of a companion of the Prophet ﷺ",
+   "meaning_ur": "مضبوط، ثابت قدم؛ نبی ﷺ کے ایک صحابی کا نام",
+   "meaning_ar": "القوي الثابت؛ واسم صحابي للنبي ﷺ"
+  },
+  {
+   "ar": "هناء",
+   "translit": "Hana",
+   "category": "Girls",
+   "meaning": "Happiness, contentment",
+   "meaning_ur": "خوشی، اطمینان",
+   "meaning_ar": "السعادة والسرور"
+  },
+  {
+   "ar": "هارون",
+   "translit": "Harun",
+   "category": "Boys",
+   "meaning": "A prophet of Allah mentioned in the Quran",
+   "meaning_ur": "اللہ کے نبی جن کا ذکر قرآن میں ہے",
+   "meaning_ar": "نبيّ من أنبياء الله ورد ذكره في القرآن"
+  },
+  {
+   "ar": "حسن",
+   "translit": "Hasan",
+   "category": "Boys",
+   "meaning": "Good, beautiful",
+   "meaning_ur": "اچھا، خوبصورت",
+   "meaning_ar": "الجميل، الحسن"
+  },
+  {
+   "ar": "هبة",
+   "translit": "Hiba",
+   "category": "Girls",
+   "meaning": "Gift",
+   "meaning_ur": "تحفہ، عطیہ",
+   "meaning_ar": "العطيّة"
+  },
+  {
+   "ar": "هود",
+   "translit": "Hud",
+   "category": "Boys",
+   "meaning": "A prophet of Allah mentioned in the Quran",
+   "meaning_ur": "اللہ کے نبی جن کا ذکر قرآن میں ہے",
+   "meaning_ar": "نبيّ من أنبياء الله ورد ذكره في القرآن"
+  },
+  {
+   "ar": "هدى",
+   "translit": "Huda",
+   "category": "Girls",
+   "meaning": "Guidance",
+   "meaning_ur": "ہدایت",
+   "meaning_ar": "الرشاد"
+  },
+  {
+   "ar": "حسين",
+   "translit": "Husayn",
+   "category": "Boys",
+   "meaning": "Good, handsome (a diminutive of Hasan)",
+   "meaning_ur": "اچھا، خوش شکل (حسن سے تصغیر)",
+   "meaning_ar": "الحسن الجميل (تصغير حسن)"
+  },
+  {
+   "ar": "إبراهيم",
+   "translit": "Ibrahim",
+   "category": "Boys",
+   "meaning": "A prophet of Allah mentioned in the Quran",
+   "meaning_ur": "اللہ کے نبی جن کا ذکر قرآن میں ہے",
+   "meaning_ar": "نبيّ من أنبياء الله ورد ذكره في القرآن"
+  },
+  {
+   "ar": "إدريس",
+   "translit": "Idris",
+   "category": "Boys",
+   "meaning": "A prophet of Allah mentioned in the Quran",
+   "meaning_ur": "اللہ کے نبی جن کا ذکر قرآن میں ہے",
+   "meaning_ar": "نبيّ من أنبياء الله ورد ذكره في القرآن"
+  },
+  {
+   "ar": "إيمان",
+   "translit": "Iman",
+   "category": "Girls",
+   "meaning": "Faith",
+   "meaning_ur": "ایمان",
+   "meaning_ar": "التصديق والإيمان"
+  },
+  {
+   "ar": "عناية",
+   "translit": "Inaya",
+   "category": "Girls",
+   "meaning": "Care, concern",
+   "meaning_ur": "توجہ، نگہداشت",
+   "meaning_ar": "الرعاية"
+  },
+  {
+   "ar": "إسحاق",
+   "translit": "Ishaq",
+   "category": "Boys",
+   "meaning": "A prophet of Allah mentioned in the Quran",
+   "meaning_ur": "اللہ کے نبی جن کا ذکر قرآن میں ہے",
+   "meaning_ar": "نبيّ من أنبياء الله ورد ذكره في القرآن"
+  },
+  {
+   "ar": "إسماعيل",
+   "translit": "Ismail",
+   "category": "Boys",
+   "meaning": "A prophet of Allah mentioned in the Quran",
+   "meaning_ur": "اللہ کے نبی جن کا ذکر قرآن میں ہے",
+   "meaning_ar": "نبيّ من أنبياء الله ورد ذكره في القرآن"
+  },
+  {
+   "ar": "جمال",
+   "translit": "Jamal",
+   "category": "Boys",
+   "meaning": "Beauty",
+   "meaning_ur": "خوبصورتی",
+   "meaning_ar": "الحسن والبهاء"
+  },
+  {
+   "ar": "جميلة",
+   "translit": "Jamilah",
+   "category": "Girls",
+   "meaning": "Beautiful",
+   "meaning_ur": "خوبصورت",
+   "meaning_ar": "الحسناء"
+  },
+  {
+   "ar": "جنة",
+   "translit": "Jannah",
+   "category": "Girls",
+   "meaning": "Garden; Paradise",
+   "meaning_ur": "باغ؛ جنت",
+   "meaning_ar": "البستان؛ الجنّة"
+  },
+  {
+   "ar": "كمال",
+   "translit": "Kamal",
+   "category": "Boys",
+   "meaning": "Perfection, completeness",
+   "meaning_ur": "کمال، مکمل ہونا",
+   "meaning_ar": "التمام والاكتمال"
+  },
+  {
+   "ar": "كريم",
+   "translit": "Karim",
+   "category": "Boys",
+   "meaning": "Generous, noble",
+   "meaning_ur": "سخی، شریف",
+   "meaning_ar": "الكريم، الجواد"
+  },
+  {
+   "ar": "كريمة",
+   "translit": "Karimah",
+   "category": "Girls",
+   "meaning": "Generous, noble",
+   "meaning_ur": "سخی، شریف",
+   "meaning_ar": "الكريمة"
+  },
+  {
+   "ar": "خديجة",
+   "translit": "Khadijah",
+   "category": "Girls",
+   "meaning": "Name of the first wife of the Prophet ﷺ",
+   "meaning_ur": "نبی ﷺ کی پہلی زوجہ کا نام",
+   "meaning_ar": "اسم أول زوجات النبي ﷺ"
+  },
+  {
+   "ar": "خالد",
+   "translit": "Khalid",
+   "category": "Boys",
+   "meaning": "Everlasting, immortal",
+   "meaning_ur": "ہمیشہ رہنے والا",
+   "meaning_ar": "الخالد، الباقي"
+  },
+  {
+   "ar": "لطيفة",
+   "translit": "Latifah",
+   "category": "Girls",
+   "meaning": "Gentle, kind",
+   "meaning_ur": "نرم خو، مہربان",
+   "meaning_ar": "الرقيقة اللطيفة"
+  },
+  {
+   "ar": "ليلى",
+   "translit": "Layla",
+   "category": "Girls",
+   "meaning": "Night",
+   "meaning_ur": "رات",
+   "meaning_ar": "الليل"
+  },
+  {
+   "ar": "لقمان",
+   "translit": "Luqman",
+   "category": "Boys",
+   "meaning": "Name of the wise man after whom a chapter of the Quran is named",
+   "meaning_ur": "اس دانا شخص کا نام جس کے نام پر قرآن کی ایک سورت ہے",
+   "meaning_ar": "اسم الرجل الحكيم الذي سُمّيت باسمه سورة في القرآن"
+  },
+  {
+   "ar": "مروة",
+   "translit": "Marwa",
+   "category": "Girls",
+   "meaning": "Name of a hill at Makkah between which Safa and Marwa is walked",
+   "meaning_ur": "مکہ کی اس پہاڑی کا نام جس کے ساتھ صفا کے درمیان سعی کی جاتی ہے",
+   "meaning_ar": "اسم جبل بمكة يُسعى بينه وبين الصفا"
+  },
+  {
+   "ar": "مريم",
+   "translit": "Maryam",
+   "category": "Girls",
+   "meaning": "Name of the mother of Prophet Isa; a chapter of the Quran is named after her",
+   "meaning_ur": "حضرت عیسیٰ کی والدہ کا نام؛ قرآن کی ایک سورت ان کے نام پر ہے",
+   "meaning_ar": "اسم أم النبي عيسى، وسُمّيت باسمها سورة في القرآن"
+  },
+  {
+   "ar": "ميمونة",
+   "translit": "Maymunah",
+   "category": "Girls",
+   "meaning": "Blessed; name of a wife of the Prophet ﷺ",
+   "meaning_ur": "بابرکت؛ نبی ﷺ کی ایک زوجہ کا نام",
+   "meaning_ar": "الميمونة المباركة؛ واسم زوجة للنبي ﷺ"
+  },
+  {
+   "ar": "محمد",
+   "translit": "Muhammad",
+   "category": "Boys",
+   "meaning": "Praised; one who is much praised",
+   "meaning_ur": "قابلِ تعریف، بہت سراہا گیا",
+   "meaning_ar": "المحمود، كثير الحمد"
+  },
+  {
+   "ar": "منير",
+   "translit": "Munir",
+   "category": "Boys",
+   "meaning": "Shining, radiant",
+   "meaning_ur": "روشن، منور",
+   "meaning_ar": "المضيء، المنير"
+  },
+  {
+   "ar": "موسى",
+   "translit": "Musa",
+   "category": "Boys",
+   "meaning": "A prophet of Allah mentioned in the Quran",
+   "meaning_ur": "اللہ کے نبی جن کا ذکر قرآن میں ہے",
+   "meaning_ar": "نبيّ من أنبياء الله ورد ذكره في القرآن"
+  },
+  {
+   "ar": "مصطفى",
+   "translit": "Mustafa",
+   "category": "Boys",
+   "meaning": "Chosen, selected",
+   "meaning_ur": "چنا ہوا، منتخب",
+   "meaning_ar": "المختار، المصطفى"
+  },
+  {
+   "ar": "ناصر",
+   "translit": "Nasir",
+   "category": "Boys",
+   "meaning": "Helper, supporter",
+   "meaning_ur": "مددگار",
+   "meaning_ar": "المعين، المؤيّد"
+  },
+  {
+   "ar": "نور",
+   "translit": "Noor",
+   "category": "Girls",
+   "meaning": "Light",
+   "meaning_ur": "روشنی، نور",
+   "meaning_ar": "الضياء"
+  },
+  {
+   "ar": "نوح",
+   "translit": "Nuh",
+   "category": "Boys",
+   "meaning": "A prophet of Allah mentioned in the Quran",
+   "meaning_ur": "اللہ کے نبی جن کا ذکر قرآن میں ہے",
+   "meaning_ar": "نبيّ من أنبياء الله ورد ذكره في القرآن"
+  },
+  {
+   "ar": "رحمة",
+   "translit": "Rahma",
+   "category": "Girls",
+   "meaning": "Mercy",
+   "meaning_ur": "رحمت",
+   "meaning_ar": "الرأفة والرحمة"
+  },
+  {
+   "ar": "رشيد",
+   "translit": "Rashid",
+   "category": "Boys",
+   "meaning": "Rightly guided, mature in judgement",
+   "meaning_ur": "راہِ راست پر، سمجھ دار",
+   "meaning_ar": "الراشد، الراجح العقل"
+  },
+  {
+   "ar": "رضا",
+   "translit": "Rida",
+   "category": "Girls",
+   "meaning": "Contentment, satisfaction",
+   "meaning_ur": "رضامندی، خوشنودی",
+   "meaning_ar": "الرضا"
+  },
+  {
+   "ar": "رقية",
+   "translit": "Ruqayyah",
+   "category": "Girls",
+   "meaning": "Name of a daughter of the Prophet ﷺ",
+   "meaning_ur": "نبی ﷺ کی ایک صاحبزادی کا نام",
+   "meaning_ar": "اسم ابنة للنبي ﷺ"
+  },
+  {
+   "ar": "سعد",
+   "translit": "Saad",
+   "category": "Boys",
+   "meaning": "Good fortune, happiness",
+   "meaning_ur": "خوش بختی، سعادت",
+   "meaning_ar": "السعد والسعادة"
+  },
+  {
+   "ar": "صفاء",
+   "translit": "Safa",
+   "category": "Girls",
+   "meaning": "Purity, clarity",
+   "meaning_ur": "پاکیزگی، صفائی",
+   "meaning_ar": "النقاء والصفاء"
+  },
+  {
+   "ar": "صفية",
+   "translit": "Safiyyah",
+   "category": "Girls",
+   "meaning": "Pure, sincere friend; name of a wife of the Prophet ﷺ",
+   "meaning_ur": "خالص دوست؛ نبی ﷺ کی ایک زوجہ کا نام",
+   "meaning_ar": "الصافية الصفيّة؛ واسم زوجة للنبي ﷺ"
+  },
+  {
+   "ar": "سكينة",
+   "translit": "Sakinah",
+   "category": "Girls",
+   "meaning": "Tranquillity, calm (a word used in the Quran)",
+   "meaning_ur": "سکون، اطمینان (قرآن میں آنے والا لفظ)",
+   "meaning_ar": "الطمأنينة والسكون (لفظ ورد في القرآن)"
+  },
+  {
+   "ar": "صالح",
+   "translit": "Salih",
+   "category": "Boys",
+   "meaning": "Righteous; also the name of a prophet mentioned in the Quran",
+   "meaning_ur": "نیک، صالح؛ قرآن میں مذکور ایک نبی کا نام بھی ہے",
+   "meaning_ar": "الصالح؛ وهو اسم نبيّ ورد في القرآن"
+  },
+  {
+   "ar": "سالم",
+   "translit": "Salim",
+   "category": "Boys",
+   "meaning": "Safe, sound",
+   "meaning_ur": "سلامت، صحیح",
+   "meaning_ar": "السليم، المعافى"
+  },
+  {
+   "ar": "سلمى",
+   "translit": "Salma",
+   "category": "Girls",
+   "meaning": "Peaceful, safe",
+   "meaning_ur": "پُرسکون، محفوظ",
+   "meaning_ar": "المسالمة، السليمة"
+  },
+  {
+   "ar": "سلمان",
+   "translit": "Salman",
+   "category": "Boys",
+   "meaning": "Safe, secure; name of a companion of the Prophet ﷺ",
+   "meaning_ur": "محفوظ، سلامت؛ نبی ﷺ کے ایک صحابی کا نام",
+   "meaning_ar": "السالم؛ واسم صحابي للنبي ﷺ"
+  },
+  {
+   "ar": "سناء",
+   "translit": "Sana",
+   "category": "Girls",
+   "meaning": "Brilliance, radiance",
+   "meaning_ur": "چمک، روشنی",
+   "meaning_ar": "الرفعة والسنا"
+  },
+  {
+   "ar": "سارة",
+   "translit": "Sarah",
+   "category": "Girls",
+   "meaning": "Name of the wife of Prophet Ibrahim",
+   "meaning_ur": "حضرت ابراہیم کی زوجہ کا نام",
+   "meaning_ar": "اسم زوجة النبي إبراهيم"
+  },
+  {
+   "ar": "سودة",
+   "translit": "Sawdah",
+   "category": "Girls",
+   "meaning": "Name of a wife of the Prophet ﷺ",
+   "meaning_ur": "نبی ﷺ کی ایک زوجہ کا نام",
+   "meaning_ar": "اسم زوجة للنبي ﷺ"
+  },
+  {
+   "ar": "شفاء",
+   "translit": "Shifa",
+   "category": "Girls",
+   "meaning": "Healing, cure",
+   "meaning_ur": "شفا",
+   "meaning_ar": "البرء والعافية"
+  },
+  {
+   "ar": "سدرة",
+   "translit": "Sidra",
+   "category": "Girls",
+   "meaning": "Lote tree (Sidrat al-Muntaha is mentioned in the Quran)",
+   "meaning_ur": "بیری کا درخت (سدرۃ المنتہیٰ کا ذکر قرآن میں ہے)",
+   "meaning_ar": "شجرة السدر (وذُكرت سدرة المنتهى في القرآن)"
+  },
+  {
+   "ar": "سراج",
+   "translit": "Siraj",
+   "category": "Boys",
+   "meaning": "Lamp",
+   "meaning_ur": "چراغ",
+   "meaning_ar": "المصباح"
+  },
+  {
+   "ar": "سليمان",
+   "translit": "Sulaiman",
+   "category": "Boys",
+   "meaning": "A prophet of Allah mentioned in the Quran",
+   "meaning_ur": "اللہ کے نبی جن کا ذکر قرآن میں ہے",
+   "meaning_ar": "نبيّ من أنبياء الله ورد ذكره في القرآن"
+  },
+  {
+   "ar": "سمية",
+   "translit": "Sumayyah",
+   "category": "Girls",
+   "meaning": "Name of the first woman martyr in Islam",
+   "meaning_ur": "اسلام کی پہلی شہیدہ کا نام",
+   "meaning_ar": "اسم أول شهيدة في الإسلام"
+  },
+  {
+   "ar": "طلحة",
+   "translit": "Talha",
+   "category": "Boys",
+   "meaning": "Name of a companion of the Prophet ﷺ",
+   "meaning_ur": "نبی ﷺ کے ایک صحابی کا نام",
+   "meaning_ar": "اسم صحابي للنبي ﷺ"
+  },
+  {
+   "ar": "تقوى",
+   "translit": "Taqwa",
+   "category": "Girls",
+   "meaning": "God-consciousness, piety",
+   "meaning_ur": "اللہ کا خوف اور پرہیزگاری",
+   "meaning_ar": "مخافة الله والورع"
+  },
+  {
+   "ar": "عمر",
+   "translit": "Umar",
+   "category": "Boys",
+   "meaning": "Name of the second caliph, a companion of the Prophet ﷺ",
+   "meaning_ur": "دوسرے خلیفہ اور نبی ﷺ کے صحابی کا نام",
+   "meaning_ar": "اسم الخليفة الثاني وصحابي النبي ﷺ"
+  },
+  {
+   "ar": "أم كلثوم",
+   "translit": "Umm Kulthum",
+   "category": "Girls",
+   "meaning": "Name of a daughter of the Prophet ﷺ",
+   "meaning_ur": "نبی ﷺ کی ایک صاحبزادی کا نام",
+   "meaning_ar": "اسم ابنة للنبي ﷺ"
+  },
+  {
+   "ar": "أسامة",
+   "translit": "Usama",
+   "category": "Boys",
+   "meaning": "Lion; name of a companion of the Prophet ﷺ",
+   "meaning_ur": "شیر؛ نبی ﷺ کے ایک صحابی کا نام",
+   "meaning_ar": "الأسد؛ واسم صحابي للنبي ﷺ"
+  },
+  {
+   "ar": "عثمان",
+   "translit": "Uthman",
+   "category": "Boys",
+   "meaning": "Name of the third caliph, a companion of the Prophet ﷺ",
+   "meaning_ur": "تیسرے خلیفہ اور نبی ﷺ کے صحابی کا نام",
+   "meaning_ar": "اسم الخليفة الثالث وصحابي النبي ﷺ"
+  },
+  {
+   "ar": "وفاء",
+   "translit": "Wafa",
+   "category": "Girls",
+   "meaning": "Loyalty, faithfulness",
+   "meaning_ur": "وفاداری",
+   "meaning_ar": "الإخلاص والوفاء"
+  },
+  {
+   "ar": "يحيى",
+   "translit": "Yahya",
+   "category": "Boys",
+   "meaning": "A prophet of Allah mentioned in the Quran",
+   "meaning_ur": "اللہ کے نبی جن کا ذکر قرآن میں ہے",
+   "meaning_ar": "نبيّ من أنبياء الله ورد ذكره في القرآن"
+  },
+  {
+   "ar": "يعقوب",
+   "translit": "Yaqub",
+   "category": "Boys",
+   "meaning": "A prophet of Allah mentioned in the Quran",
+   "meaning_ur": "اللہ کے نبی جن کا ذکر قرآن میں ہے",
+   "meaning_ar": "نبيّ من أنبياء الله ورد ذكره في القرآن"
+  },
+  {
+   "ar": "ياسمين",
+   "translit": "Yasmin",
+   "category": "Girls",
+   "meaning": "Jasmine (a fragrant flower)",
+   "meaning_ur": "چنبیلی (خوشبودار پھول)",
+   "meaning_ar": "الياسمين (زهر عطر)"
+  },
+  {
+   "ar": "يونس",
+   "translit": "Yunus",
+   "category": "Boys",
+   "meaning": "A prophet of Allah mentioned in the Quran",
+   "meaning_ur": "اللہ کے نبی جن کا ذکر قرآن میں ہے",
+   "meaning_ar": "نبيّ من أنبياء الله ورد ذكره في القرآن"
+  },
+  {
+   "ar": "يوسف",
+   "translit": "Yusuf",
+   "category": "Boys",
+   "meaning": "A prophet of Allah mentioned in the Quran",
+   "meaning_ur": "اللہ کے نبی جن کا ذکر قرآن میں ہے",
+   "meaning_ar": "نبيّ من أنبياء الله ورد ذكره في القرآن"
+  },
+  {
+   "ar": "زهراء",
+   "translit": "Zahra",
+   "category": "Girls",
+   "meaning": "Radiant, shining",
+   "meaning_ur": "روشن، چمکتی ہوئی",
+   "meaning_ar": "المشرقة، المتلألئة"
+  },
+  {
+   "ar": "زكريا",
+   "translit": "Zakariyya",
+   "category": "Boys",
+   "meaning": "A prophet of Allah mentioned in the Quran",
+   "meaning_ur": "اللہ کے نبی جن کا ذکر قرآن میں ہے",
+   "meaning_ar": "نبيّ من أنبياء الله ورد ذكره في القرآن"
+  },
+  {
+   "ar": "زيد",
+   "translit": "Zayd",
+   "category": "Boys",
+   "meaning": "Growth, abundance",
+   "meaning_ur": "بڑھوتری، فراوانی",
+   "meaning_ar": "النماء والزيادة"
+  },
+  {
+   "ar": "زينب",
+   "translit": "Zaynab",
+   "category": "Girls",
+   "meaning": "Name of a daughter and of a wife of the Prophet ﷺ",
+   "meaning_ur": "نبی ﷺ کی ایک صاحبزادی اور ایک زوجہ کا نام",
+   "meaning_ar": "اسم ابنة وزوجة للنبي ﷺ"
+  },
+  {
+   "ar": "الزبير",
+   "translit": "Zubair",
+   "category": "Boys",
+   "meaning": "Name of a companion of the Prophet ﷺ",
+   "meaning_ur": "نبی ﷺ کے ایک صحابی کا نام",
+   "meaning_ar": "اسم صحابي للنبي ﷺ"
+  }
+ ]
+}

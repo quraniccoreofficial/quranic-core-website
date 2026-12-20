@@ -1,0 +1,1036 @@
+{
+ "banner": {
+  "en": "These policies are written for Quranic Core in plain language and are published as drafts. They have not yet had legal review, so please treat them as provisional until the academy confirms them.",
+  "ur": "یہ پالیسیاں قرآنک کور کے لیے سادہ زبان میں لکھی گئی ہیں اور مسودے کے طور پر شائع ہیں۔ ان کا ابھی قانونی جائزہ نہیں ہوا، اس لیے اکیڈمی کی تصدیق تک انہیں عارضی سمجھیں۔",
+  "ar": "كُتبت هذه السياسات لكورانيك كور بلغة بسيطة وتُنشر بوصفها مسوّدات. لم تخضع بعدُ لمراجعة قانونية، فيُرجى اعتبارها مؤقتة إلى أن تؤكدها الأكاديمية."
+ },
+ "pages": [
+  {
+   "slug": "terms-and-conditions",
+   "title": {
+    "en": "Terms and Conditions",
+    "ur": "شرائط و ضوابط",
+    "ar": "الشروط والأحكام"
+   },
+   "intro": {
+    "en": "The terms on which Quranic Core provides online Quran and Arabic lessons and on which this website may be used.",
+    "ur": "وہ شرائط جن پر قرآنک کور آن لائن قرآن اور عربی کلاسز فراہم کرتا ہے اور جن پر اس ویب سائٹ کا استعمال ہو سکتا ہے۔",
+    "ar": "الشروط التي تقدّم بموجبها كورانيك كور دروس القرآن والعربية عبر الإنترنت، والتي يجوز بها استخدام هذا الموقع."
+   },
+   "reviewed": false,
+   "sections": [
+    {
+     "h": {
+      "en": "About the service",
+      "ur": "سروس کے بارے میں",
+      "ar": "عن الخدمة"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "Quranic Core provides online lessons only. The courses are Qaida, Nazra Quran, Hifz Revision and Basic Arabic Language, with Tajweed taught as part of the lessons. Lessons are offered one-to-one or in a small group, for children and adults.",
+        "ur": "قرآنک کور صرف آن لائن کلاسز فراہم کرتا ہے۔ کورسز قاعدہ، ناظرہ قرآن، حفظ ریویژن اور بنیادی عربی زبان ہیں، اور تجوید کلاسز کے ساتھ شامل ہے۔ کلاسز انفرادی یا چھوٹے گروپ میں، بچوں اور بالغوں کے لیے دستیاب ہیں۔",
+        "ar": "تقدّم كورانيك كور دروسًا عبر الإنترنت فقط. الدورات هي: القاعدة، وقراءة القرآن (الناظرة)، ومراجعة الحفظ، واللغة العربية الأساسية، ويُدرَّس التجويد ضمن الدروس. وتُقدَّم الدروس فرديةً أو في مجموعة صغيرة للأطفال والكبار."
+       }
+      },
+      {
+       "p": {
+        "en": "Hifz Revision is only for students who have already memorised the Quran. It is a course for revising existing memorisation, not for memorising new portions.",
+        "ur": "حفظ ریویژن صرف ان طلبہ کے لیے ہے جو پہلے قرآن حفظ کر چکے ہیں۔ یہ پہلے سے یاد کیے ہوئے حصے کی دہرائی کا کورس ہے، نیا حفظ کرانے کا نہیں۔",
+        "ar": "مراجعة الحفظ مخصّصة فقط للطلاب الذين أتمّوا حفظ القرآن من قبل. هي دورة لمراجعة المحفوظ، وليست لحفظ أجزاء جديدة."
+       }
+      },
+      {
+       "p": {
+        "en": "At present all teachers at the academy are male.",
+        "ur": "فی الوقت اکیڈمی کے تمام اساتذہ مرد ہیں۔",
+        "ar": "في الوقت الحالي جميع المعلّمين في الأكاديمية من الرجال."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Admission and accounts",
+      "ur": "داخلہ اور اکاؤنٹ",
+      "ar": "القبول والحساب"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "Admission is by application. Every application is reviewed by the academy and is never approved automatically. An application can be approved or declined.",
+        "ur": "داخلہ درخواست کے ذریعے ہوتا ہے۔ ہر درخواست کا اکیڈمی جائزہ لیتی ہے اور کوئی درخواست خودکار طور پر منظور نہیں ہوتی۔ درخواست منظور یا مسترد کی جا سکتی ہے۔",
+        "ar": "يتم القبول عن طريق تقديم طلب. تراجع الأكاديمية كل طلب، ولا يُقبل أي طلب تلقائيًا. ويجوز قبول الطلب أو رفضه."
+       }
+      },
+      {
+       "p": {
+        "en": "When an application is approved, an account is created and instructions are sent by email. You must keep your login details private and must give accurate information. Please tell us promptly if your details change.",
+        "ur": "درخواست منظور ہونے پر اکاؤنٹ بنایا جاتا ہے اور ہدایات ای میل کے ذریعے بھیجی جاتی ہیں۔ آپ کو اپنی لاگ اِن معلومات خفیہ رکھنی ہیں اور درست معلومات دینی ہیں۔ تفصیلات بدلیں تو براہِ کرم ہمیں جلد بتائیں۔",
+        "ar": "عند قبول الطلب يُنشأ حساب وتُرسل التعليمات بالبريد الإلكتروني. عليك الحفاظ على سرّية بيانات الدخول وتقديم معلومات صحيحة، وإبلاغنا بسرعة إذا تغيّرت بياناتك."
+       }
+      },
+      {
+       "p": {
+        "en": "For a child, a parent or guardian must provide their details and consent to the child taking part.",
+        "ur": "بچے کے معاملے میں والد/والدہ یا سرپرست کو اپنی معلومات دینی اور بچے کی شمولیت کی رضامندی دینی ہوگی۔",
+        "ar": "في حالة الطفل، يجب على الوالد أو الولي تقديم بياناته وإعطاء موافقته على مشاركة الطفل."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Fees and payment",
+      "ur": "فیس اور ادائیگی",
+      "ar": "الرسوم والدفع"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "Fees are monthly and are paid by bank transfer only. Please read the Payment Policy and the Refund and Cancellation Policy, which form part of these terms.",
+        "ur": "فیس ماہانہ ہے اور صرف بینک ٹرانسفر سے ادا کی جاتی ہے۔ براہِ کرم ادائیگی کی پالیسی اور ریفنڈ و منسوخی کی پالیسی پڑھ لیں، یہ ان شرائط کا حصہ ہیں۔",
+        "ar": "الرسوم شهرية وتُدفع بالتحويل المصرفي فقط. يُرجى قراءة سياسة الدفع وسياسة الاسترداد والإلغاء، فهما جزء من هذه الشروط."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Your responsibilities",
+      "ur": "آپ کی ذمہ داریاں",
+      "ar": "مسؤولياتك"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "Students and parents agree to follow the Student Code of Conduct, the Online Class Policy and the Attendance Policy, and to treat teachers and other students with respect.",
+        "ur": "طلبہ اور والدین طلبہ کے ضابطۂ اخلاق، آن لائن کلاس پالیسی اور حاضری پالیسی پر عمل کرنے اور اساتذہ و دیگر طلبہ کا احترام کرنے سے اتفاق کرتے ہیں۔",
+        "ar": "يوافق الطلاب وأولياء الأمور على الالتزام بمدوّنة سلوك الطالب وسياسة الدروس عبر الإنترنت وسياسة الحضور، واحترام المعلّمين وبقية الطلاب."
+       }
+      },
+      {
+       "p": {
+        "en": "The academy may suspend or end a student’s lessons if these terms or the conduct rules are seriously or repeatedly broken.",
+        "ur": "اگر ان شرائط یا ضابطۂ اخلاق کی سنگین یا بار بار خلاف ورزی ہو تو اکیڈمی طالب علم کی کلاسز معطل یا ختم کر سکتی ہے۔",
+        "ar": "يجوز للأكاديمية تعليق دروس الطالب أو إنهاؤها إذا خُرقت هذه الشروط أو قواعد السلوك خرقًا جسيمًا أو متكررًا."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Changes and contact",
+      "ur": "تبدیلیاں اور رابطہ",
+      "ar": "التعديلات والتواصل"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "We may update these terms from time to time. The current version is always the one shown on this page. For questions, please contact the academy on WhatsApp using the button on the site.",
+        "ur": "ہم وقتاً فوقتاً ان شرائط میں تبدیلی کر سکتے ہیں۔ اس صفحے پر دکھایا گیا ورژن ہی موجودہ ورژن ہے۔ سوالات کے لیے سائٹ پر موجود بٹن کے ذریعے واٹس ایپ پر اکیڈمی سے رابطہ کریں۔",
+        "ar": "قد نُحدّث هذه الشروط من حين لآخر، والنسخة المعتمدة هي المعروضة في هذه الصفحة. للاستفسار يُرجى التواصل مع الأكاديمية عبر واتساب باستخدام الزر الموجود في الموقع."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "refund-policy",
+   "title": {
+    "en": "Refund and Cancellation Policy",
+    "ur": "ریفنڈ اور منسوخی کی پالیسی",
+    "ar": "سياسة الاسترداد والإلغاء"
+   },
+   "intro": {
+    "en": "How cancellations, rescheduling and refund requests are handled.",
+    "ur": "منسوخی، کلاس کی دوبارہ ترتیب اور ریفنڈ کی درخواستوں کو کیسے دیکھا جاتا ہے۔",
+    "ar": "كيف تُعالَج طلبات الإلغاء وإعادة الجدولة والاسترداد."
+   },
+   "reviewed": false,
+   "sections": [
+    {
+     "h": {
+      "en": "Free trial",
+      "ur": "مفت ٹرائل",
+      "ar": "الحصة التجريبية المجانية"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "A free trial class is available before enrolment so that you can decide whether to continue. Nothing is paid for a trial.",
+        "ur": "داخلہ سے پہلے مفت ٹرائل کلاس دستیاب ہے تاکہ آپ جاری رکھنے کا فیصلہ کر سکیں۔ ٹرائل کے لیے کوئی ادائیگی نہیں ہوتی۔",
+        "ar": "تتوفر حصة تجريبية مجانية قبل التسجيل لتقرّر المتابعة من عدمها. لا يُدفع أي مبلغ مقابل الحصة التجريبية."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Cancelling lessons",
+      "ur": "کلاسز منسوخ کرنا",
+      "ar": "إلغاء الدروس"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "A student or parent may stop lessons at any time by informing the academy through WhatsApp. Please give notice before the next monthly fee falls due so that no further fee is requested.",
+        "ur": "طالب علم یا والدین کسی بھی وقت واٹس ایپ کے ذریعے اکیڈمی کو اطلاع دے کر کلاسز بند کر سکتے ہیں۔ براہِ کرم اگلی ماہانہ فیس کی تاریخ سے پہلے اطلاع دیں تاکہ مزید فیس نہ مانگی جائے۔",
+        "ar": "يجوز للطالب أو ولي الأمر إيقاف الدروس في أي وقت بإبلاغ الأكاديمية عبر واتساب. يُرجى الإبلاغ قبل استحقاق الرسوم الشهرية التالية حتى لا تُطلب رسوم إضافية."
+       }
+      },
+      {
+       "p": {
+        "en": "The academy may end lessons for a student where the Terms and Conditions or the Student Code of Conduct are seriously or repeatedly broken.",
+        "ur": "جب شرائط و ضوابط یا طلبہ کے ضابطۂ اخلاق کی سنگین یا بار بار خلاف ورزی ہو تو اکیڈمی کلاسز ختم کر سکتی ہے۔",
+        "ar": "يجوز للأكاديمية إنهاء دروس الطالب عند خرق الشروط والأحكام أو مدوّنة سلوك الطالب خرقًا جسيمًا أو متكررًا."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Rescheduling a class",
+      "ur": "کلاس کی دوبارہ ترتیب",
+      "ar": "إعادة جدولة الحصة"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "If you cannot attend a class, please tell the academy as early as you can so that another time can be arranged where possible. Rescheduling depends on the availability of the teacher.",
+        "ur": "اگر آپ کلاس میں شریک نہیں ہو سکتے تو جلد از جلد اکیڈمی کو بتائیں تاکہ ممکن ہونے پر دوسرا وقت طے کیا جائے۔ دوبارہ ترتیب استاد کی دستیابی پر منحصر ہے۔",
+        "ar": "إذا تعذّر عليك حضور حصة فأبلغ الأكاديمية في أقرب وقت ليُحدَّد موعد آخر متى أمكن. وتعتمد إعادة الجدولة على توفّر المعلّم."
+       }
+      },
+      {
+       "p": {
+        "en": "If the academy or the teacher has to cancel or change a class, the academy will inform you by email and will offer another time.",
+        "ur": "اگر اکیڈمی یا استاد کو کلاس منسوخ یا تبدیل کرنی پڑے تو اکیڈمی ای میل کے ذریعے اطلاع دے گی اور دوسرا وقت پیش کرے گی۔",
+        "ar": "إذا اضطرت الأكاديمية أو المعلّم إلى إلغاء حصة أو تغييرها فستُبلغك بالبريد الإلكتروني وتعرض موعدًا آخر."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Refund requests",
+      "ur": "ریفنڈ کی درخواستیں",
+      "ar": "طلبات الاسترداد"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "Refund requests are assessed individually. The academy looks at the circumstances of each case, such as the payment made, the lessons already given and the reason for the request, and then informs the family of its decision.",
+        "ur": "ریفنڈ کی درخواستوں کا انفرادی طور پر جائزہ لیا جاتا ہے۔ اکیڈمی ہر معاملے کے حالات دیکھتی ہے، جیسے کی گئی ادائیگی، دی جا چکی کلاسز اور درخواست کی وجہ، اور پھر خاندان کو اپنے فیصلے سے آگاہ کرتی ہے۔",
+        "ar": "تُقيَّم طلبات الاسترداد كل حالة على حدة. تنظر الأكاديمية في ظروف كل حالة، كالمبلغ المدفوع والدروس التي قُدّمت وسبب الطلب، ثم تُبلغ الأسرة بقرارها."
+       }
+      },
+      {
+       "p": {
+        "en": "Where a refund is approved, it is returned by bank transfer. No refund is promised automatically and no fixed percentage or time limit is stated here.",
+        "ur": "جہاں ریفنڈ منظور ہو، وہ بینک ٹرانسفر کے ذریعے واپس کیا جاتا ہے۔ کسی ریفنڈ کا خودکار وعدہ نہیں کیا جاتا اور یہاں کوئی مقررہ فیصد یا مدت بیان نہیں کی گئی۔",
+        "ar": "عند الموافقة على الاسترداد يُعاد المبلغ بالتحويل المصرفي. لا يُوعد بأي استرداد تلقائيًا، ولا تُحدَّد هنا نسبة ثابتة ولا مدة معيّنة."
+       }
+      },
+      {
+       "p": {
+        "en": "To ask for a refund, please contact the academy on WhatsApp with the student’s name and the month of payment.",
+        "ur": "ریفنڈ کے لیے واٹس ایپ پر اکیڈمی سے طالب علم کا نام اور ادائیگی کا مہینہ بتا کر رابطہ کریں۔",
+        "ar": "لطلب الاسترداد تواصل مع الأكاديمية عبر واتساب مع ذكر اسم الطالب وشهر الدفع."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "child-safety-policy",
+   "title": {
+    "en": "Child Protection Policy",
+    "ur": "بچوں کے تحفظ کی پالیسی",
+    "ar": "سياسة حماية الأطفال"
+   },
+   "intro": {
+    "en": "How the academy works to keep children safe in online lessons.",
+    "ur": "آن لائن کلاسز میں بچوں کو محفوظ رکھنے کے لیے اکیڈمی کے اقدامات۔",
+    "ar": "كيف تعمل الأكاديمية على حماية الأطفال في الدروس عبر الإنترنت."
+   },
+   "reviewed": false,
+   "sections": [
+    {
+     "h": {
+      "en": "Our commitment",
+      "ur": "ہمارا عزم",
+      "ar": "التزامنا"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "The safety and dignity of every child comes first. Everyone who teaches or works with children at the academy is expected to behave respectfully and professionally at all times.",
+        "ur": "ہر بچے کی حفاظت اور عزتِ نفس سب سے مقدم ہے۔ اکیڈمی میں بچوں کو پڑھانے یا ان کے ساتھ کام کرنے والے ہر شخص سے ہر وقت باادب اور پیشہ ورانہ رویے کی توقع کی جاتی ہے۔",
+        "ar": "سلامة كل طفل وكرامته أولًا. ويُنتظر من كل من يُعلّم الأطفال أو يعمل معهم في الأكاديمية أن يتصرّف باحترام ومهنية في كل وقت."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Parent and guardian involvement",
+      "ur": "والدین اور سرپرست کی شمولیت",
+      "ar": "مشاركة الوالدين والأولياء"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "A parent or guardian provides their details and consent when a child is admitted. Parents can see their own child’s information through the parent dashboard and are encouraged to be nearby during lessons, especially for younger children.",
+        "ur": "بچے کے داخلے کے وقت والد/والدہ یا سرپرست اپنی معلومات اور رضامندی دیتے ہیں۔ والدین پیرنٹ ڈیش بورڈ پر اپنے بچے کی معلومات دیکھ سکتے ہیں اور خاص طور پر چھوٹے بچوں کی کلاس کے دوران قریب رہنے کی حوصلہ افزائی کی جاتی ہے۔",
+        "ar": "يقدّم الوالد أو الولي بياناته وموافقته عند قبول الطفل. ويستطيع الوالدان الاطلاع على معلومات طفلهما من لوحة ولي الأمر، ويُشجَّعان على التواجد بالقرب أثناء الدروس خاصة مع الأصغر سنًّا."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Rules for lessons",
+      "ur": "کلاسز کے اصول",
+      "ar": "قواعد الدروس"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "Lessons take place in the academy’s approved online setting. Teachers must keep to the lesson topic and must not ask a child for personal information, photos or private contact details.",
+        "ur": "کلاسز اکیڈمی کے منظور شدہ آن لائن نظام میں ہوتی ہیں۔ اساتذہ سبق کے موضوع تک محدود رہیں اور بچے سے ذاتی معلومات، تصاویر یا نجی رابطے کی تفصیل نہ مانگیں۔",
+        "ar": "تُعقد الدروس في البيئة الإلكترونية المعتمدة لدى الأكاديمية. على المعلّمين الالتزام بموضوع الدرس وعدم طلب معلومات شخصية أو صور أو وسائل اتصال خاصة من الطفل."
+       }
+      },
+      {
+       "p": {
+        "en": "Teachers must not arrange private meetings with students or contact them outside the academy’s arrangements.",
+        "ur": "اساتذہ طلبہ سے نجی ملاقاتیں طے نہ کریں اور اکیڈمی کے انتظامات سے باہر ان سے رابطہ نہ کریں۔",
+        "ar": "لا يجوز للمعلّمين ترتيب لقاءات خاصة مع الطلاب أو التواصل معهم خارج ترتيبات الأكاديمية."
+       }
+      },
+      {
+       "p": {
+        "en": "Lessons are not recorded or shared outside the academy unless the parent or guardian has been told and has agreed.",
+        "ur": "کلاسز کی ریکارڈنگ یا اکیڈمی سے باہر شیئرنگ صرف اسی صورت میں ہو سکتی ہے جب والدین یا سرپرست کو بتا دیا جائے اور وہ رضامند ہوں۔",
+        "ar": "لا تُسجَّل الدروس ولا تُشارَك خارج الأكاديمية إلا بعد إعلام ولي الأمر وموافقته."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Raising a concern",
+      "ur": "تشویش کی اطلاع",
+      "ar": "الإبلاغ عن مصدر قلق"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "Any student, parent or guardian who is worried about a child’s safety or about a teacher’s behaviour should tell the academy straight away on WhatsApp. Concerns are taken seriously, looked into promptly and handled with discretion.",
+        "ur": "کسی بھی طالب علم، والد/والدہ یا سرپرست کو بچے کی حفاظت یا استاد کے رویے کے بارے میں فکر ہو تو فوراً واٹس ایپ پر اکیڈمی کو بتائیں۔ شکایات کو سنجیدگی سے لیا جاتا ہے، جلد جانچا جاتا ہے اور رازداری سے نمٹایا جاتا ہے۔",
+        "ar": "على أي طالب أو والد أو ولي أمر يساوره قلق بشأن سلامة طفل أو سلوك معلّم أن يُبلغ الأكاديمية فورًا عبر واتساب. تؤخذ المخاوف على محمل الجد وتُفحص سريعًا وتُعالَج بسرّية."
+       }
+      },
+      {
+       "p": {
+        "en": "Where a child may be in danger, families are encouraged to also contact the local authorities or emergency services in their own country.",
+        "ur": "جہاں بچے کو خطرہ ہو، خاندانوں کو اپنے ملک کے مقامی حکام یا ہنگامی خدمات سے بھی رابطہ کرنے کی ترغیب دی جاتی ہے۔",
+        "ar": "وحيث يكون الطفل في خطر، يُشجَّع الأهل أيضًا على الاتصال بالجهات المحلية أو خدمات الطوارئ في بلدهم."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "online-class-rules",
+   "title": {
+    "en": "Online Class Policy",
+    "ur": "آن لائن کلاس پالیسی",
+    "ar": "سياسة الدروس عبر الإنترنت"
+   },
+   "intro": {
+    "en": "What is needed for online lessons and how a lesson is expected to run.",
+    "ur": "آن لائن کلاس کے لیے کیا درکار ہے اور کلاس کیسے چلنی چاہیے۔",
+    "ar": "ما يلزم للدروس عبر الإنترنت وكيف يُتوقع أن تسير الحصة."
+   },
+   "reviewed": false,
+   "sections": [
+    {
+     "h": {
+      "en": "Before the lesson",
+      "ur": "کلاس سے پہلے",
+      "ar": "قبل الحصة"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "Please have a working internet connection, a device with a microphone and a speaker, and a copy of the Quran or the lesson book where needed. A camera is helpful but the academy will tell you if it is required.",
+        "ur": "براہِ کرم چلتا ہوا انٹرنیٹ، مائیکروفون اور اسپیکر والا آلہ، اور ضرورت کے مطابق قرآن یا سبق کی کتاب تیار رکھیں۔ کیمرہ مفید ہے، اور اگر ضروری ہو تو اکیڈمی بتا دے گی۔",
+        "ar": "يُرجى توفير اتصال إنترنت يعمل وجهاز به ميكروفون ومكبّر صوت ونسخة من المصحف أو كتاب الدرس عند الحاجة. الكاميرا مفيدة وستُعلمك الأكاديمية إن كانت مطلوبة."
+       }
+      },
+      {
+       "p": {
+        "en": "Choose a quiet place and join a few minutes early. Lesson times are shown in your own time zone on your dashboard.",
+        "ur": "پرسکون جگہ منتخب کریں اور چند منٹ پہلے شامل ہو جائیں۔ کلاس کے اوقات آپ کے اپنے ٹائم زون میں ڈیش بورڈ پر دکھائے جاتے ہیں۔",
+        "ar": "اختر مكانًا هادئًا وانضم قبل الموعد بدقائق. تظهر مواعيد الدروس بتوقيتك المحلي في لوحتك."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "During the lesson",
+      "ur": "کلاس کے دوران",
+      "ar": "أثناء الحصة"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "Please listen respectfully, follow the teacher’s guidance and keep the focus on the lesson. Phones and other distractions should be put away.",
+        "ur": "براہِ کرم ادب سے سنیں، استاد کی رہنمائی پر عمل کریں اور توجہ سبق پر رکھیں۔ موبائل اور دیگر توجہ ہٹانے والی چیزیں دور رکھیں۔",
+        "ar": "يُرجى الإصغاء باحترام واتباع توجيهات المعلّم وإبقاء الانتباه على الدرس، وإبعاد الهواتف وما يُشتّت."
+       }
+      },
+      {
+       "p": {
+        "en": "Lessons follow the course the student is enrolled in. Tajweed is taught as part of the course and no extra subjects are added to a lesson without the academy’s agreement.",
+        "ur": "کلاس اسی کورس کے مطابق ہوتی ہے جس میں طالب علم داخل ہے۔ تجوید کورس کے ساتھ پڑھائی جاتی ہے اور اکیڈمی کی رضامندی کے بغیر کلاس میں اضافی مضامین شامل نہیں کیے جاتے۔",
+        "ar": "تسير الحصة وفق الدورة المسجّل فيها الطالب. يُدرَّس التجويد ضمن الدورة، ولا تُضاف مواد أخرى إلا بموافقة الأكاديمية."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Technical problems",
+      "ur": "تکنیکی مسائل",
+      "ar": "المشكلات التقنية"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "If a connection fails, the teacher and student will try to reconnect. If a lesson cannot continue, the academy will arrange another time.",
+        "ur": "کنکشن ٹوٹنے کی صورت میں استاد اور طالب علم دوبارہ جڑنے کی کوشش کریں گے۔ اگر کلاس جاری نہ رہ سکے تو اکیڈمی دوسرا وقت طے کرے گی۔",
+        "ar": "إذا انقطع الاتصال يحاول المعلّم والطالب إعادة الاتصال. وإن تعذّر إكمال الحصة رتّبت الأكاديمية موعدًا آخر."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Privacy during lessons",
+      "ur": "کلاس میں رازداری",
+      "ar": "الخصوصية أثناء الحصة"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "Students and parents must not record, photograph or share lessons or other people’s details without the academy’s permission.",
+        "ur": "طلبہ اور والدین اکیڈمی کی اجازت کے بغیر کلاسز یا دوسرے لوگوں کی تفصیلات کی ریکارڈنگ، تصویر یا شیئرنگ نہ کریں۔",
+        "ar": "لا يجوز للطلاب وأولياء الأمور تسجيل الدروس أو تصويرها أو مشاركتها أو مشاركة بيانات الآخرين دون إذن الأكاديمية."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "attendance-policy",
+   "title": {
+    "en": "Attendance Policy",
+    "ur": "حاضری پالیسی",
+    "ar": "سياسة الحضور"
+   },
+   "intro": {
+    "en": "How attendance is recorded and what happens when a class is missed.",
+    "ur": "حاضری کیسے درج ہوتی ہے اور کلاس چھوٹ جائے تو کیا ہوتا ہے۔",
+    "ar": "كيف يُسجَّل الحضور وماذا يحدث عند فوات حصة."
+   },
+   "reviewed": false,
+   "sections": [
+    {
+     "h": {
+      "en": "How attendance is recorded",
+      "ur": "حاضری کیسے درج ہوتی ہے",
+      "ar": "كيف يُسجَّل الحضور"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "Attendance is recorded manually by the academy administration for each class. A class is marked Present, Absent, Late or Excused.",
+        "ur": "حاضری ہر کلاس کے لیے اکیڈمی کی انتظامیہ دستی طور پر درج کرتی ہے۔ کلاس کو حاضر، غیر حاضر، تاخیر یا معذرت کے ساتھ غیر حاضر کے طور پر نشان زد کیا جاتا ہے۔",
+        "ar": "يسجّل إدارة الأكاديمية الحضور يدويًا لكل حصة. وتُوسم الحصة: حاضر أو غائب أو متأخر أو غياب بعذر."
+       }
+      },
+      {
+       "p": {
+        "en": "Students and parents can see attendance on their dashboard. Parents see only their own children.",
+        "ur": "طلبہ اور والدین اپنے ڈیش بورڈ پر حاضری دیکھ سکتے ہیں۔ والدین صرف اپنے بچوں کی حاضری دیکھتے ہیں۔",
+        "ar": "يستطيع الطلاب وأولياء الأمور رؤية الحضور في لوحاتهم. ويرى ولي الأمر أبناءه فقط."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Being late or absent",
+      "ur": "تاخیر یا غیر حاضری",
+      "ar": "التأخر أو الغياب"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "Please tell the academy before the class if you will be late or absent. A class that starts late will normally still end at the planned time.",
+        "ur": "اگر آپ دیر سے آئیں گے یا غیر حاضر ہوں گے تو کلاس سے پہلے اکیڈمی کو بتائیں۔ دیر سے شروع ہونے والی کلاس عموماً مقررہ وقت پر ہی ختم ہوتی ہے۔",
+        "ar": "يُرجى إبلاغ الأكاديمية قبل الحصة إذا كنت ستتأخر أو تغيب. والحصة التي تبدأ متأخرة تنتهي عادةً في وقتها المقرّر."
+       }
+      },
+      {
+       "p": {
+        "en": "Whether a missed class can be made up depends on the circumstances and the teacher’s availability and is decided by the academy.",
+        "ur": "چھوٹی ہوئی کلاس کی تلافی ہو سکے یا نہیں، اس کا انحصار حالات اور استاد کی دستیابی پر ہے اور اس کا فیصلہ اکیڈمی کرتی ہے۔",
+        "ar": "يتوقف تعويض الحصة الفائتة على الظروف وتوفّر المعلّم، وتقرّر ذلك الأكاديمية."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Repeated absence",
+      "ur": "بار بار غیر حاضری",
+      "ar": "الغياب المتكرر"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "If a student is often absent, the academy may contact the family to understand the reason and to agree on a schedule that works. Progress reports reflect attendance.",
+        "ur": "اگر طالب علم اکثر غیر حاضر رہے تو اکیڈمی خاندان سے وجہ جاننے اور موزوں شیڈول طے کرنے کے لیے رابطہ کر سکتی ہے۔ پیش رفت رپورٹس میں حاضری کا ذکر ہوتا ہے۔",
+        "ar": "إذا تكرّر غياب الطالب فقد تتواصل الأكاديمية مع الأسرة لمعرفة السبب والاتفاق على جدول مناسب. وتعكس تقارير التقدّم الحضور."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "payment-policy",
+   "title": {
+    "en": "Payment Policy",
+    "ur": "ادائیگی کی پالیسی",
+    "ar": "سياسة الدفع"
+   },
+   "intro": {
+    "en": "How monthly fees are paid and recorded.",
+    "ur": "ماہانہ فیس کیسے ادا اور درج کی جاتی ہے۔",
+    "ar": "كيف تُدفع الرسوم الشهرية وتُسجَّل."
+   },
+   "reviewed": false,
+   "sections": [
+    {
+     "h": {
+      "en": "Monthly fees",
+      "ur": "ماہانہ فیس",
+      "ar": "الرسوم الشهرية"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "Fees are charged monthly. The fee for a student depends on the course and lesson arrangement agreed with the academy at enrolment.",
+        "ur": "فیس ماہانہ ہوتی ہے۔ طالب علم کی فیس اس کورس اور کلاس کی ترتیب پر منحصر ہے جو داخلے کے وقت اکیڈمی کے ساتھ طے ہو۔",
+        "ar": "تُحصَّل الرسوم شهريًا، وتعتمد رسوم كل طالب على الدورة وترتيب الدروس المتفق عليه مع الأكاديمية عند التسجيل."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Bank transfer only",
+      "ur": "صرف بینک ٹرانسفر",
+      "ar": "التحويل المصرفي فقط"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "Payment is accepted by bank transfer only. Online card payment and payment gateways are not offered on this website.",
+        "ur": "ادائیگی صرف بینک ٹرانسفر سے قبول کی جاتی ہے۔ اس ویب سائٹ پر آن لائن کارڈ ادائیگی یا پیمنٹ گیٹ وے موجود نہیں۔",
+        "ar": "يُقبل الدفع بالتحويل المصرفي فقط. ولا يوفّر هذا الموقع الدفع بالبطاقة أو بوابات الدفع."
+       }
+      },
+      {
+       "p": {
+        "en": "The academy’s bank details are not shown on this website. They are given privately to the family after enrolment is confirmed. Please do not send money to any account that was not given to you directly by the academy.",
+        "ur": "اکیڈمی کی بینک تفصیلات اس ویب سائٹ پر ظاہر نہیں کی جاتیں۔ داخلے کی تصدیق کے بعد یہ خاندان کو نجی طور پر دی جاتی ہیں۔ براہِ کرم ایسے کسی اکاؤنٹ میں رقم نہ بھیجیں جو اکیڈمی نے آپ کو براہِ راست نہ دیا ہو۔",
+        "ar": "لا تُعرض البيانات المصرفية للأكاديمية في هذا الموقع، وإنما تُعطى للأسرة بصورة خاصة بعد تأكيد التسجيل. يُرجى عدم تحويل أموال إلى أي حساب لم تُعطه لك الأكاديمية مباشرة."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Recording payments",
+      "ur": "ادائیگیوں کا اندراج",
+      "ar": "تسجيل المدفوعات"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "After you transfer a fee, the academy administration records the payment manually. Each monthly fee is shown as Paid, Pending or Overdue, and a payment history is available on the student and parent dashboards.",
+        "ur": "فیس منتقل کرنے کے بعد اکیڈمی کی انتظامیہ ادائیگی دستی طور پر درج کرتی ہے۔ ہر ماہانہ فیس ادا شدہ، زیرِ التواء یا واجب الادا دکھائی جاتی ہے، اور طالب علم اور والدین کے ڈیش بورڈ پر ادائیگیوں کی تاریخ موجود ہے۔",
+        "ar": "بعد تحويل الرسوم تسجّل إدارة الأكاديمية الدفعة يدويًا. وتظهر كل رسوم شهرية: مدفوعة أو معلّقة أو متأخرة، ويتوفر سجل المدفوعات في لوحتي الطالب وولي الأمر."
+       }
+      },
+      {
+       "p": {
+        "en": "A payment confirmation is sent by email once the payment has been recorded. Fee reminders are also sent by email.",
+        "ur": "ادائیگی درج ہونے کے بعد ای میل سے تصدیق بھیجی جاتی ہے۔ فیس کی یاد دہانیاں بھی ای میل سے بھیجی جاتی ہیں۔",
+        "ar": "يُرسل تأكيد الدفع بالبريد الإلكتروني بعد تسجيل الدفعة، وتُرسل تذكيرات الرسوم بالبريد أيضًا."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Late payment and refunds",
+      "ur": "تاخیر سے ادائیگی اور ریفنڈ",
+      "ar": "التأخر في الدفع والاسترداد"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "If a fee is overdue, the academy will remind you and may ask to speak about it before continuing lessons. Please contact the academy if you have difficulty paying on time.",
+        "ur": "اگر فیس واجب الادا ہو جائے تو اکیڈمی یاد دہانی کرائے گی اور کلاسز جاری رکھنے سے پہلے بات کرنے کو کہہ سکتی ہے۔ وقت پر ادائیگی میں دشواری ہو تو براہِ کرم اکیڈمی سے رابطہ کریں۔",
+        "ar": "إذا تأخّرت الرسوم فستذكّرك الأكاديمية وقد تطلب الحديث معك قبل متابعة الدروس. يُرجى التواصل معنا إذا واجهتك صعوبة في الدفع في موعده."
+       }
+      },
+      {
+       "p": {
+        "en": "Refunds are described in the Refund and Cancellation Policy.",
+        "ur": "ریفنڈ کی تفصیل ریفنڈ اور منسوخی کی پالیسی میں ہے۔",
+        "ar": "يرد الاسترداد في سياسة الاسترداد والإلغاء."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "student-guidelines",
+   "title": {
+    "en": "Student Code of Conduct",
+    "ur": "طلبہ کا ضابطۂ اخلاق",
+    "ar": "مدوّنة سلوك الطالب"
+   },
+   "intro": {
+    "en": "The behaviour expected from students in lessons and on the website.",
+    "ur": "کلاس اور ویب سائٹ پر طلبہ سے متوقع رویہ۔",
+    "ar": "السلوك المتوقع من الطلاب في الدروس وعلى الموقع."
+   },
+   "reviewed": false,
+   "sections": [
+    {
+     "h": {
+      "en": "Respect and manners",
+      "ur": "ادب اور اخلاق",
+      "ar": "الاحترام والأدب"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "Students greet the teacher with respect, speak politely and treat classmates kindly. Shouting, mocking, insults and any form of bullying are not allowed.",
+        "ur": "طلبہ استاد کو احترام سے سلام کریں، شائستگی سے بات کریں اور ساتھیوں سے نرمی سے پیش آئیں۔ چیخنا، مذاق اڑانا، گالی گلوچ اور ہر قسم کی دھونس کی اجازت نہیں۔",
+        "ar": "يُحيّي الطلاب المعلّم باحترام ويتحدثون بأدب ويعاملون زملاءهم بلطف. لا يُسمح بالصراخ ولا السخرية ولا الإهانة ولا أي شكل من التنمّر."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Learning habits",
+      "ur": "سیکھنے کی عادات",
+      "ar": "عادات التعلّم"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "Students come on time, bring what they need, listen carefully and complete the practice set by the teacher. They should tell the teacher when they do not understand.",
+        "ur": "طلبہ وقت پر آئیں، ضروری چیزیں ساتھ رکھیں، توجہ سے سنیں اور استاد کا دیا ہوا مشق مکمل کریں۔ سمجھ نہ آئے تو استاد کو بتائیں۔",
+        "ar": "يحضر الطلاب في الوقت ومعهم ما يلزمهم، ويُصغون جيدًا، ويُنجزون التدريب الذي يحدده المعلّم، ويُخبرون المعلّم إذا لم يفهموا."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Accounts and the website",
+      "ur": "اکاؤنٹ اور ویب سائٹ",
+      "ar": "الحساب والموقع"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "Students keep their login private, do not use anyone else’s account and do not try to reach information that is not theirs.",
+        "ur": "طلبہ اپنی لاگ اِن معلومات خفیہ رکھیں، کسی اور کا اکاؤنٹ استعمال نہ کریں اور ایسی معلومات تک پہنچنے کی کوشش نہ کریں جو ان کی نہیں۔",
+        "ar": "يحافظ الطلاب على سرّية بيانات دخولهم، ولا يستخدمون حساب غيرهم، ولا يحاولون الوصول إلى معلومات ليست لهم."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "If rules are broken",
+      "ur": "قواعد کی خلاف ورزی",
+      "ar": "عند مخالفة القواعد"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "The teacher or the academy will first remind the student and, where needed, speak with the parent or guardian. Serious or repeated problems may lead to lessons being paused or ended.",
+        "ur": "استاد یا اکیڈمی پہلے طالب علم کو یاد دہانی کرائیں گے اور ضرورت ہو تو والدین یا سرپرست سے بات کریں گے۔ سنگین یا بار بار کی خلاف ورزی پر کلاسز روکی یا ختم کی جا سکتی ہیں۔",
+        "ar": "يُذكّر المعلّم أو الأكاديمية الطالب أولًا، وعند الحاجة يتحدثان مع ولي الأمر. وقد تؤدي المشكلات الجسيمة أو المتكررة إلى إيقاف الدروس أو إنهائها."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "parent-guardian-responsibilities",
+   "title": {
+    "en": "Parent and Guardian Responsibilities",
+    "ur": "والدین اور سرپرست کی ذمہ داریاں",
+    "ar": "مسؤوليات الوالدين والأولياء"
+   },
+   "intro": {
+    "en": "What the academy asks of parents and guardians of enrolled children.",
+    "ur": "داخل بچوں کے والدین اور سرپرستوں سے اکیڈمی کیا توقع رکھتی ہے۔",
+    "ar": "ما تطلبه الأكاديمية من والدي الأطفال المسجّلين وأوليائهم."
+   },
+   "reviewed": false,
+   "sections": [
+    {
+     "h": {
+      "en": "Consent and information",
+      "ur": "رضامندی اور معلومات",
+      "ar": "الموافقة والمعلومات"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "A parent or guardian gives accurate details and consent when applying for a child and tells the academy if anything changes, such as contact details or the best lesson times.",
+        "ur": "والد/والدہ یا سرپرست بچے کے داخلے کی درخواست میں درست معلومات اور رضامندی دیتے ہیں اور کوئی تبدیلی، جیسے رابطہ تفصیل یا مناسب اوقات، ہو تو اکیڈمی کو بتاتے ہیں۔",
+        "ar": "يقدّم الوالد أو الولي بيانات صحيحة وموافقته عند التقديم لطفل، ويُبلغ الأكاديمية بأي تغيير مثل بيانات التواصل أو المواعيد المناسبة."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Supporting lessons",
+      "ur": "کلاسز میں معاونت",
+      "ar": "دعم الدروس"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "Please make sure the child is ready on time in a quiet place with a working device, and support practice at home. For younger children, an adult nearby during lessons is encouraged.",
+        "ur": "براہِ کرم بچہ وقت پر پرسکون جگہ میں چلتے ہوئے آلے کے ساتھ تیار ہو، اور گھر پر مشق میں مدد کریں۔ چھوٹے بچوں کی کلاس میں کسی بڑے کا قریب موجود ہونا بہتر ہے۔",
+        "ar": "يُرجى تهيئة الطفل في الوقت في مكان هادئ بجهاز يعمل، ودعم التدريب في المنزل. ويُشجَّع وجود شخص بالغ قريب أثناء دروس الأصغر سنًّا."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Fees and communication",
+      "ur": "فیس اور رابطہ",
+      "ar": "الرسوم والتواصل"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "Parents are responsible for paying the monthly fee by bank transfer as described in the Payment Policy and for reading the emails the academy sends about classes, fees and reports.",
+        "ur": "والدین ادائیگی کی پالیسی کے مطابق ماہانہ فیس بینک ٹرانسفر سے ادا کرنے اور کلاسز، فیس اور رپورٹس کے بارے میں اکیڈمی کی ای میلز پڑھنے کے ذمہ دار ہیں۔",
+        "ar": "يتحمّل الوالدان مسؤولية دفع الرسوم الشهرية بالتحويل المصرفي كما في سياسة الدفع، وقراءة رسائل البريد التي ترسلها الأكاديمية عن الحصص والرسوم والتقارير."
+       }
+      },
+      {
+       "p": {
+        "en": "Parents can see only their own children on the parent dashboard. Please keep the parent login private.",
+        "ur": "والدین پیرنٹ ڈیش بورڈ پر صرف اپنے بچے دیکھ سکتے ہیں۔ براہِ کرم پیرنٹ لاگ اِن خفیہ رکھیں۔",
+        "ar": "يرى الوالدان في لوحة ولي الأمر أبناءهما فقط. يُرجى إبقاء بيانات دخول ولي الأمر سرّية."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Respect and concerns",
+      "ur": "احترام اور شکایات",
+      "ar": "الاحترام والملاحظات"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "Parents are asked to treat teachers and staff respectfully and to raise any concern with the academy directly so that it can be looked into.",
+        "ur": "والدین سے توقع ہے کہ وہ اساتذہ اور عملے کا احترام کریں اور کوئی شکایت براہِ راست اکیڈمی کو بتائیں تاکہ اس کی جانچ ہو سکے۔",
+        "ar": "يُرجى من الوالدين احترام المعلّمين والعاملين وعرض أي ملاحظة على الأكاديمية مباشرة لتُدرس."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "website-disclaimer",
+   "title": {
+    "en": "Website Disclaimer",
+    "ur": "ویب سائٹ دستبرداری",
+    "ar": "إخلاء المسؤولية للموقع"
+   },
+   "intro": {
+    "en": "The limits of the information on this website.",
+    "ur": "اس ویب سائٹ کی معلومات کی حدود۔",
+    "ar": "حدود المعلومات الواردة في هذا الموقع."
+   },
+   "reviewed": false,
+   "sections": [
+    {
+     "h": {
+      "en": "General information",
+      "ur": "عمومی معلومات",
+      "ar": "معلومات عامة"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "The content on this website is for general educational information about Quranic Core and its lessons. We try to keep it accurate and up to date, but it may change and we do not promise that it is complete at all times.",
+        "ur": "اس ویب سائٹ کا مواد قرآنک کور اور اس کی کلاسز کے بارے میں عمومی تعلیمی معلومات کے لیے ہے۔ ہم اسے درست اور تازہ رکھنے کی کوشش کرتے ہیں، مگر یہ بدل سکتا ہے اور ہم ہر وقت اس کے مکمل ہونے کی ضمانت نہیں دیتے۔",
+        "ar": "محتوى هذا الموقع معلومات تعليمية عامة عن كورانيك كور ودروسها. نحرص على دقته وحداثته، لكنه قد يتغيّر ولا نضمن اكتماله في كل وقت."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Religious learning",
+      "ur": "دینی تعلیم",
+      "ar": "التعلّم الديني"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "The articles and learning pages are study aids. They do not replace a qualified teacher, and they are not a fatwa or a religious ruling. For religious questions, please ask a qualified scholar.",
+        "ur": "مضامین اور تعلیمی صفحات سیکھنے میں مدد کے لیے ہیں۔ یہ کسی مستند استاد کا متبادل نہیں اور نہ فتویٰ یا شرعی حکم ہیں۔ دینی سوالات کے لیے براہِ کرم کسی مستند عالم سے رجوع کریں۔",
+        "ar": "المقالات وصفحات التعلّم وسائل مساعدة على الدراسة، ولا تغني عن معلّم مؤهّل، وليست فتوى ولا حكمًا شرعيًا. وللمسائل الدينية يُرجى سؤال عالم مؤهّل."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Learning outcomes",
+      "ur": "تعلیمی نتائج",
+      "ar": "نتائج التعلّم"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "Progress depends on the student’s effort, practice and circumstances. The academy cannot guarantee particular results or speed of progress. The level test gives a recommended level that a teacher reviews and confirms; it is not a formal qualification.",
+        "ur": "پیش رفت طالب علم کی محنت، مشق اور حالات پر منحصر ہے۔ اکیڈمی کسی خاص نتیجے یا رفتار کی ضمانت نہیں دے سکتی۔ لیول ٹیسٹ تجویز کردہ سطح بتاتا ہے جس کا استاد جائزہ لے کر تصدیق کرتا ہے؛ یہ کوئی باضابطہ سند نہیں۔",
+        "ar": "يعتمد التقدّم على جهد الطالب وتدريبه وظروفه، ولا تضمن الأكاديمية نتائج معيّنة أو سرعة محددة. ويعطي اختبار المستوى مستوى مقترحًا يراجعه المعلّم ويؤكده، وليس مؤهّلًا رسميًا."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "External links and liability",
+      "ur": "بیرونی روابط اور ذمہ داری",
+      "ar": "الروابط الخارجية والمسؤولية"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "Links to services such as WhatsApp, Facebook, Instagram or Calendly lead to sites run by others, and the academy is not responsible for their content. To the extent the law allows, the academy is not liable for loss arising from using this website.",
+        "ur": "واٹس ایپ، فیس بک، انسٹاگرام یا کیلنڈلی جیسی سروسز کے روابط دوسروں کی سائٹس پر لے جاتے ہیں، جن کے مواد کی ذمہ داری اکیڈمی پر نہیں۔ قانون جہاں تک اجازت دے، اس ویب سائٹ کے استعمال سے ہونے والے نقصان کی ذمہ دار اکیڈمی نہیں۔",
+        "ar": "الروابط إلى خدمات مثل واتساب وفيسبوك وإنستغرام وكالندلي تقود إلى مواقع يديرها غيرنا، ولا تتحمل الأكاديمية مسؤولية محتواها. وبالقدر الذي يسمح به القانون لا تتحمل الأكاديمية مسؤولية الخسائر الناتجة عن استخدام هذا الموقع."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cookie-policy",
+   "title": {
+    "en": "Cookie Policy",
+    "ur": "کوکی پالیسی",
+    "ar": "سياسة ملفات تعريف الارتباط"
+   },
+   "intro": {
+    "en": "What this website stores in your browser and why.",
+    "ur": "یہ ویب سائٹ آپ کے براؤزر میں کیا محفوظ کرتی ہے اور کیوں۔",
+    "ar": "ما يخزّنه هذا الموقع في متصفحك ولماذا."
+   },
+   "reviewed": false,
+   "sections": [
+    {
+     "h": {
+      "en": "What we store",
+      "ur": "ہم کیا محفوظ کرتے ہیں",
+      "ar": "ما نخزّنه"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "When you log in, the website sets a session cookie so that you stay signed in. It is needed for the student, parent and admin areas to work and is removed when you log out or when it expires.",
+        "ur": "لاگ اِن کرنے پر ویب سائٹ ایک سیشن کوکی سیٹ کرتی ہے تاکہ آپ سائن اِن رہیں۔ طالب علم، والدین اور ایڈمن حصوں کے کام کے لیے یہ ضروری ہے اور لاگ آؤٹ یا میعاد ختم ہونے پر ہٹ جاتی ہے۔",
+        "ar": "عند تسجيل الدخول يضع الموقع ملف جلسة ليبقى حسابك مفتوحًا. وهو ضروري لعمل مناطق الطالب وولي الأمر والمدير، ويُزال عند تسجيل الخروج أو انتهاء مدته."
+       }
+      },
+      {
+       "p": {
+        "en": "The website may also keep your choices, such as language and light or dark theme, in your browser so that they are remembered on your next visit.",
+        "ur": "ویب سائٹ آپ کے انتخاب، جیسے زبان اور لائٹ یا ڈارک تھیم، آپ کے براؤزر میں بھی رکھ سکتی ہے تاکہ اگلی بار یاد رہیں۔",
+        "ar": "قد يحتفظ الموقع أيضًا باختياراتك مثل اللغة والمظهر الفاتح أو الداكن في متصفحك لتُتذكَّر في زيارتك التالية."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "What we do not use",
+      "ur": "ہم کیا استعمال نہیں کرتے",
+      "ar": "ما لا نستخدمه"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "This website does not use advertising cookies and does not use analytics or tracking services.",
+        "ur": "یہ ویب سائٹ اشتہاری کوکیز استعمال نہیں کرتی اور نہ ہی اینالیٹکس یا ٹریکنگ سروسز۔",
+        "ar": "لا يستخدم هذا الموقع ملفات إعلانية ولا خدمات تحليل أو تتبّع."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Third-party services",
+      "ur": "تیسرے فریق کی سروسز",
+      "ar": "خدمات الأطراف الثالثة"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "If you open a link to WhatsApp, Facebook, Instagram or Calendly, those services may use their own cookies under their own policies.",
+        "ur": "واٹس ایپ، فیس بک، انسٹاگرام یا کیلنڈلی کے لنک کھولنے پر وہ سروسز اپنی پالیسیوں کے تحت اپنی کوکیز استعمال کر سکتی ہیں۔",
+        "ar": "عند فتح رابط إلى واتساب أو فيسبوك أو إنستغرام أو كالندلي قد تستخدم تلك الخدمات ملفاتها الخاصة وفق سياساتها."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Your choices",
+      "ur": "آپ کے اختیارات",
+      "ar": "خياراتك"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "You can delete or block cookies and stored site data in your browser settings. If you block the session cookie you will not be able to log in.",
+        "ur": "آپ براؤزر کی سیٹنگز میں کوکیز اور محفوظ ڈیٹا حذف یا بلاک کر سکتے ہیں۔ سیشن کوکی بلاک کرنے سے آپ لاگ اِن نہیں کر سکیں گے۔",
+        "ar": "يمكنك حذف ملفات الارتباط والبيانات المخزّنة أو حظرها من إعدادات المتصفح. وإذا حظرت ملف الجلسة فلن تتمكن من تسجيل الدخول."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "copyright-policy",
+   "title": {
+    "en": "Intellectual Property and Copyright Policy",
+    "ur": "املاکِ دانش اور کاپی رائٹ پالیسی",
+    "ar": "سياسة الملكية الفكرية وحقوق النشر"
+   },
+   "intro": {
+    "en": "How the website’s content may and may not be used.",
+    "ur": "ویب سائٹ کے مواد کو کیسے استعمال کیا جا سکتا ہے اور کیسے نہیں۔",
+    "ar": "كيف يجوز استخدام محتوى الموقع وكيف لا يجوز."
+   },
+   "reviewed": false,
+   "sections": [
+    {
+     "h": {
+      "en": "Our content",
+      "ur": "ہمارا مواد",
+      "ar": "محتوانا"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "The text, design, logo, lesson material, articles and images created for Quranic Core belong to the academy or are used with permission. They are provided for personal learning.",
+        "ur": "قرآنک کور کے لیے تیار کردہ تحریر، ڈیزائن، لوگو، تعلیمی مواد، مضامین اور تصاویر اکیڈمی کی ملکیت ہیں یا اجازت سے استعمال ہوتی ہیں۔ یہ ذاتی سیکھنے کے لیے فراہم کیے جاتے ہیں۔",
+        "ar": "النصوص والتصميم والشعار والمواد التعليمية والمقالات والصور المُعدّة لكورانيك كور مملوكة للأكاديمية أو مستخدمة بإذن، وهي مقدَّمة للتعلّم الشخصي."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "What you may not do",
+      "ur": "کیا اجازت نہیں",
+      "ar": "ما لا يجوز"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "Please do not copy, sell, republish or record the academy’s lessons, materials or website content, or use the name and logo, without written permission from the academy.",
+        "ur": "اکیڈمی کی تحریری اجازت کے بغیر اکیڈمی کی کلاسز، مواد یا ویب سائٹ کے مواد کی نقل، فروخت، دوبارہ اشاعت یا ریکارڈنگ نہ کریں اور نام و لوگو استعمال نہ کریں۔",
+        "ar": "يُرجى عدم نسخ دروس الأكاديمية أو موادها أو محتوى موقعها أو بيعها أو إعادة نشرها أو تسجيلها، ولا استخدام الاسم والشعار دون إذن كتابي من الأكاديمية."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "The Quran and shared texts",
+      "ur": "قرآن اور مشترکہ متون",
+      "ar": "القرآن والنصوص المشتركة"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "The words of the Quran and other classical Islamic texts are not owned by the academy. The academy’s own explanations, translations, layouts and teaching materials are covered by this policy.",
+        "ur": "قرآن کے الفاظ اور دیگر کلاسیکی اسلامی متون کی ملکیت اکیڈمی کے پاس نہیں۔ اکیڈمی کی اپنی وضاحتیں، تراجم، ترتیب اور تدریسی مواد اس پالیسی کے تحت ہیں۔",
+        "ar": "ألفاظ القرآن والنصوص الإسلامية الكلاسيكية ليست مملوكة للأكاديمية، أما شروحها وترجماتها وتنسيقاتها ومواد التدريس الخاصة بها فتشملها هذه السياسة."
+       }
+      }
+     ]
+    },
+    {
+     "h": {
+      "en": "Reporting a problem",
+      "ur": "مسئلے کی اطلاع",
+      "ar": "الإبلاغ عن مشكلة"
+     },
+     "blocks": [
+      {
+       "p": {
+        "en": "If you believe something on this website uses your work without permission, please tell the academy on WhatsApp with details, and it will be looked into.",
+        "ur": "اگر آپ سمجھتے ہیں کہ اس ویب سائٹ پر کوئی چیز آپ کے کام کو اجازت کے بغیر استعمال کرتی ہے تو واٹس ایپ پر تفصیل کے ساتھ اکیڈمی کو بتائیں، اس کی جانچ کی جائے گی۔",
+        "ar": "إذا رأيت أن شيئًا في هذا الموقع يستخدم عملك دون إذن فأبلغ الأكاديمية عبر واتساب مع التفاصيل وسيُنظر في الأمر."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "slug": "tajweed-basics-for-beginners",
+ "title": "Tajweed Basics for Beginners: Where to Start",
+ "description": "A beginner-friendly introduction to tajweed: what it means, the core topics students learn first, and a sensible order for studying them with a teacher.",
+ "category": "tajweed",
+ "date": "2026-12-03",
+ "updated": "2026-12-04",
+ "readMinutes": 7,
+ "featured": false,
+ "summary": "Tajweed means reciting the Quran with correct pronunciation and care. This guide lists the core topics beginners meet first and a sensible order for learning them.",
+ "sections": [
+  {
+   "h": "What does tajweed mean?",
+   "blocks": [
+    "The word tajweed comes from an Arabic root associated with doing something well or with excellence. In the context of the Quran it refers to the science of reciting each letter from its proper place and with its proper characteristics, and of applying the rules that govern how letters affect one another.",
+    "It is a practical skill more than a theory. Reading about a rule helps, but you learn it by hearing it, trying it and being corrected.",
+    {
+     "note": "Scholars have discussed the status of tajweed rules in detail, and different questions have different answers. This article gives educational guidance on how to study, not a religious ruling. If you have a question about rulings, please ask a qualified teacher or scholar."
+    }
+   ]
+  },
+  {
+   "h": "Before tajweed: reading accurately",
+   "blocks": [
+    "Tajweed builds on correct basic reading. If you still confuse letters or vowels, spend time with [Qaida](/courses/qaida/) or a [Nazra Quran](/courses/quran-nazra/) course first, or alongside. Trying to apply advanced rules on top of shaky reading usually frustrates beginners."
+   ]
+  },
+  {
+   "h": "The first topics most students learn",
+   "blocks": [
+    {
+     "h3": "1. Articulation points (makharij)",
+     "p": "Where each letter is produced in the throat, tongue, lips, oral cavity or nasal passage. See [Makharij al-Huruf explained](/blog/makharij-al-huruf-explained/)."
+    },
+    {
+     "h3": "2. Letter characteristics (sifat)",
+     "p": "Qualities such as heaviness or lightness of a letter, which change how it sounds even when it comes from the same place."
+    },
+    {
+     "h3": "3. Natural madd (lengthening)",
+     "p": "Long vowels from alif, waw and ya are held for a measured length, commonly taught as two counts. Teachers use a steady beat or finger-tap so that the length becomes consistent."
+    },
+    {
+     "h3": "4. Noon sakinah and tanween",
+     "p": "When a noon with sukoon, or tanween, meets certain letters, it is pronounced in one of four ways: clear (izhar), merged (idgham), converted (iqlab) or hidden (ikhfa). Students learn which letters trigger which rule by recitation practice, not only by memorizing lists."
+    },
+    {
+     "h3": "5. Meem sakinah",
+     "p": "A meem with sukoon has its own small set of rules when followed by particular letters."
+    },
+    {
+     "h3": "6. Ghunnah",
+     "p": "A nasal sound associated with noon and meem, especially when they carry a shaddah."
+    },
+    {
+     "h3": "7. Qalqalah",
+     "p": "A slight echo or bounce on five letters (qaaf, taa-heavy, baa, jeem, daal) when they carry sukoon. A common mnemonic for the group is qutb jad."
+    },
+    {
+     "h3": "8. Stopping and starting",
+     "p": "How to pause correctly and where it is suitable to resume. This is learned mostly by listening to a teacher and by practice with the text."
+    }
+   ]
+  },
+  {
+   "h": "A sensible study order",
+   "blocks": [
+    {
+     "ol": [
+      "Correct letter sounds and articulation.",
+      "Heavy and light letters.",
+      "Natural madd and the length of short and long vowels.",
+      "Noon sakinah and tanween.",
+      "Meem sakinah, ghunnah and qalqalah.",
+      "Other types of madd and stopping.",
+      "Gradual application on longer passages."
+     ]
+    },
+    "Move to the next rule only when you can recognise and apply the previous one on text you have never seen."
+   ]
+  },
+  {
+   "h": "How to practise a tajweed rule",
+   "blocks": [
+    {
+     "ul": [
+      "Learn the rule in one clear sentence, then say it back in your own words.",
+      "Find five or six examples of the rule on the same page.",
+      "Read them slowly, applying the rule and exaggerating it slightly.",
+      "Ask the teacher to listen and mark what is correct and what is not.",
+      "Read a longer passage and spot where the rule appears."
+     ]
+    },
+    "Colour-coded printed copies exist, and some students like them. They are an aid, not a replacement for a teacher's ear."
+   ]
+  },
+  {
+   "h": "Typical beginner pitfalls",
+   "blocks": [
+    "Over-stressing every rule can make recitation sound stiff. Under-applying them can leave errors that become habits. Aim for natural, calm recitation with correct application, which develops as your ear improves.",
+    "Also be careful with sources. Videos and apps vary in quality and differ in details, so confirm anything unclear with a teacher."
+   ]
+  },
+  {
+   "h": "Next step",
+   "blocks": [
+    "Your teacher will usually cover tajweed gradually within [Nazra Quran](/courses/quran-nazra/) lessons. The [free level test](/level-test/) includes a short tajweed basics section for a quick, approximate idea of your level, and you can [book a free 30-minute trial class](/free-trial/) to hear how a lesson works."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a beginner start tajweed straight away?",
+   "a": "Basic articulation points can be practised from the start. More advanced rules are easier once you can read accurately."
+  },
+  {
+   "q": "Can I learn tajweed from videos alone?",
+   "a": "Videos help you hear examples, but a teacher can correct your own recitation, which is where most progress happens."
+  },
+  {
+   "q": "How many tajweed rules are there?",
+   "a": "Books group and number the rules in different ways, so the total depends on the source. Your teacher will follow a clear order."
+  }
+ ],
+ "references": [],
+ "related": [
+  "makharij-al-huruf-explained",
+  "how-to-learn-quran-reading-from-the-beginning",
+  "noorani-qaida-for-beginners"
+ ],
+ "courses": [
+  "nazra",
+  "qaida"
+ ]
+}

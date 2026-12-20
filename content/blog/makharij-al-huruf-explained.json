@@ -1,0 +1,123 @@
+{
+ "slug": "makharij-al-huruf-explained",
+ "title": "Makharij al-Huruf Explained: Where Arabic Letters Come From",
+ "description": "A plain introduction to makharij al-huruf, the articulation points of Arabic letters: the mouth and throat cavity, throat, tongue, lips and nasal passage.",
+ "category": "tajweed",
+ "date": "2026-12-03",
+ "updated": "2026-12-04",
+ "readMinutes": 6,
+ "featured": false,
+ "summary": "Makharij are the places in the mouth and throat that letters come from. This overview covers the five broad areas and how to practise them with a teacher.",
+ "sections": [
+  {
+   "h": "What are makharij?",
+   "blocks": [
+    "Makhraj (plural makharij) means the point of exit of a sound. In Quran recitation, makharij al-huruf are the places where each Arabic letter is produced. Knowing the place helps you fix sounds that your first language does not have, and it is one of the first topics taught in tajweed.",
+    "The system is usually presented as five broad areas. Within each, scholars and textbooks sometimes divide the exact points differently: you will see different totals depending on the source. For a beginner, the five areas are the useful picture. A qualified teacher will give you the detailed version they follow."
+   ]
+  },
+  {
+   "h": "1. Al-Jawf: the open space of the mouth and throat",
+   "blocks": [
+    "This area is the empty space in the mouth and throat. The three long-vowel letters, **alif, waw and ya** (when they are the lengthening letters, with the right vowel before them), extend from it. There is no contact between tongue and a fixed point; the sound flows out while the mouth stays open for alif, rounds for waw and spreads slightly for ya. This is why madd is held with a steady breath."
+   ]
+  },
+  {
+   "h": "2. Al-Halq: the throat",
+   "blocks": [
+    "Six letters come from the throat, in three sub-areas going from deepest to nearest the mouth:",
+    {
+     "ul": [
+      "**Deepest (bottom of the throat):** hamza and the soft haa.",
+      "**Middle of the throat:** ain and the deep haa.",
+      "**Nearest the mouth:** ghain and khaa."
+     ]
+    },
+    "These are the sounds many learners find hardest. Do not worry if they take time. Hearing a teacher produce them slowly and watching or listening carefully is the best method."
+   ]
+  },
+  {
+   "h": "3. Al-Lisan: the tongue",
+   "blocks": [
+    "Most letters come from the tongue, which touches or approaches different parts of the mouth. Broadly:",
+    {
+     "ul": [
+      "The **back of the tongue** rising towards the soft palate produces qaaf (deepest) and kaaf (slightly further forward).",
+      "The **middle of the tongue** against the roof of the mouth produces jeem, sheen and the consonant ya.",
+      "The **side of the tongue** against the upper molars produces daad.",
+      "The **edge and tip of the tongue** against the gum ridge produce laam, noon and raa, each from a slightly different spot.",
+      "The **tip of the tongue** meeting the base of the upper front teeth produces taa, daal and the heavy taa.",
+      "The **tip of the tongue** close to the edges of the lower front teeth produces seen, saad and zay.",
+      "The **tip of the tongue** touching the tips of the upper front teeth produces tha, thaal and the heavy zaa."
+     ]
+    },
+    "This is a simplified summary only. It is easy to get a detail wrong from text, so treat it as a map and rely on your teacher for the exact points."
+   ]
+  },
+  {
+   "h": "4. Ash-Shafatan: the lips",
+   "blocks": [
+    {
+     "ul": [
+      "**Baa and meem** are made by closing the lips; baa is a short burst, while meem carries a nasal sound as well.",
+      "**Waaw** (as a consonant) is made by rounding the lips.",
+      "**Faa** is made by the inside of the lower lip meeting the tips of the upper front teeth."
+     ]
+    },
+    "Lip letters are among the easiest to see, so a camera is useful in an online lesson."
+   ]
+  },
+  {
+   "h": "5. Al-Khayshum: the nasal passage",
+   "blocks": [
+    "The nasal passage is the origin of **ghunnah**, the nasal quality heard with noon and meem, especially when they carry a shaddah, and in some noon sakinah and tanween rules. A simple test: gently close your nostrils while reading a ghunnah; you should feel the sound is blocked."
+   ]
+  },
+  {
+   "h": "How to practise makharij",
+   "blocks": [
+    {
+     "ol": [
+      "Learn one area at a time, not all five together.",
+      "Say the letter with a short vowel (for example with a fatha) so it is easier to hear and feel the exit point.",
+      "Pair similar letters, such as light and heavy ones, and say them back and forth.",
+      "Use a mirror to watch your lips and, where visible, your tongue.",
+      "Record yourself and compare with your teacher.",
+      "Spend a few minutes every day. Little and often is better than long and rare."
+     ]
+    },
+    "For a related overview of how these skills fit into recitation, read [Tajweed basics for beginners](/blog/tajweed-basics-for-beginners/). If you are still learning letters, the [Arabic letters guide](/blog/arabic-letters-for-beginners/) is a good place to begin."
+   ]
+  },
+  {
+   "h": "Next step",
+   "blocks": [
+    "Articulation is easiest to learn when someone listens to you and corrects you in real time. Our [Nazra Quran course](/courses/quran-nazra/) includes attention to correct pronunciation, and you can [book a free 30-minute trial class](/free-trial/) to hear how it works. Questions about fine details of articulation are best discussed with your teacher."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How many makharij are there?",
+   "a": "Books count them differently, from a smaller to a larger number of points. The five broad areas are common to all of them."
+  },
+  {
+   "q": "Why are throat letters difficult?",
+   "a": "Several of them have no equivalent in many other languages, so the mouth has to learn a new movement."
+  },
+  {
+   "q": "Can I learn makharij without a teacher?",
+   "a": "Reading helps, but hearing and correction from a qualified teacher is much more reliable."
+  }
+ ],
+ "references": [],
+ "related": [
+  "tajweed-basics-for-beginners",
+  "arabic-letters-for-beginners",
+  "noorani-qaida-for-beginners"
+ ],
+ "courses": [
+  "nazra",
+  "qaida"
+ ]
+}

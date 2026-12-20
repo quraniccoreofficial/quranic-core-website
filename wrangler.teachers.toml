@@ -12,7 +12,7 @@ not_found_handling = "404-page"
 [[d1_databases]]
 binding = "DB"
 database_name = "qc-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"   # run: wrangler d1 create qc-db
+database_id = "99b0717c-acff-4c54-9665-57d49ef3cbc1"   # run: wrangler d1 create qc-db
 migrations_dir = "migrations"
 
 [vars]
